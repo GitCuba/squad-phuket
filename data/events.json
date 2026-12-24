@@ -130,7 +130,9 @@
    "tags": [
     "market",
     "kids"
-   ]
+   ],
+   "imageUrl": "/posters/events/e5daade65d.webp",
+   "imageSource": "https://www.andamandaphuket.com/sites/andamanda/files/inline-images/ADMD_winter-market-1-1%20%282%29.jpg"
   },
   {
    "id": "phuket-circus-adrenaline-dec20-jan2",
@@ -239,7 +241,9 @@
    "sourceName": "Bangla Boxing Stadium",
    "verifiedAt": "2026-12-21T15:05:57.000+07:00",
    "endDate": "2027-01-03",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/d4f3a799d7.webp",
+   "imageSource": "https://aws-tiqets-cdn.imgix.net/images/content/04f5e70295cf4ec2b9470622f98484a5.jpeg?auto=format%2Ccompress&dpr=2&fit=crop&h=420&q=30&w=630"
   },
   {
    "id": "patong-muaythai-dec21",
@@ -255,7 +259,9 @@
    "sourceName": "Patong Boxing Stadium",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
    "endDate": "2026-12-26",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/f1652f01ac.webp",
+   "imageSource": "https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1295,h_863/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/odny1oslatb077dflt76/PatongBoxingStadiumTicketinPhuket.webp"
   },
   {
    "id": "momentary-printmaking-dec21-31",
@@ -397,7 +403,9 @@
    "sourceName": "FLY-O / phangan.events",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
    "endDate": "2026-12-24",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/e22f905611.webp",
+   "imageSource": "https://flyophuket.com/wp-content/uploads/2026/12/Fly-O-Phuket-Events-004.jpeg"
   },
   {
    "id": "mk-santo-cafe-dec23",
@@ -516,7 +524,9 @@
    "sourceName": "Jungceylon / ThaiPR.net (22 декабря)",
    "verifiedAt": "2026-12-22T17:04:00.000Z",
    "endDate": "2026-12-26",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/9947ae57c2.webp",
+   "imageSource": "https://www.ryt9.com/img/files/20261222/00c44b91-0.jpg.webp"
   },
   {
    "id": "blue-tree-christmas-workshop-dec24-25",
@@ -588,7 +598,9 @@
    "official": true,
    "tags": [
     "kids"
-   ]
+   ],
+   "imageUrl": "/posters/events/9947ae57c2.webp",
+   "imageSource": "https://www.ryt9.com/img/files/20261222/00c44b91-0.jpg.webp"
   },
   {
    "id": "im-en-ville-christmas-dec24-25",
@@ -660,7 +672,9 @@
    "tags": [
     "market",
     "kids"
-   ]
+   ],
+   "imageUrl": "/posters/events/768bdbd541.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/Christmas-Beach-Fest-1024x1024.png"
   },
   {
    "id": "purpeech-saphan-hin-dec24",
@@ -879,7 +893,9 @@
    "source": "https://www.mybeachphuket.com/offers/festive-offers/",
    "sourceName": "My Beach Resort",
    "verifiedAt": "2026-12-23T11:04:37Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/a964d10dca.webp",
+   "imageSource": "https://www.mybeachphuket.com/wp-content/uploads/2026/10/Xmas-Eve-Dinner-2026.png"
   },
   {
    "id": "saii-family-buffet-dec24",
@@ -1010,7 +1026,9 @@
    "source": "https://www.banyantree.com/thailand/phuket/festive-season-2026",
    "sourceName": "Banyan Tree Phuket",
    "verifiedAt": "2026-12-19T21:05:42.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/f04323a92e.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/Festive-2026-2-1024x1024.png"
   },
   {
    "id": "banyantree-watercourt-xmas-dec24",
@@ -1025,7 +1043,9 @@
    "source": "https://www.banyantree.com/thailand/phuket/festive-season-2026",
    "sourceName": "Banyan Tree Phuket",
    "verifiedAt": "2026-12-19T21:05:42.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/17de899bc7.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/Festive-2026-1-1024x1024.png"
   },
   {
    "id": "deevana-xmas-eve-dec24",
@@ -1092,7 +1112,9 @@
    "official": false,
    "tags": [
     "ru"
-   ]
+   ],
+   "imageUrl": "/posters/events/3471f671a5.webp",
+   "imageSource": "https://media.nearo.guide/img/9ef4e795f0c6452333f1359f29bde3b7.w640.webp"
   },
   {
    "id": "banana-plombir-dec24",
@@ -1142,7 +1164,9 @@
    "source": "https://www.evephuket.com/events/selina-christmas-festivities-9397d5ca/",
    "sourceName": "EVE — анонс Selina Serenity Rawai",
    "verifiedAt": "2026-12-20T21:05:57.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/3cabff2f53.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Fstandard%2F1796184606365-2xtcPyNDuSMwfZTSyn1Z7d-file-0-standard.webp"
   },
   {
    "id": "carpe-diem-xmas-eve-dec24",
@@ -1236,7 +1260,9 @@
    "source": "https://www.laflorapatong.com/festive-dining/",
    "sourceName": "La Flora Resort Patong",
    "verifiedAt": "2026-12-19T09:08:48.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/b9f683fe5d.webp",
+   "imageSource": "https://www.laflorapatong.com/wp-content/uploads/2026/12/christmas-eve-dinner.jpg"
   },
   {
    "id": "groov-xmas-eve-dec24",
@@ -1319,7 +1345,9 @@
    "source": "https://phuket.anyplans.events/en/e/thursday-session-2026-12-24-c77d9c7b",
    "sourceName": "AnyPlans",
    "verifiedAt": "2026-12-19T21:05:42.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/b8ec2a9bca.webp",
+   "imageSource": "https://img.anyplans.events/covers/b413a4ecf755b7b9_w.webp"
   },
   {
    "id": "sugar-big-bag-xmas-dec24-25",
@@ -1521,7 +1549,9 @@
    "source": "https://theslatephuket.com/festive-celebrations-the-slate.html",
    "sourceName": "The Slate Phuket",
    "verifiedAt": "2026-12-20T06:04:03.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c33967b906.webp",
+   "imageSource": "https://theslatephuket.com/assets/media/uploads/Festive%20season/2025/_A736811.jpg"
   },
   {
    "id": "library-fino-xmas-dec24",
@@ -1657,7 +1687,9 @@
    "source": "https://www.evephuket.com/events/ai-social-club-friday-morning-build-session-c1fb50f0/",
    "sourceName": "EVE / DOPA",
    "verifiedAt": "2026-12-20T12:00:25.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/44923b3a22.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Fstandard%2F1796349849957-2Wypg1o4Ye418xUxhfyUUG-c1fb50f0-bbcc-4234-83a4-303180dc84e2-standard-1796349849746.webp"
   },
   {
    "id": "breathe-red-light-yoga-dec25",
@@ -1797,7 +1829,9 @@
    "source": "https://www.angsana.com/thailand/laguna-phuket/angsana-laguna-phuket-2026-2027-festive-events",
    "sourceName": "Angsana",
    "verifiedAt": "2026-12-23T11:04:37Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/b78edc26e9.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/Natale-a-Tavola-Italian-Christmas-Brunch-with-entertainment-for-everyone-1024x1024.png"
   },
   {
    "id": "avista-jingle-beats-dec25",
@@ -1829,7 +1863,9 @@
    "source": "https://www.norabeachclub.com/whats-on/",
    "sourceName": "NORA Beach Club",
    "verifiedAt": "2026-12-22T14:01:58.000Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/82e2a94292.webp",
+   "imageSource": "https://www.norabeachclub.com/wp-content/uploads/2026/12/AMORA-TV-Horizontal-1536x864.jpg"
   },
   {
    "id": "rava-christmas-brunch-dec25",
@@ -1844,7 +1880,9 @@
    "source": "https://reserveyourvenue.com/ravabeachclub/event/12-25-2026/christmas-day-brunch-509",
    "sourceName": "RAVA Beach Club",
    "verifiedAt": "2026-12-18T21:04:14.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/f982115747.webp",
+   "imageSource": "https://reserveyourvenue.s3.amazonaws.com/booktechlabs/uploads/events/17895295341.jpg"
   },
   {
    "id": "saii-christmas-brunch-dec25",
@@ -1874,7 +1912,9 @@
    "source": "https://theslatephuket.com/festive-celebrations-the-slate.html",
    "sourceName": "The Slate Phuket",
    "verifiedAt": "2026-12-20T06:04:03.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/6fd3aa0762.webp",
+   "imageSource": "https://theslatephuket.com/assets/media/uploads/Dining/Sunday%20Brunch/The-Slate-Sunday-Brunch_DSF9241.jpg"
   },
   {
    "id": "dusit-serene-xmas-brunch-dec25",
@@ -2023,7 +2063,9 @@
    "source": "https://www.evephuket.com/events/selina-christmas-festivities-9397d5ca/",
    "sourceName": "EVE — анонс Selina Serenity Rawai",
    "verifiedAt": "2026-12-20T15:02:48.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/3cabff2f53.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Fstandard%2F1796184606365-2xtcPyNDuSMwfZTSyn1Z7d-file-0-standard.webp"
   },
   {
    "id": "goat-christmas-brunch-dec25",
@@ -2089,7 +2131,9 @@
    "source": "https://www.evephuket.com/events/mahjong-afternoon-at-helen-s-e172b8e2/",
    "sourceName": "EVE / Helen’s",
    "verifiedAt": "2026-12-20T12:00:25.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/4af6230714.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Foriginal%2F1794305705464-tfmyeudPR4EeL7Aq8J7noj-file-0-original.webp"
   },
   {
    "id": "zenmaya-merry-foammas-dec25",
@@ -2170,7 +2214,9 @@
    "source": "https://www.evephuket.com/events/goat-beach-club-member-s-rooftop-25348285/",
    "sourceName": "EVE Phuket",
    "verifiedAt": "2026-12-21T18:05:00.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/6a25f43636.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fpipeline-staging%2Finstagram%2F1790958738214-Dd_dQ3Ti_jO-0"
   },
   {
    "id": "soho-sunset-social-dec25",
@@ -2241,7 +2287,9 @@
    "source": "https://megatix.in.th/frogandsunphuket",
    "sourceName": "Megatix / Frog & Sun",
    "verifiedAt": "2026-12-21T21:07:51.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/6b24856c5c.webp",
+   "imageSource": "https://media.megatix.com.au/e/80628/y8jNClEpWbQeivztHzhnQaJIbA333wi1FJqdsypH.jpg"
   },
   {
    "id": "grove-live-music-dec25",
@@ -2380,7 +2428,9 @@
    "source": "https://www.ryt9.com/s/prg/12864401",
    "sourceName": "Jungceylon / ThaiPR.net (22 декабря)",
    "verifiedAt": "2026-12-22T17:04:00.000Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/9947ae57c2.webp",
+   "imageSource": "https://www.ryt9.com/img/files/20261222/00c44b91-0.jpg.webp"
   },
   {
    "id": "withme-merrychrist-larb-dec25",
@@ -2663,7 +2713,9 @@
    "source": "https://www.zumarestaurant.com/en/phuket/whats-on/festive-brunch",
    "sourceName": "Zuma Phuket",
    "verifiedAt": "2026-12-19T18:07:24.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c47969ad21.webp",
+   "imageSource": "https://cms.azumirestaurants.com/storage/zuma/events/masthead/fetive-mh-dt-151105.webp"
   },
   {
    "id": "fira-red-hot-christmas-dec25",
@@ -2761,7 +2813,9 @@
    "source": "https://www.apollocampthailand.com/events/christmas-burn-2026-12-26/",
    "sourceName": "Apollo Camp Thailand",
    "verifiedAt": "2026-12-19T03:08:30.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/024e82cfb8.webp",
+   "imageSource": "https://www.apollocampthailand.com/_astro/christmas-burn-2026-12-26.Dyha2m4__2pjRU5.webp"
   },
   {
    "id": "rpm-sandro-dynamic-dec26",
@@ -2948,7 +3002,9 @@
    "source": "https://phuketpatong.hotelindigo.com/food-beverage-packages-offers/",
    "sourceName": "Hotel Indigo Phuket Patong",
    "verifiedAt": "2026-12-19T12:08:08.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c44f16a2ee.webp",
+   "imageSource": "https://phuketpatong.hotelindigo.com/wp-content/uploads/2026/12/pool-party-26-december-2026.webp"
   },
   {
    "id": "selina-acro-yoga-dec26",
@@ -3105,7 +3161,9 @@
    "source": "https://teaphuket.com/events/",
    "sourceName": "Moychay Phuket",
    "verifiedAt": "2026-12-19T18:07:24.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/442e711389.webp",
+   "imageSource": "https://teaphuket.com/img/people/2_people-700.webp"
   },
   {
    "id": "sala-steak-lobster-dec26",
@@ -3155,7 +3213,9 @@
    "source": "https://www.junkyardtheatre.com/shows/a-night-at-junkyard-theatre-39",
    "sourceName": "Junkyard Theatre",
    "verifiedAt": "2026-12-19T15:04:29.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c5db9c356a.webp",
+   "imageSource": "https://www.junkyardtheatre.com/_next/image?url=http%3A%2F%2Fapi.junkyardtheatre.com%2Fmedia%2Fshow_images%2FDSC06126.webp.1200x1200_q85_box-0%252C0%252C7008%252C4672_crop_detail.jpg&w=1200&q=75"
   },
   {
    "id": "moonshine-jazz-dec26",
@@ -3170,7 +3230,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/922f012c39.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/1a81435d4c9222a3a7ce138f47cd99e58f621933-4089x6133.jpg"
   },
   {
    "id": "coolies-chinoiserie-dec26",
@@ -3237,7 +3299,9 @@
    "source": "https://www.paresaresorts.com/wp-content/uploads/2026/10/Canival-Magic-by-Phuket-Fantasea_Updated-on-November-2026.pdf#page=2",
    "sourceName": "Carnival Magic — праздничная программа (Paresa)",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/5e3d278fd6.webp",
+   "imageSource": "https://www.paresaresorts.com/wp-content/uploads/2026/10/Canival-Magic-by-Phuket-Fantasea_Updated-on-November-2026.pdf#page=2"
   },
   {
    "id": "baggi-dec26",
@@ -3253,7 +3317,9 @@
    "sourceName": "Megatix / Café del Mar Phuket",
    "verifiedAt": "2026-12-23T11:04:37Z",
    "endDate": "2026-12-27",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/494954c9f1.webp",
+   "imageSource": "https://media.megatix.com.au/e/79711/IYQCq6cjQGmASuCndOPUb4qQwGeGrUe9EmrShYOk.jpg"
   },
   {
    "id": "tissanai-sedo-dec26",
@@ -3791,7 +3857,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/796edd7bda.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/f4b28a32febf2b98c1d1a953f8e55537b4f56ef2-1366x2048.jpg"
   },
   {
    "id": "oldtown-nong-book-dec27",
@@ -4049,7 +4117,9 @@
    "sourceName": "Patong Boxing Stadium",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
    "endDate": "2027-01-02",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/f1652f01ac.webp",
+   "imageSource": "https://res.klook.com/images/fl_lossy.progressive,q_65/c_fill,w_1295,h_863/w_80,x_15,y_15,g_south_west,l_Klook_water_br_trans_yhcmh3/activities/odny1oslatb077dflt76/PatongBoxingStadiumTicketinPhuket.webp"
   },
   {
    "id": "bebop-boy-navio-dec28",
@@ -4208,7 +4278,9 @@
    "source": "https://www.evephuket.com/events/make-gemstone-bracelets-in-phuket-a-creative-experience-at-phuket-9ae1300b/",
    "sourceName": "EVE Phuket / Zodiac Phuket",
    "verifiedAt": "2026-12-22T11:04:44.000Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/84153ce4ad.webp",
+   "imageSource": "https://www.evephuket.com/app/_next/image/?url=https%3A%2F%2Fmedia.evephuket.com%2Fuploads%252Fevents-images%252Foriginal%252F1793504273705-file-0-original.webp&w=1080&q=75"
   },
   {
    "id": "hardrock-taco-tuesday-dec29",
@@ -4255,7 +4327,9 @@
    "source": "https://www.apollocampthailand.com/events/apollo-sunset-2026-12-29/",
    "sourceName": "Apollo Camp Thailand",
    "verifiedAt": "2026-12-19T03:08:30.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/ea03f695f4.webp",
+   "imageSource": "https://www.apollocampthailand.com/_astro/profile.WBXpbnGF_Z2v13C1.webp"
   },
   {
    "id": "yew-sneak-music-dec29",
@@ -4290,7 +4364,9 @@
    "official": false,
    "tags": [
     "ru"
-   ]
+   ],
+   "imageUrl": "/posters/events/7d1e7a4296.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Fstandard%2F1796529881919-mA4HwHVUrM3ku8Ut3Ysk6b-684626b7-8ebf-42bc-9fed-766697d0b29a-standard-1796529881723.webp"
   },
   {
    "id": "helen-pub-quiz-dec29",
@@ -4352,7 +4428,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/7bf9934ed2.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/4b589b38445dc456c0e0aa2eae8c40dc83f6bb00-1320x964.jpg"
   },
   {
    "id": "wake-cup-live-dec29",
@@ -4385,7 +4463,9 @@
    "sourceName": "Central Phuket / официальные условия акции",
    "verifiedAt": "2026-12-23T08:02:04Z",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/f7245428b1.webp",
+   "imageSource": "https://cms-media.centralpattana.tech/insecure/plain/s3://central-strapi-prod/4_5_01_0_79fc736f3d-1794225720.jpg"
   },
   {
    "id": "paradisio-uvtopia-dec29",
@@ -4552,7 +4632,9 @@
    "source": "https://www.evephuket.com/events/game-night-at-helen-s-f1f05a20/",
    "sourceName": "EVE / Helen's",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/1022af3236.webp",
+   "imageSource": "https://www.evephuket.com/app/_next/image/?url=https%3A%2F%2Fmedia.evephuket.com%2Fuploads%252Fevents-images%252Foriginal%252F1792044711368-file-0-original.webp&w=1080&q=75"
   },
   {
    "id": "flyo-white-santorini-dec30",
@@ -4584,7 +4666,9 @@
    "source": "https://www.evephuket.com/events/doodling-in-urban-ground-8e6c33ec/",
    "sourceName": "EVE / Wild But Tamed",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/7ddf2a5296.webp",
+   "imageSource": "https://www.evephuket.com/app/_next/image/?url=https%3A%2F%2Fmedia.evephuket.com%2Fuploads%252Fevents-images%252Foriginal%252F1793732638021-8DSYxMPhkwKWdNrPuqamzY-file-0-original.webp&w=1080&q=75"
   },
   {
    "id": "parsley-live-music-dec30",
@@ -4633,7 +4717,9 @@
    "source": "https://phuket.anyplans.events/en/e/mini-chess-tournament-night-2026-12-30-37a7732a",
    "sourceName": "AnyPlans",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/bdefa61563.webp",
+   "imageSource": "https://img.anyplans.events/covers/c712d0e1e3385d95_w.webp"
   },
   {
    "id": "selina-bachata-dec30",
@@ -4665,7 +4751,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/0d1a4cbc65.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/f79c0a6f66c158189284bbe6123ce27735dd4faf-1080x1350.jpg"
   },
   {
    "id": "carnival-christmas-fireworks-dec30",
@@ -4680,7 +4768,9 @@
    "source": "https://www.paresaresorts.com/wp-content/uploads/2026/10/Canival-Magic-by-Phuket-Fantasea_Updated-on-November-2026.pdf#page=2",
    "sourceName": "Carnival Magic — праздничная программа (Paresa)",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/5e3d278fd6.webp",
+   "imageSource": "https://www.paresaresorts.com/wp-content/uploads/2026/10/Canival-Magic-by-Phuket-Fantasea_Updated-on-November-2026.pdf#page=2"
   },
   {
    "id": "cult-shred-nye-dec31",
@@ -4832,7 +4922,9 @@
    "sourceName": "Sri panwa Phuket",
    "verifiedAt": "2026-12-19T12:08:08.000+07:00",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/2949e67b1e.webp",
+   "imageSource": "https://www.sripanwa.com/images/festive-page/festive-the-silver-feast.jpg"
   },
   {
    "id": "yona-sail-new-year-2027-dec31",
@@ -4936,7 +5028,9 @@
    "sourceName": "EVE — анонс Selina Serenity Rawai",
    "verifiedAt": "2026-12-20T15:02:48.000+07:00",
    "endDate": "2027-01-01",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/8d7491e53c.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fpost-videos-posters%2F3a073522-9c9f-43d5-90cc-6a525ff8b10e-3pHtkSxzaWSsHDSk2CLFMH"
   },
   {
    "id": "la-gritta-capodanno-dec31",
@@ -4952,7 +5046,9 @@
    "sourceName": "La Gritta / Amari Phuket",
    "verifiedAt": "2026-12-21T09:02:27.000+07:00",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/9f070f8df4.webp",
+   "imageSource": "https://www.lagritta.com/wp-content/uploads/2026/09/LG-NYE-1024x664.png"
   },
   {
    "id": "estrela-midnight-carnival-dec31",
@@ -5055,7 +5151,9 @@
    "sourceName": "Wyndham Destinations Asia Pacific",
    "verifiedAt": "2026-12-19T18:07:24.000+07:00",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/70edf69f7d.webp",
+   "imageSource": "https://wyndhamap.com/wp-content/uploads/2026/12/Underwater-Andaman-New-Year-Dinner-1-1024x768.jpg"
   },
   {
    "id": "marriott-nai-yang-nye-dec31",
@@ -5150,7 +5248,9 @@
    "source": "https://openkitchen-phuket.com/book-new-years-eve-celebration-dinner",
    "sourceName": "Open Kitchen / Megatix",
    "verifiedAt": "2026-12-21T15:05:57.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/357400ca26.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/Festive-2026-9-1024x1024.png"
   },
   {
    "id": "pullman-antica-nye-dec31",
@@ -5233,7 +5333,9 @@
    "source": "https://theslatephuket.com/festive-celebrations-the-slate.html",
    "sourceName": "The Slate Phuket",
    "verifiedAt": "2026-12-20T06:04:03.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/3eb736fda7.webp",
+   "imageSource": "https://theslatephuket.com/assets/media/uploads/Dining/Black%20Ginger/The%20Slate-Black%20Ginger%20Overivew%20from%20raft.jpg"
   },
   {
    "id": "alis-bbq-board-games-dec31",
@@ -5251,7 +5353,9 @@
    "official": false,
    "tags": [
     "ru"
-   ]
+   ],
+   "imageUrl": "/posters/events/3471f671a5.webp",
+   "imageSource": "https://media.nearo.guide/img/9ef4e795f0c6452333f1359f29bde3b7.w640.webp"
   },
   {
    "id": "paradise-full-moon-nye-dec31",
@@ -5302,7 +5406,9 @@
    "sourceName": "La Flora Resort Patong",
    "verifiedAt": "2026-12-19T09:08:48.000+07:00",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/ca8ef4847a.webp",
+   "imageSource": "https://www.laflorapatong.com/wp-content/uploads/2026/12/beyond-the-blue.jpg"
   },
   {
    "id": "pullman-karon-gala-dec31",
@@ -5351,7 +5457,9 @@
    "source": "https://www.angsana.com/thailand/laguna-phuket/angsana-laguna-phuket-2026-2027-festive-events",
    "sourceName": "Angsana",
    "verifiedAt": "2026-12-23T11:04:37Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/5126727bed.webp",
+   "imageSource": "https://www.lagunaphuket.com/wp-content/uploads/2026/11/The-Grande-Carnival-New-Years-Eve-Gala-Dinner-1024x1024.png"
   },
   {
    "id": "casa-boho-la-boca-nye-dec31",
@@ -5467,7 +5575,9 @@
    "sourceName": "Hotel Indigo Phuket Patong",
    "verifiedAt": "2026-12-19T12:08:08.000+07:00",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/7784abb9d2.webp",
+   "imageSource": "https://phuketpatong.hotelindigo.com/wp-content/uploads/2026/10/Azure_Countdown_2027_Underwater_4K-copy-1536x1024.webp"
   },
   {
    "id": "kan-eang-nye-dec31",
@@ -5553,7 +5663,9 @@
    "sourceName": "BANANA Beach Club by Sollis",
    "verifiedAt": "2026-12-23T05:01:16Z",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/fa0aae3fbb.webp",
+   "imageSource": "https://bananabeachsollis.com/wp-content/uploads/2026/12/IMG_0476.png"
   },
   {
    "id": "eden-thursday-session-dec31",
@@ -5568,7 +5680,9 @@
    "source": "https://phuket.anyplans.events/en/e/thursday-session-2026-12-24-c77d9c7b",
    "sourceName": "AnyPlans",
    "verifiedAt": "2026-12-19T21:05:42.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/b8ec2a9bca.webp",
+   "imageSource": "https://img.anyplans.events/covers/b413a4ecf755b7b9_w.webp"
   },
   {
    "id": "zuma-nye-dec31",
@@ -5583,7 +5697,9 @@
    "source": "https://www.zumarestaurant.com/en/phuket/whats-on/new-years-eve",
    "sourceName": "Zuma",
    "verifiedAt": "2026-12-19T21:05:42.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/d0b47dec57.webp",
+   "imageSource": "https://cms.azumirestaurants.com/storage/zuma/events/masthead/New-Years-Eve-dinner-and-countdown-party-bkk-868654.webp"
   },
   {
    "id": "noah-sail-last-light-dec31",
@@ -5830,7 +5946,9 @@
    "sourceName": "Jungceylon / ThaiPR.net (22 декабря)",
    "verifiedAt": "2026-12-22T17:04:00.000Z",
    "endDate": "2027-01-01",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/9947ae57c2.webp",
+   "imageSource": "https://www.ryt9.com/img/files/20261222/00c44b91-0.jpg.webp"
   },
   {
    "id": "armania-nye-dec31",
@@ -6166,7 +6284,9 @@
    "source": "https://www.evephuket.com/events/mahjong-afternoon-at-helen-s-e172b8e2/",
    "sourceName": "EVE / Helen’s",
    "verifiedAt": "2026-12-20T12:00:25.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/4af6230714.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Foriginal%2F1794305705464-tfmyeudPR4EeL7Aq8J7noj-file-0-original.webp"
   },
   {
    "id": "levitate-sunset-jan1",
@@ -6255,7 +6375,9 @@
    "source": "https://www.evephuket.com/events/goat-beach-club-member-s-rooftop-25348285/",
    "sourceName": "EVE Phuket",
    "verifiedAt": "2026-12-21T18:05:00.000+07:00",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/6a25f43636.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fpipeline-staging%2Finstagram%2F1790958738214-Dd_dQ3Ti_jO-0"
   },
   {
    "id": "sripanwa-sizzle-sunset-jan1",
@@ -6446,7 +6568,9 @@
    "source": "https://www.zumarestaurant.com/en/phuket/whats-on/festive-brunch",
    "sourceName": "Zuma Phuket",
    "verifiedAt": "2026-12-19T18:07:24.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c47969ad21.webp",
+   "imageSource": "https://cms.azumirestaurants.com/storage/zuma/events/masthead/fetive-mh-dt-151105.webp"
   },
   {
    "id": "oldtown-newyear-alms-jan1",
@@ -6689,7 +6813,9 @@
    "source": "https://junkyardtheatre.com/shows/a-night-at-junkyard-theatre-40",
    "sourceName": "Junkyard Theatre",
    "verifiedAt": "2026-12-20T00:03:42.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/c5db9c356a.webp",
+   "imageSource": "https://www.junkyardtheatre.com/_next/image?url=http%3A%2F%2Fapi.junkyardtheatre.com%2Fmedia%2Fshow_images%2FDSC06126.webp.1200x1200_q85_box-0%252C0%252C7008%252C4672_crop_detail.jpg&w=1200&q=75"
   },
   {
    "id": "so-xorry-live-jan2",
@@ -6742,7 +6868,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/922f012c39.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/1a81435d4c9222a3a7ce138f47cd99e58f621933-4089x6133.jpg"
   },
   {
    "id": "coolies-chinoiserie-jan2",
@@ -6911,7 +7039,9 @@
    "source": "https://www.sinbimuaythai.com/muay-thai-fights-phuket/",
    "sourceName": "Sinbi Muay Thai",
    "verifiedAt": "2026-12-20T00:03:42.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/d19e5995ab.webp",
+   "imageSource": "https://www.sinbimuaythai.com/wp-content/uploads/2023/12/Muay-Thai-Stadium-Fights-Phuket-Sinbi.jpg"
   },
   {
    "id": "boa-mphowav-jan2",
@@ -7166,7 +7296,9 @@
    "source": "https://flyophuket.com/event/afro-fusion-flyo-rooftop/",
    "sourceName": "FLYO Rooftop / EVE Phuket",
    "verifiedAt": "2026-12-21T03:03:02.000+07:00",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/1a912d9c44.webp",
+   "imageSource": "https://flyophuket.com/wp-content/uploads/2026/12/Fly-O-Phuket-Events-006.jpeg"
   },
   {
    "id": "summore-live-jan3",
@@ -7320,7 +7452,9 @@
    "source": "https://www.moonshinephuket.net/whats-on",
    "sourceName": "Moonshine",
    "verifiedAt": "2026-12-23T08:02:04Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/796edd7bda.webp",
+   "imageSource": "https://cdn.sanity.io/images/ov9qd8wc/production/f4b28a32febf2b98c1d1a953f8e55537b4f56ef2-1366x2048.jpg"
   },
   {
    "id": "oldtown-nong-book-jan3",
@@ -7371,7 +7505,9 @@
    "sourceName": "Megatix / Café del Mar Phuket",
    "verifiedAt": "2026-12-23T02:05:44.000Z",
    "endDate": "2027-01-04",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/1209b8978b.webp",
+   "imageSource": "https://media.megatix.com.au/e/77611/nVZBIipXbCcLN2G5zoD8xjD9q7Lml4DzJgKexTBy.jpg"
   },
   {
    "id": "rava-brunch-jan3",
@@ -7472,7 +7608,9 @@
    "source": "https://megatix.in.th/white-label/carl-cox-cafe-del-mar-phuket-030127",
    "sourceName": "Megatix / Café del Mar Phuket",
    "verifiedAt": "2026-12-23T11:04:37Z",
-   "official": true
+   "official": true,
+   "imageUrl": "/posters/events/1ecb0c2f69.webp",
+   "imageSource": "https://media.megatix.com.au/e/76128/fnq4oXjfpeceybF0bclyVNQE1ZOXU315rgu6pHcf.jpg"
   },
   {
    "id": "breathe-yoga-jan4",
@@ -7880,7 +8018,9 @@
    "source": "https://www.evephuket.com/events/tuesday-live-music-at-parsley-phuket-3c64aa57/",
    "sourceName": "EVE Phuket / Parsley",
    "verifiedAt": "2026-12-22T17:04:00.000Z",
-   "official": false
+   "official": false,
+   "imageUrl": "/posters/events/2e0da674fa.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fpipeline-staging%2Finstagram%2F1797506081445-j7Zu465vCSD77Rwo7qwe2M-Dg9w8SRpFse-0"
   },
   {
    "id": "mirage-russian-standup-jan5",
@@ -7898,7 +8038,9 @@
    "official": false,
    "tags": [
     "ru"
-   ]
+   ],
+   "imageUrl": "/posters/events/7d1e7a4296.webp",
+   "imageSource": "https://media.evephuket.com/uploads%2Fevents-images%2Fstandard%2F1796529881919-mA4HwHVUrM3ku8Ut3Ysk6b-684626b7-8ebf-42bc-9fed-766697d0b29a-standard-1796529881723.webp"
   },
   {
    "id": "sedo-undgrnd-open-decks-jan5",
