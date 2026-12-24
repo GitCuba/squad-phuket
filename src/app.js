@@ -1,4 +1,4 @@
-import { select, groups, dateStrip, plural, todayPhuket, minutesPhuket, longDate, initialState, feed, lane, CATEGORIES, SLUG, QUICK } from './lib.mjs';
+import { select, firstDay, groups, dateStrip, plural, todayPhuket, minutesPhuket, longDate, initialState, feed, lane, CATEGORIES, SLUG, QUICK } from './lib.mjs';
 import { normArea, mapHtml } from './map.mjs';
 import { tr, inLang } from './i18n.mjs';
 
@@ -125,7 +125,7 @@ async function init() {
     const list = region ? found.filter(e => normArea(e.area) === region) : found;
     $('[data-map]').innerHTML = map ? mapHtml(counts, region, names) : '';
     $('.results-count').textContent = `${list.length} ${plural(list.length)}${region ? ' · ' + tr(region) : ''}`;
-    $('[data-list]').innerHTML = groups(list, { ...o, favs }, s.sort);
+    $('[data-list]').innerHTML = groups(list, { ...o, favs, from: firstDay(s, today) }, s.sort);
   }
   redraw = why => { if (why === 'fav' && s.favOnly) draw(); feedDrawn = why === 'fav' ? false : feedDrawn; };
   const update = () => { history.replaceState(history.state, '', toUrl()); draw(); };

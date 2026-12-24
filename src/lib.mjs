@@ -73,6 +73,8 @@ export function when(e, today) {
 
 // ——— Отбор
 export const initialState = period => ({ period, category: 'Все', area: 'Все районы', query: '', date: '', quick: '', favOnly: false, sort: 'date' });
+// Первый день выбранного периода: под ним стоят события, которые начались раньше и ещё идут.
+export const firstDay = (s, today) => s.date || (s.period === 'tomorrow' ? addDays(today, 1) : s.period === 'weekend' ? weekend(today)[0] : today);
 export function select(events, s, today, favs = []) {
   const [a, b] = weekend(today), t1 = addDays(today, 1), q = s.query.toLowerCase().trim();
   const out = events.filter(e => {
@@ -178,8 +180,8 @@ export function groups(list, o, sort = 'date') {
   if (!list.length) return `<div class="empty"><h3>${tr('Ничего не нашлось')}</h3><p>${tr('Попробуй другой день, район или категорию.')}</p><button class="button orange" data-reset>${tr('Сбросить фильтры')}</button></div>`;
   const grid = l => `<div class="ev-grid">${l.map(e => card(e, o)).join('')}</div>`;
   if (sort !== 'date') return grid(list);
-  const by = {};
-  for (const e of list) (by[e.date < o.today ? o.today : e.date] ||= []).push(e);
+  const by = {}, from = o.from || o.today;
+  for (const e of list) (by[e.date < from ? from : e.date] ||= []).push(e);
   const t1 = addDays(o.today, 1);
   return Object.entries(by).map(([d, l]) => `<section class="date-group"><h3 class="day-title">${d === o.today ? tr('Сегодня') : d === t1 ? tr('Завтра') : longDate(d)} ${d === o.today || d === t1 ? `<span>${longDate(d)}</span>` : ''}</h3>${grid(l)}</section>`).join('');
 }
