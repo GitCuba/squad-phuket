@@ -1,5 +1,6 @@
 import { select, groups, dateStrip, plural, todayPhuket, minutesPhuket, longDate, initialState, feed, lane, CATEGORIES, SLUG, QUICK } from './lib.mjs';
 import { normArea, mapHtml } from './map.mjs';
+import { tr, inLang } from './i18n.mjs';
 
 for (const el of document.querySelectorAll('[data-until]')) if (Date.now() > Date.parse(el.dataset.until)) el.remove();
 const dateEl = document.querySelector('[data-today]');
@@ -26,10 +27,10 @@ function markFavs() {
   document.querySelectorAll('[data-fav]').forEach(b => {
     const on = favs.includes(b.dataset.fav);
     b.setAttribute('aria-pressed', on);
-    b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^[^:]+/, on ? 'Убрать из избранного' : 'В избранное'));
+    b.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^[^:]+/, tr(on ? 'Убрать из избранного' : 'В избранное')));
   });
   const chip = document.querySelector('[data-favs]');
-  if (chip) chip.textContent = favs.length ? `Избранное · ${favs.length}` : 'Избранное';
+  if (chip) chip.textContent = tr('Избранное') + (favs.length ? ` · ${favs.length}` : '');
 }
 
 // ——— Кнопка «наверх»
@@ -42,6 +43,9 @@ if (cal) {
   document.addEventListener('click', e => { if (!cal.contains(e.target) || e.target.closest('.cal a')) cal.open = false; });
   addEventListener('keydown', e => { if (e.key === 'Escape' && cal.open) { cal.open = false; cal.querySelector('summary').focus(); } });
 }
+
+// Переключатель языка открывает ту же страницу с теми же фильтрами.
+document.addEventListener('click', e => { const a = e.target.closest('a[data-lang]'); if (a) a.href = a.pathname + location.search + location.hash; });
 
 let redraw = () => {};
 document.addEventListener('click', ev => {
@@ -63,10 +67,10 @@ if (root) init();
 async function init() {
   const base = root.dataset.base, page = root.dataset.period, today = todayPhuket();
   let events;
-  try { events = (await (await fetch(base + '/api/events.json')).json()).events; } catch { return; }
+  try { events = (await (await fetch(base + '/api/events.json')).json()).events.map(inLang); } catch { return; }
   const $ = q => root.querySelector(q), all = q => root.querySelectorAll(q);
   const [query, area, sort] = [$('input'), $('.search-row select'), $('[data-sort]')];
-  const o = { base, today, now: minutesPhuket(), favs, hot: [...all('[data-hot]')].map(x => x.dataset.hot), top: root.dataset.top.split(' ') };
+  const o = { base, site: root.dataset.site, today, now: minutesPhuket(), favs, hot: [...all('[data-hot]')].map(x => x.dataset.hot), top: root.dataset.top.split(' ') };
   const slots = { top: $('[data-lane=top]')?.outerHTML, areas: $('[data-lane=areas]')?.outerHTML };
   let s, map, showAll, region = '', names = false;
 
@@ -98,7 +102,7 @@ async function init() {
     if (feedDrawn || !$('[data-feed]')) return;
     const pos = {}; all('[data-feed] .lane').forEach(l => { pos[l.dataset.lane] = l.querySelector('.lane-track').scrollLeft; });
     const mine = select(events, { ...initialState('all'), favOnly: true }, today, favs);
-    $('[data-feed]').innerHTML = feed(events, { ...o, favs }, { ...slots, favs: lane({ key: 'favs', title: 'Твоё избранное', go: 'fav=1', total: mine.length, items: mine.slice(0, 14) }, { ...o, favs }) });
+    $('[data-feed]').innerHTML = feed(events, { ...o, favs }, { ...slots, favs: lane({ key: 'favs', title: tr('Твоё избранное'), go: 'fav=1', total: mine.length, items: mine.slice(0, 14) }, { ...o, favs }) });
     all('[data-feed] .lane').forEach(l => { l.querySelector('.lane-track').scrollLeft = pos[l.dataset.lane] || 0; });
     feedDrawn = true;
   }
@@ -120,7 +124,7 @@ async function init() {
     for (const e of found) { const a = normArea(e.area); if (a) counts[a] = (counts[a] || 0) + 1; }
     const list = region ? found.filter(e => normArea(e.area) === region) : found;
     $('[data-map]').innerHTML = map ? mapHtml(counts, region, names) : '';
-    $('.results-count').textContent = `${list.length} ${plural(list.length)}${region ? ' · ' + region : ''}`;
+    $('.results-count').textContent = `${list.length} ${plural(list.length)}${region ? ' · ' + tr(region) : ''}`;
     $('[data-list]').innerHTML = groups(list, { ...o, favs }, s.sort);
   }
   redraw = why => { if (why === 'fav' && s.favOnly) draw(); feedDrawn = why === 'fav' ? false : feedDrawn; };

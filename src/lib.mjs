@@ -1,4 +1,7 @@
 // Общий код сборки и браузера: даты, отбор событий, карточки и ленты.
+import { lang, tr, word, money, locale, orig } from './i18n.mjs';
+
+// Категории и районы в данных всегда по-русски, на экран их выводит tr().
 export const CATEGORIES = ['Фестивали', 'Вечеринки', 'Live music', 'Кино и культура', 'Еда и отдых', 'Спорт и встречи'];
 export const SLUG = { 'Фестивали': 'festival', 'Вечеринки': 'night', 'Live music': 'music', 'Кино и культура': 'culture', 'Еда и отдых': 'food', 'Спорт и встречи': 'sport' };
 const ONE = { 'Фестивали': 'Фестиваль', 'Вечеринки': 'Вечеринка', 'Live music': 'Живая музыка', 'Кино и культура': 'Кино и культура', 'Еда и отдых': 'Еда и отдых', 'Спорт и встречи': 'Спорт и встречи' };
@@ -14,12 +17,12 @@ export const todayPhuket = (now = new Date()) => new Date(now.getTime() + 7 * 36
 export const minutesPhuket = (now = new Date()) => { const d = new Date(now.getTime() + 7 * 3600e3); return d.getUTCHours() * 60 + d.getUTCMinutes(); };
 export function addDays(d, n) { const x = noon(d); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
 export const daysBetween = (a, b) => Math.round((noon(b) - noon(a)) / 864e5);
-const fmt = (d, o) => new Intl.DateTimeFormat('ru-RU', { ...o, timeZone: 'UTC' }).format(noon(d));
+const fmt = (d, o) => new Intl.DateTimeFormat(locale(), { ...o, timeZone: 'UTC' }).format(noon(d));
 export const longDate = d => fmt(d, { day: 'numeric', month: 'long', weekday: 'short' });
 export const month = d => fmt(d, { month: 'short' });
 export const weekday = d => fmt(d, { weekday: 'short' });
 const dm = d => `${+d.slice(-2)} ${month(d).replace('.', '')}`;
-export const range = e => e.endDate && e.endDate !== e.date ? longDate(e.date) + ' — ' + longDate(e.endDate) : longDate(e.date);
+export const range = e => e.endDate && e.endDate !== e.date ? longDate(e.date) + (lang === 'en' ? ' – ' : ' — ') + longDate(e.endDate) : longDate(e.date);
 const last = e => e.endDate || e.date;
 const overlaps = (e, a, b) => e.date <= b && last(e) >= a;
 export function weekend(d) {
@@ -29,9 +32,8 @@ export function weekend(d) {
   const f = addDays(d, (5 - w + 7) % 7);
   return [f, addDays(f, 2)];
 }
-export const form = (n, one, few, many) => n % 100 >= 11 && n % 100 <= 14 ? many : n % 10 === 1 ? one : n % 10 >= 2 && n % 10 <= 4 ? few : many;
-export const plural = n => form(n, 'событие', 'события', 'событий');
-export const pluralDays = n => form(n, 'день', 'дня', 'дней');
+export const plural = n => word(n, 'событие', 'события', 'событий', 'event');
+export const pluralDays = n => word(n, 'день', 'дня', 'дней', 'day');
 
 // ——— Цена и время для карточек
 const isFree = p => /^(бесплатно(?:$|[\s;,.])|бесплатный вход|вход бесплатный|свободный вход|вход свободный|free entry|free admission|free$)/i.test(p.trim())
@@ -47,9 +49,9 @@ export function priceValue(p) {
 export function priceShort(p) {
   const n = priceValue(p);
   if (n === null) return '';
-  if (!n) return 'Бесплатно';
+  if (!n) return tr('Бесплатно');
   const all = prices(p), low = all[0].from || all.every(x => x.n >= n) && all.some(x => x.n > n);
-  return (low ? 'от ' : '') + n.toLocaleString('ru-RU') + ' ฿';
+  return (low ? tr('от') + ' ' : '') + money(n);
 }
 const startTime = e => (e.time.match(/\d{1,2}:\d{2}/) || [''])[0];
 const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
@@ -64,8 +66,8 @@ export function phase(e, today, now) {
 const stale = (e, today, now) => now != null && e.date === today && last(e) === today && !!startTime(e) && now > mins(startTime(e)) + 180 && phase(e, today, now) !== 'live';
 export function when(e, today) {
   const t = startTime(e), long = e.endDate && daysBetween(e.date, e.endDate) > 1;
-  if (e.date < today) return last(e) === today ? 'Сегодня последний день' : `Идёт до ${dm(last(e))}`;
-  const d = e.date === today ? 'Сегодня' : e.date === addDays(today, 1) ? 'Завтра' : `${weekday(e.date)} ${dm(e.date)}`;
+  if (e.date < today) return last(e) === today ? tr('Сегодня последний день') : `${tr('Идёт до')} ${dm(last(e))}`;
+  const d = e.date === today ? tr('Сегодня') : e.date === addDays(today, 1) ? tr('Завтра') : `${weekday(e.date)} ${dm(e.date)}`;
   return long ? `${d} – ${dm(e.endDate)}` : t ? `${d}, ${t}` : d;
 }
 
@@ -79,14 +81,14 @@ export function select(events, s, today, favs = []) {
       : s.period === 'tomorrow' ? overlaps(e, t1, t1)
       : s.period === 'weekend' ? overlaps(e, a, b)
       : last(e) >= today;
-    const quick = s.quick === 'free' ? isFree(e.price)
+    const quick = s.quick === 'free' ? isFree(orig(e).price)
       : s.quick === 'evening' ? /^(1[89]|2[0-3]):/.test(e.time)
       : s.quick ? !!e.tags?.includes(s.quick) : true;
     return inTime && quick && (!s.favOnly || favs.includes(e.id)) && (s.category === 'Все' || e.category === s.category)
       && (s.area === 'Все районы' || e.area === s.area)
-      && (!q || [e.title, e.venue, e.description, e.area, e.category].join(' ').toLowerCase().includes(q));
-  }).sort((x, y) => x.date.localeCompare(y.date) || x.time.localeCompare(y.time));
-  if (s.sort === 'price') { const v = e => priceValue(e.price) ?? 1e9; out.sort((x, y) => v(x) - v(y)); }
+      && (!q || [e.title, e.venue, e.description, e.area, e.category, tr(e.area), tr(e.category), orig(e).title].join(' ').toLowerCase().includes(q));
+  }).sort((x, y) => x.date.localeCompare(y.date) || orig(x).time.localeCompare(orig(y).time));
+  if (s.sort === 'price') { const v = e => priceValue(orig(e).price) ?? 1e9; out.sort((x, y) => v(x) - v(y)); }
   return out;
 }
 
@@ -95,29 +97,29 @@ export const flame = '<svg width="16" height="16" viewBox="0 0 24 24" fill="curr
 const heart = '<svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.4 4.3 12.9a5 5 0 0 1 7.1-7.1l.6.6.6-.6a5 5 0 0 1 7.1 7.1L12 20.4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
 const chevron = '<svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
 const arrow = d => `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d < 0 ? 'm14.5 5-7 7 7 7' : 'm9.5 5 7 7-7 7'}"/></svg>`;
-export const arrows = '<div class="arrows"><button data-scroll="-1" aria-label="Листать назад" disabled>' + arrow(-1) + '</button><button data-scroll="1" aria-label="Листать вперёд">' + arrow(1) + '</button></div>';
+export const arrows = () => `<div class="arrows"><button data-scroll="-1" aria-label="${tr('Листать назад')}" disabled>${arrow(-1)}</button><button data-scroll="1" aria-label="${tr('Листать вперёд')}">${arrow(1)}</button></div>`;
 
-// ——— Карточки. o: { base, today, now, favs, hot, top }
-const url = (e, o) => `${o.base}/events/${esc(e.id)}`;
+// ——— Карточки. o: { base, site, today, now, favs, hot, top }. base для картинок, site для ссылок: на английской версии он кончается на /en
+const url = (e, o) => `${o.site}/events/${esc(e.id)}`;
 export const blur = e => e.blur ? ` style="background-image:url(data:image/webp;base64,${e.blur})"` : '';
 // Постер целиком поверх собственного размытого фона, без постера — обложка с названием.
 // Постер подходящих пропорций заполняет рамку, остальные видны целиком: на них важный текст.
 export const picture = (e, base, wide) => e.imageUrl
   ? `<img${(wide ? e.ratio >= 1.25 && e.ratio < 2 : e.ratio >= .66 && e.ratio < .95) ? ' class="fill"' : ''} src="${base}${esc(e.thumb || e.imageUrl)}" alt="" loading="lazy" decoding="async">`
   : `<span class="cover" aria-hidden="true"><b>${esc(e.title.split(' — ')[0])}</b><i>${MINI[e.category]}</i></span>`;
-export const favButton = (e, o) => { const on = o.favs?.includes(e.id); return `<button class="fav" data-fav="${esc(e.id)}" aria-label="${on ? 'Убрать из избранного' : 'В избранное'}: ${esc(e.title)}" aria-pressed="${!!on}">${heart}</button>`; };
+export const favButton = (e, o) => { const on = o.favs?.includes(e.id); return `<button class="fav" data-fav="${esc(e.id)}" aria-label="${tr(on ? 'Убрать из избранного' : 'В избранное')}: ${esc(e.title)}" aria-pressed="${!!on}">${heart}</button>`; };
 function badge(e, o) {
-  if (phase(e, o.today, o.now) === 'live') return '<span class="badge live">Идёт сейчас</span>';
+  if (phase(e, o.today, o.now) === 'live') return `<span class="badge live">${tr('Идёт сейчас')}</span>`;
   if (o.hot?.includes(e.id)) return `<span class="badge hot">${flame}HOT</span>`;
-  if (o.top?.includes(e.id)) return '<span class="badge top">Топ-10</span>';
+  if (o.top?.includes(e.id)) return `<span class="badge top">${tr('Топ-10')}</span>`;
   return '';
 }
 export function card(e, o, wide) {
-  const p = priceShort(e.price);
-  return `<article class="ev"><div class="ev-pic ${SLUG[e.category]}"${blur(e)}><a href="${url(e, o)}" tabindex="-1" aria-hidden="true">${picture(e, o.base, wide)}</a>${badge(e, o)}${favButton(e, o)}</div><h4><a href="${url(e, o)}">${esc(e.title)}</a></h4><p class="ev-when">${when(e, o.today)}</p><p class="ev-meta">${esc(ONE[e.category])} · ${esc(e.area)}</p>${p ? `<p class="ev-price${p === 'Бесплатно' ? ' free' : ''}">${p}</p>` : ''}</article>`;
+  const p = priceShort(orig(e).price);
+  return `<article class="ev"><div class="ev-pic ${SLUG[e.category]}"${blur(e)}><a href="${url(e, o)}" tabindex="-1" aria-hidden="true">${picture(e, o.base, wide)}</a>${badge(e, o)}${favButton(e, o)}</div><h4><a href="${url(e, o)}">${esc(e.title)}</a></h4><p class="ev-when">${when(e, o.today)}</p><p class="ev-meta">${esc(tr(ONE[e.category]))} · ${esc(tr(e.area))}</p>${p ? `<p class="ev-price${p === tr('Бесплатно') ? ' free' : ''}">${p}</p>` : ''}</article>`;
 }
 // Строка с маленькой картинкой: для ленты бесплатных событий.
-const row = (e, o) => `<article class="ev-row"><div class="ev-pic ${SLUG[e.category]}"${blur(e)}><a href="${url(e, o)}" tabindex="-1" aria-hidden="true">${e.imageUrl ? picture(e, o.base) : ''}</a></div><div><h4><a href="${url(e, o)}">${esc(e.title)}</a></h4><p class="ev-when">${when(e, o.today)}</p><p class="ev-meta">${esc(ONE[e.category])} · ${esc(e.area)}</p></div>${favButton(e, o)}</article>`;
+const row = (e, o) => `<article class="ev-row"><div class="ev-pic ${SLUG[e.category]}"${blur(e)}><a href="${url(e, o)}" tabindex="-1" aria-hidden="true">${e.imageUrl ? picture(e, o.base) : ''}</a></div><div><h4><a href="${url(e, o)}">${esc(e.title)}</a></h4><p class="ev-when">${when(e, o.today)}</p><p class="ev-meta">${esc(tr(ONE[e.category]))} · ${esc(tr(e.area))}</p></div>${favButton(e, o)}</article>`;
 
 // ——— Ленты
 // У Нового года есть своя страница /new-year, лента на главной ведёт туда. Дата та же, что в data/nye.json.
@@ -125,8 +127,8 @@ export const NYE = '2026-12-31';
 export function lane({ key, title, go = '', total = 0, items, kind = '', note = '', page = '' }, o) {
   if (!items.length) return '';
   if (page) go = '';
-  const href = page ? o.base + page : go && `${o.base}/?${go}#events`, more = go && total > items.length;
-  return `<section class="lane ${kind}" data-lane="${key}" aria-label="${esc(title)}"><div class="lane-head"><h3>${href ? `<a href="${href}"${go && ` data-go="${go}"`}>${esc(title)}${chevron}</a>` : esc(title)}</h3>${note ? `<span class="lane-note">${note}</span>` : ''}${arrows}</div><div class="lane-track">${items.map(e => kind === 'rows' ? row(e, o) : card(e, o, kind === 'wide')).join('')}${more ? `<a class="lane-more" href="${href}" data-go="${go}"><strong>${total}</strong><span>${plural(total)}<br>Смотреть все</span></a>` : page ? `<a class="lane-more" href="${href}"><strong>${+NYE.slice(0, 4) + 1}</strong><span>Сравнить<br>все варианты</span></a>` : ''}</div></section>`;
+  const href = page ? o.site + page : go && `${o.site}/?${go}#events`, more = go && total > items.length;
+  return `<section class="lane ${kind}" data-lane="${key}" aria-label="${esc(title)}"><div class="lane-head"><h3>${href ? `<a href="${href}"${go && ` data-go="${go}"`}>${esc(title)}${chevron}</a>` : esc(title)}</h3>${note ? `<span class="lane-note">${note}</span>` : ''}${arrows()}</div><div class="lane-track">${items.map(e => kind === 'rows' ? row(e, o) : card(e, o, kind === 'wide')).join('')}${more ? `<a class="lane-more" href="${href}" data-go="${go}"><strong>${total}</strong><span>${plural(total)}<br>${tr('Смотреть все')}</span></a>` : page ? `<a class="lane-more" href="${href}"><strong>${+NYE.slice(0, 4) + 1}</strong><span>${tr('Сравнить')}<br>${tr('все варианты')}</span></a>` : ''}</div></section>`;
 }
 // Берёт в ленту разные события: без повторов по названию, сначала с постером и ещё не показанные выше.
 function pick(list, n, used, o, from = o.today) {
@@ -143,43 +145,43 @@ export function feed(events, o, slots = {}) {
   const cat = (key, title, c, opt) => L(key, title, 'cat=' + SLUG[c], { category: c }, opt);
   return [
     slots.favs || '',
-    L('today', 'Сегодня', 'p=today', { period: 'today' }),
-    L('weekend', 'На выходных', 'p=weekend', { period: 'weekend' }, { from: weekend(o.today)[0] }),
+    L('today', tr('Сегодня'), 'p=today', { period: 'today' }),
+    L('weekend', tr('На выходных'), 'p=weekend', { period: 'weekend' }, { from: weekend(o.today)[0] }),
     slots.top || '',
-    left <= 21 ? L('nye', 'Новый год на Пхукете', 'd=' + nye, { date: nye }, { from: nye, page: nye === NYE ? '/new-year' : '', note: left ? `Осталось ${left} ${pluralDays(left)}` : 'Сегодня ночью' }) : '',
-    cat('night', 'Вечеринки', 'Вечеринки'),
-    cat('music', 'Концерты', 'Live music'),
-    L('ru', 'На русском', 'q=ru', { quick: 'ru' }),
+    left <= 21 ? L('nye', tr('Новый год на Пхукете'), 'd=' + nye, { date: nye }, { from: nye, page: nye === NYE ? '/new-year' : '', note: left ? lang === 'en' ? `${left} ${pluralDays(left)} to go` : `Осталось ${left} ${pluralDays(left)}` : tr('Сегодня ночью') }) : '',
+    cat('night', tr('Вечеринки'), 'Вечеринки'),
+    cat('music', tr('Концерты'), 'Live music'),
+    L('ru', tr('На русском'), 'q=ru', { quick: 'ru' }),
     slots.areas || '',
-    L('free', 'Бесплатно', 'q=free', { quick: 'free' }, { kind: 'rows', n: 18 }),
-    cat('food', 'Ужины и бранчи', 'Еда и отдых', { kind: 'wide' }),
-    L('market', 'Рынки и ярмарки', 'q=market', { quick: 'market' }),
-    L('kids', 'С детьми', 'q=kids', { quick: 'kids' }),
-    cat('culture', 'Кино, шоу и выставки', 'Кино и культура', { kind: 'wide' }),
-    cat('sport', 'Спорт, йога и встречи', 'Спорт и встречи'),
+    L('free', tr('Бесплатно'), 'q=free', { quick: 'free' }, { kind: 'rows', n: 18 }),
+    cat('food', tr('Ужины и бранчи'), 'Еда и отдых', { kind: 'wide' }),
+    L('market', tr('Рынки и ярмарки'), 'q=market', { quick: 'market' }),
+    L('kids', tr('С детьми'), 'q=kids', { quick: 'kids' }),
+    cat('culture', tr('Кино, шоу и выставки'), 'Кино и культура', { kind: 'wide' }),
+    cat('sport', tr('Спорт, йога и встречи'), 'Спорт и встречи'),
   ].join('');
 }
 
 // Лента внизу страницы события: что ещё есть в тот же день.
 export function related(events, e, o) {
   const d = e.date < o.today ? o.today : e.date, all = select(events, { ...initialState('all'), date: d }, o.today).filter(x => x.id !== e.id && x.title !== e.title);
-  return lane({ key: 'related', title: d === o.today ? 'Ещё сегодня' : 'Ещё в этот день', go: 'd=' + d, total: all.length, items: pick(all, 10, new Set(), o) }, o);
+  return lane({ key: 'related', title: tr(d === o.today ? 'Ещё сегодня' : 'Ещё в этот день'), go: 'd=' + d, total: all.length, items: pick(all, 10, new Set(), o) }, o);
 }
 export const areaLane = (events, o) => {
   const n = {}; for (const e of select(events, initialState('all'), o.today)) n[e.area] = (n[e.area] || 0) + 1;
   const list = Object.entries(n).sort((a, b) => b[1] - a[1]).slice(0, 12);
-  return `<section class="lane areas" data-lane="areas" aria-label="По районам"><div class="lane-head"><h3>По районам</h3>${arrows}</div><div class="lane-track">${list.map(([a, k]) => { const go = 'a=' + encodeURIComponent(a); return `<a class="area" href="${o.base}/?${go}#events" data-go="${go}"><strong>${esc(a)}</strong><span>${k} ${plural(k)}</span></a>`; }).join('')}</div></section>`;
+  return `<section class="lane areas" data-lane="areas" aria-label="${tr('По районам')}"><div class="lane-head"><h3>${tr('По районам')}</h3>${arrows()}</div><div class="lane-track">${list.map(([a, k]) => { const go = 'a=' + encodeURIComponent(a); return `<a class="area" href="${o.site}/?${go}#events" data-go="${go}"><strong>${esc(tr(a))}</strong><span>${k} ${plural(k)}</span></a>`; }).join('')}</div></section>`;
 };
 
 // ——— Полный список и полоса дат
 export function groups(list, o, sort = 'date') {
-  if (!list.length) return '<div class="empty"><h3>Ничего не нашлось</h3><p>Попробуй другой день, район или категорию.</p><button class="button orange" data-reset>Сбросить фильтры</button></div>';
+  if (!list.length) return `<div class="empty"><h3>${tr('Ничего не нашлось')}</h3><p>${tr('Попробуй другой день, район или категорию.')}</p><button class="button orange" data-reset>${tr('Сбросить фильтры')}</button></div>`;
   const grid = l => `<div class="ev-grid">${l.map(e => card(e, o)).join('')}</div>`;
   if (sort !== 'date') return grid(list);
   const by = {};
   for (const e of list) (by[e.date < o.today ? o.today : e.date] ||= []).push(e);
   const t1 = addDays(o.today, 1);
-  return Object.entries(by).map(([d, l]) => `<section class="date-group"><h3 class="day-title">${d === o.today ? 'Сегодня' : d === t1 ? 'Завтра' : longDate(d)} ${d === o.today || d === t1 ? `<span>${longDate(d)}</span>` : ''}</h3>${grid(l)}</section>`).join('');
+  return Object.entries(by).map(([d, l]) => `<section class="date-group"><h3 class="day-title">${d === o.today ? tr('Сегодня') : d === t1 ? tr('Завтра') : longDate(d)} ${d === o.today || d === t1 ? `<span>${longDate(d)}</span>` : ''}</h3>${grid(l)}</section>`).join('');
 }
 export const dateStrip = (today, sel) => Array.from({ length: 21 }, (_, i) => addDays(today, i)).map((d, i) => {
   const off = [0, 6].includes(noon(d).getUTCDay());

@@ -1,5 +1,5 @@
 // Фильтры страницы «Новый год на Пхукете». Живут в адресе: выборкой можно поделиться.
-import { form } from './lib.mjs';
+import { word } from './i18n.mjs';
 
 const root = document.querySelector('[data-nye-list]'), $ = q => root.querySelector(q), all = q => [...root.querySelectorAll(q)];
 const grid = $('.ev-grid'), cards = all('[data-nye]').map((el, i) => ({ el, i, sums: Object.fromEntries(el.dataset.nye.split(' ').map(x => x.split(':'))), ...el.dataset }));
@@ -28,7 +28,7 @@ function draw() {
   for (const k of ['f', 'b']) all(`[data-nye-${k}]`).forEach(b => b.setAttribute('aria-pressed', b.getAttribute('data-nye-' + k) === s[k]));
   for (const k of ['kids', 'ru']) $(`[data-nye-${k}]`).setAttribute('aria-pressed', !!s[k]);
   area.value = s.a; sort.value = s.sort;
-  $('.results-count').textContent = `${n} ${form(n, 'вариант', 'варианта', 'вариантов')}`;
+  $('.results-count').textContent = `${n} ${word(n, 'вариант', 'варианта', 'вариантов', 'option')}`;
   $('[data-nye-empty]').hidden = n > 0; $('.results-bar [data-nye-reset]').hidden = !['f', 'b', 'a', 'kids', 'ru'].some(k => s[k]);
 }
 function update(x) {

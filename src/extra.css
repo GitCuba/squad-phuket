@@ -337,3 +337,9 @@
 .cal a:hover{background:#f1eee6}
 .cal small{padding-bottom:4px;color:var(--muted);font-size:13px}
 @media (max-width:690px){.event-actions{gap:8px;margin:-14px 0 22px}.event-actions>*{flex:1 1 0}.event-actions .button{width:100%;padding:13px 8px;gap:7px;white-space:nowrap}.cal>div{left:auto;right:0}}
+
+/* ——— Переключатель языка */
+.lang{display:grid;place-items:center;min-width:44px;height:44px;border-radius:10px;font-size:14px;font-weight:800;color:var(--ink);text-decoration:none}
+.lang:hover{background:#ebe7dd}
+.lang:focus-visible{outline:3px solid #ff8b50;outline-offset:2px}
+@media (max-width:690px){.header-actions{gap:4px}.lang{min-width:40px;height:40px}.header-cta svg{display:none}}
