@@ -287,3 +287,40 @@
 .invite-close:hover{background:#ebe8df}
 
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ev-pic>a,.badge.live::before,.fav svg{transition:none!important;animation:none!important}}
+
+/* ——— Новый год на Пхукете */
+.nye-hero{position:relative;overflow:hidden;padding:54px 50px 50px;color:#fff;background:linear-gradient(120deg,#14182b 20%,#2b2340 65%,#5a2b33);border-radius:20px}
+.nye-hero>:not(svg){position:relative}
+.nye-hero .overline{margin:0 0 14px;color:#ffa88d}
+.nye-hero h1{font-size:clamp(42px,6.4vw,82px);font-weight:900;line-height:.98}
+.nye-hero .lead{max-width:560px;margin-top:20px;color:#e6e2ec}
+.nye-sky{position:absolute;right:0;top:0;height:100%;max-width:58%}
+.nye-sky g{animation:nye-burst 4.5s ease-in-out infinite;transform-box:fill-box}
+@keyframes nye-burst{0%,100%{opacity:.55}45%{opacity:1}}
+.nye-filters{display:grid;gap:12px;margin:30px 0 26px}
+.nye-row{display:flex;flex-wrap:wrap;gap:8px}
+.nye-row .chip,.nye-row select{padding:10px 16px;border:0;border-radius:12px;background:#ebe8df;color:var(--ink);font-size:15px}
+.nye-row select{font-weight:700}
+.nye-row .chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.nye .ev[hidden],.nye .empty[hidden]{display:none}
+.nye .ev h3{display:-webkit-box;margin:12px 0 5px;overflow:hidden;font-size:17px;font-weight:800;line-height:1.22;letter-spacing:-.02em;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+.nye .ev h3 a:hover{color:#b34123}
+.nye .ev-price{line-height:1.3}
+.nye .ev-price small{display:block;color:var(--muted);font-size:13px;font-weight:400}
+.nye .ev-price.none{color:var(--muted);font-size:14px;font-weight:400}
+.nye-note{margin-top:4px;color:#6a4a3f;font-size:13.5px;line-height:1.35}
+.nye-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.nye-tags span{padding:3px 8px;background:#ebe8df;border-radius:6px;font-size:12.5px;font-weight:700}
+.nye [data-sold] .ev-pic img{opacity:.55}
+.nye-help{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;margin-top:60px}
+.nye-help>div{padding:34px 36px;background:#eeece5;border-radius:18px}
+.nye-help h2{margin-bottom:18px;font-size:28px;font-weight:900}
+.nye-help dl{margin:0}
+.nye-help dt{font-weight:800}
+.nye-help dd{margin:4px 0 16px;color:#55584f;font-size:15.5px;line-height:1.5}
+.nye-help .nye-chat{color:#fff;background:var(--dark)}
+.nye-chat p{margin-bottom:22px;color:#d9dbd3}
+.nye-more{margin-top:26px}
+@media (max-width:860px){.nye-help{grid-template-columns:1fr;gap:14px;margin-top:44px}.nye-help>div{padding:26px 22px}}
+@media (max-width:690px){.nye.subpage{padding-top:16px}.nye-hero{padding:136px 22px 28px}.nye-sky{right:-24px;top:-58px;height:222px;max-width:none}.nye-filters{margin:20px 0}.nye-row{flex-wrap:nowrap}.nye-row .chip,.nye-row select{flex:none;padding:10px 14px;font-size:14px}.nye-row select{flex:1 1 0;min-width:0}}
+@media (prefers-reduced-motion:reduce){.nye-sky g{animation:none}}

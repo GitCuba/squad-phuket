@@ -1,6 +1,7 @@
 // Сборка сайта: node build.mjs. BASE нужен только для предпросмотра в подпапке.
 import fs from 'node:fs';
-import { CATEGORIES, CAT_LABEL, SLUG, TAGS, PERIODS, QUICK, esc, todayPhuket, longDate, range, when, priceShort, select, initialState, groups, dateStrip, plural, flame, arrows, picture, blur, feed, related, areaLane } from './src/lib.mjs';
+import { CATEGORIES, CAT_LABEL, SLUG, TAGS, PERIODS, QUICK, esc, todayPhuket, longDate, range, when, priceShort, select, NYE, daysBetween, initialState, groups, dateStrip, plural, flame, arrows, picture, blur, feed, related, areaLane } from './src/lib.mjs';
+import { variants, nyePage } from './src/nye.mjs';
 
 const SITE = 'https://squadphuket.com', LIVE = 'https://squad-phuket.iridescentpony3.chatgpt.site';
 const BASE = process.env.BASE || '', OUT = 'dist', today = todayPhuket();
@@ -28,6 +29,9 @@ for (const p of pins) {
   if (isNaN(Date.parse(p.until))) errors.push(`закреп ${p.id}: неверное until`);
   if (!fs.existsSync('public' + p.poster)) errors.push(`закреп ${p.id}: нет файла постера`);
 }
+const nye = JSON.parse(read('data/nye.json')), nyeIds = [...nye.items.map(x => x.id), ...nye.skip];
+if (nye.date !== NYE) errors.push('Дата в data/nye.json и NYE в src/lib.mjs должны совпадать');
+if (new Set(nyeIds).size !== nyeIds.length) errors.push('data/nye.json: повтор id');
 const topList = JSON.parse(read('data/top.json'));
 for (const t of topList) if (!t.why) errors.push(`топ-10 ${t.id}: нет поля why`);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
@@ -95,7 +99,7 @@ const version = Date.now().toString(36);
 fs.rmSync(OUT, { recursive: true, force: true }); fs.cpSync('public', OUT, { recursive: true });
 if (fs.existsSync(THUMBS + '/t')) fs.cpSync(THUMBS + '/t', OUT + '/posters/t', { recursive: true });
 write('style.css', (read('src/base.css') + '\n' + read('src/extra.css')).replaceAll('/images/phuket-sunset.png', BASE + '/images/phuket-sunset.jpg'));
-for (const f of ['app.js', 'lib.mjs', 'map.mjs']) write('js/' + f.replace('.mjs', '.js'), read('src/' + f).replace(/'\.\/(lib|map)\.mjs'/g, `'./$1.js?v=${version}'`));
+for (const f of ['app.js', 'nye.js', 'lib.mjs', 'map.mjs']) write('js/' + f.replace('.mjs', '.js'), read('src/' + f).replace(/'\.\/(lib|map)\.mjs'/g, `'./$1.js?v=${version}'`));
 write('api/events.json', JSON.stringify({ updatedAt, timezone: 'Asia/Bangkok', events }));
 // Закрепы и топ-10 для приложения. Срок и даты оно проверяет само, поэтому топ отдаём вместе с запасом.
 write('api/home.json', JSON.stringify({ updatedAt, pinned: live, top: topList }));
@@ -108,6 +112,16 @@ page('/weekend', 'Куда пойти на Пхукете на выходных 
 page('/guide', 'Чем заняться на Пхукете — идеи на каждый день | Squad Phuket', 'Что посмотреть и куда сходить на Пхукете: Old Town, пляжи, закат Promthep Cape, ночные рынки и афиша.', read('src/guide.html'));
 page('/top-10', `${topTitle} на Пхукете | Squad Phuket`, 'Куда сходить на Пхукете: главные концерты, вечеринки и бесплатные события в подборке Squad Phuket.', topPage,
   ld({ '@type': 'ItemList', name: `${topTitle} на Пхукете`, itemListElement: top.map(({ e }, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/events/${e.id}`, name: e.title })) }), top.find(t => t.e.imageUrl)?.e.imageUrl);
+// Новый год: после праздника адрес ведёт на главную.
+const nyeList = variants(nye, events, today), day = d => new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', timeZone: 'Asia/Bangkok' }).format(new Date(d));
+if (today <= NYE) {
+  const seen = nyeList.map(v => v.e.verifiedAt).sort((a, b) => Date.parse(a) - Date.parse(b)), [a, b] = [day(seen[0]), day(seen.at(-1))];
+  const checked = a === b ? a : a.split(' ')[1] === b.split(' ')[1] ? `${a.split(' ')[0]}–${b}` : `${a} – ${b}`;
+  page('/new-year', 'Новый год 2027 на Пхукете: куда пойти 31 декабря, цены | Squad Phuket', `Где встретить Новый год на Пхукете: ${nyeList.length} вечеринок, ужинов, концертов и салютов. Цены, районы, варианты с детьми и бесплатные.`, nyePage(nyeList, o, { left: daysBetween(today, NYE), checked }),
+    `<script type="module" src="/js/nye.js?v=${version}"></script>` + ld({ '@type': 'ItemList', name: 'Новый год 2027 на Пхукете', itemListElement: nyeList.map(({ e }, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}/events/${e.id}`, name: e.title })) }), nyeList.find(v => v.party && v.e.imageUrl)?.e.imageUrl);
+  const miss = events.filter(e => e.date === NYE && !nyeIds.includes(e.id)).map(e => e.id);
+  if (miss.length) console.log('Нет в data/nye.json, на странице Нового года их не видно: ' + miss.join(', '));
+} else write('new-year.html', `<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/"><title>Squad Phuket</title></head><body><a href="/">Афиша Пхукета</a></body></html>`);
 for (const e of events) page('/events/' + e.id, `${e.title} — ${range(e)} | Squad Phuket`, e.description, eventPage(e),
   ld({ '@type': 'Event', name: e.title, startDate: e.date, ...(e.endDate && { endDate: e.endDate }), eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode', location: { '@type': 'Place', name: e.venue, address: { '@type': 'PostalAddress', addressLocality: 'Phuket', addressRegion: e.area, addressCountry: 'TH' } }, description: e.description, ...(e.imageUrl && { image: SITE + e.imageUrl }), url: `${SITE}/events/${e.id}` }), live.find(p => p.id === e.id)?.poster || e.imageUrl);
 page('/404', 'Страница не найдена | Squad Phuket', 'Такой страницы нет.', '<main class="wrap subpage"><div class="detail-cover"><p class="overline">404</p><h1>Страница не найдена<span>.</span></h1><p>Возможно, событие уже прошло и его убрали из афиши.</p></div><p><a class="button orange" href="/">Открыть афишу</a></p></main>');
@@ -116,5 +130,5 @@ write('nearby.html', `<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"
 <dialog class="invite" aria-labelledby="invite-title"><button class="invite-close" data-map aria-label="Закрыть и открыть карту"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button><span class="brand-mark" aria-hidden="true">S<span>.</span></span><h1 id="invite-title">Компания собирается в чате</h1><p>Вступай в Telegram-чат Squad Phuket: напиши, куда идёшь, и найди тех, кто идёт туда же.</p><a class="button orange" href="${TG}" ${ext} autofocus>${plane} Вступить в чат</a><button class="button invite-map" data-map>Посмотреть карту участников</button></dialog>
 <script>if(invite){const f=document.createElement('iframe');f.src=live;f.title='Карта участников';f.tabIndex=-1;f.setAttribute('sandbox','allow-scripts allow-same-origin');document.body.append(f);const d=document.querySelector('dialog');d.addEventListener('close',()=>location.replace(live));d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-map]'))d.close()});d.showModal()}</script></body></html>`);
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /nearby\n\nSitemap: ${SITE}/sitemap.xml\n`);
-write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/today', '/weekend', '/top-10', '/guide', ...upcoming.map(e => '/events/' + e.id)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${updatedAt}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['/', '/today', '/weekend', ...(today <= NYE ? ['/new-year'] : []), '/top-10', '/guide', ...upcoming.map(e => '/events/' + e.id)].map(u => `<url><loc>${SITE}${u}</loc><lastmod>${updatedAt}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 console.log(`Готово: ${events.length} событий, ${upcoming.length} актуальных, закрепов ${live.length}.`);

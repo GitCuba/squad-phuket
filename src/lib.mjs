@@ -29,8 +29,9 @@ export function weekend(d) {
   const f = addDays(d, (5 - w + 7) % 7);
   return [f, addDays(f, 2)];
 }
-export const plural = n => n % 100 >= 11 && n % 100 <= 14 ? 'событий' : n % 10 === 1 ? 'событие' : n % 10 >= 2 && n % 10 <= 4 ? 'события' : 'событий';
-const pluralDays = n => n % 100 >= 11 && n % 100 <= 14 ? 'дней' : n % 10 === 1 ? 'день' : n % 10 >= 2 && n % 10 <= 4 ? 'дня' : 'дней';
+export const form = (n, one, few, many) => n % 100 >= 11 && n % 100 <= 14 ? many : n % 10 === 1 ? one : n % 10 >= 2 && n % 10 <= 4 ? few : many;
+export const plural = n => form(n, 'событие', 'события', 'событий');
+export const pluralDays = n => form(n, 'день', 'дня', 'дней');
 
 // ——— Цена и время для карточек
 const isFree = p => /^(бесплатно(?:$|[\s;,.])|бесплатный вход|вход бесплатный|свободный вход|вход свободный|free entry|free admission|free$)/i.test(p.trim())
@@ -119,10 +120,13 @@ export function card(e, o, wide) {
 const row = (e, o) => `<article class="ev-row"><div class="ev-pic ${SLUG[e.category]}"${blur(e)}><a href="${url(e, o)}" tabindex="-1" aria-hidden="true">${e.imageUrl ? picture(e, o.base) : ''}</a></div><div><h4><a href="${url(e, o)}">${esc(e.title)}</a></h4><p class="ev-when">${when(e, o.today)}</p><p class="ev-meta">${esc(ONE[e.category])} · ${esc(e.area)}</p></div>${favButton(e, o)}</article>`;
 
 // ——— Ленты
-export function lane({ key, title, go = '', total = 0, items, kind = '', note = '' }, o) {
+// У Нового года есть своя страница /new-year, лента на главной ведёт туда. Дата та же, что в data/nye.json.
+export const NYE = '2026-12-31';
+export function lane({ key, title, go = '', total = 0, items, kind = '', note = '', page = '' }, o) {
   if (!items.length) return '';
-  const href = go && `${o.base}/?${go}#events`, more = go && total > items.length;
-  return `<section class="lane ${kind}" data-lane="${key}" aria-label="${esc(title)}"><div class="lane-head"><h3>${go ? `<a href="${href}" data-go="${go}">${esc(title)}${chevron}</a>` : esc(title)}</h3>${note ? `<span class="lane-note">${note}</span>` : ''}${arrows}</div><div class="lane-track">${items.map(e => kind === 'rows' ? row(e, o) : card(e, o, kind === 'wide')).join('')}${more ? `<a class="lane-more" href="${href}" data-go="${go}"><strong>${total}</strong><span>${plural(total)}<br>Смотреть все</span></a>` : ''}</div></section>`;
+  if (page) go = '';
+  const href = page ? o.base + page : go && `${o.base}/?${go}#events`, more = go && total > items.length;
+  return `<section class="lane ${kind}" data-lane="${key}" aria-label="${esc(title)}"><div class="lane-head"><h3>${href ? `<a href="${href}"${go && ` data-go="${go}"`}>${esc(title)}${chevron}</a>` : esc(title)}</h3>${note ? `<span class="lane-note">${note}</span>` : ''}${arrows}</div><div class="lane-track">${items.map(e => kind === 'rows' ? row(e, o) : card(e, o, kind === 'wide')).join('')}${more ? `<a class="lane-more" href="${href}" data-go="${go}"><strong>${total}</strong><span>${plural(total)}<br>Смотреть все</span></a>` : page ? `<a class="lane-more" href="${href}"><strong>${+NYE.slice(0, 4) + 1}</strong><span>Сравнить<br>все варианты</span></a>` : ''}</div></section>`;
 }
 // Берёт в ленту разные события: без повторов по названию, сначала с постером и ещё не показанные выше.
 function pick(list, n, used, o, from = o.today) {
@@ -142,7 +146,7 @@ export function feed(events, o, slots = {}) {
     L('today', 'Сегодня', 'p=today', { period: 'today' }),
     L('weekend', 'На выходных', 'p=weekend', { period: 'weekend' }, { from: weekend(o.today)[0] }),
     slots.top || '',
-    left <= 21 ? L('nye', 'Новый год на Пхукете', 'd=' + nye, { date: nye }, { from: nye, note: left ? `Осталось ${left} ${pluralDays(left)}` : 'Сегодня ночью' }) : '',
+    left <= 21 ? L('nye', 'Новый год на Пхукете', 'd=' + nye, { date: nye }, { from: nye, page: nye === NYE ? '/new-year' : '', note: left ? `Осталось ${left} ${pluralDays(left)}` : 'Сегодня ночью' }) : '',
     cat('night', 'Вечеринки', 'Вечеринки'),
     cat('music', 'Концерты', 'Live music'),
     L('ru', 'На русском', 'q=ru', { quick: 'ru' }),
