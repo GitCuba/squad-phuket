@@ -4,6 +4,7 @@ import { CATEGORIES, PERIODS, QUICK, esc, todayPhuket, longDate, range, select, 
 
 const SITE = 'https://squadphuket.com', LIVE = 'https://squad-phuket.iridescentpony3.chatgpt.site';
 const BASE = process.env.BASE || '', OUT = 'dist', today = todayPhuket();
+if (BASE && !/^\/[a-z0-9-]+$/.test(BASE)) { console.error('Неверный BASE: ' + BASE); process.exit(1); }
 const TG = 'https://t.me/+QcJ_IPmFElE3Zjli', read = p => fs.readFileSync(p, 'utf8');
 const { events, updatedAt } = JSON.parse(read('data/events.json'));
 
