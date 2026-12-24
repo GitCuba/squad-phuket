@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T11:04:48.488Z",
+ "updatedAt": "2026-12-24T15:07:18.000Z",
  "timezone": "Asia/Bangkok",
  "events": [
   {
@@ -8091,6 +8091,678 @@
    "sourceName": "AnyPlans / Rawai Boxing Stadium",
    "verifiedAt": "2026-12-22T17:04:00.000Z",
    "official": false
+  },
+  {
+   "id": "vanya-dmitrienko-lotus-jan6",
+   "title": "Ваня Дмитриенко — концерт",
+   "date": "2027-01-06",
+   "time": "19:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 800; фан-зона ฿3 000, отдельные места от ฿4 000",
+   "description": "Сольный концерт с живой группой: «Венера-Юпитер», «Шёлк», «Лего», «Вишнёвый» и песни из сериала «Плакса». 12+.",
+   "source": "https://lotusarena.com/ru/events/76----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/95bcb627d5.webp",
+   "imageSource": "https://back.lotusarena.com/media/242",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "big-baby-tape-sroast-jan7",
+   "title": "Big Baby Tape — концерт",
+   "date": "2027-01-07",
+   "time": "20:00; двери с 18:00",
+   "venue": "SROAST STAGE (Wave Club Phuket), 2/21 Sirirat Road",
+   "area": "Патонг",
+   "category": "Live music",
+   "price": "От ฿2 461; фан-зона ฿3 210",
+   "description": "Большой сольный концерт рэпера Big Baby Tape в Патонге. 12+, на входе нужен документ с фото.",
+   "source": "https://lotusarena.com/ru/events/134-big-baby-tape--",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/974eee2a7a.webp",
+   "imageSource": "https://back.lotusarena.com/media/394",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "guf-lotus-jan7",
+   "title": "GUF — концерт",
+   "date": "2027-01-07",
+   "time": "20:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 200; наличие зависит от зоны",
+   "description": "Сольный концерт одного из самых известных рэперов на русском языке, с треками разных лет.",
+   "source": "https://lotusarena.com/ru/events/40-guf--",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/c10db33c42.webp",
+   "imageSource": "https://back.lotusarena.com/media/125",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "astana-ramada-jan8",
+   "title": "Команда «Астана» — юмористическое шоу",
+   "date": "2027-01-08",
+   "time": "19:00–21:00; двери с 18:30",
+   "venue": "Ramada Plaza by Wyndham Chao Fah, 88/99 Moo 2, Chaofah West Road",
+   "area": "Вичит",
+   "category": "Кино и культура",
+   "price": "฿1 500–3 250; наличие зависит от места",
+   "description": "Юмористическое шоу команды из Казахстана: шутки, миниатюры и импровизация в духе КВН. На русском языке.",
+   "source": "https://lotusarena.com/ru/events/144----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/37cadc95b9.webp",
+   "imageSource": "https://back.lotusarena.com/media/426",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "macan-lotus-jan8",
+   "title": "MACAN — концерт",
+   "date": "2027-01-08",
+   "time": "19:00–22:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 700; фан-зона от ฿3 000, цена растёт по мере продаж",
+   "description": "Большой сольный концерт MACAN с главными хитами в рамках тура 2027 года.",
+   "source": "https://lotusarena.com/ru/events/56-macan--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/a79907b496.webp",
+   "imageSource": "https://back.lotusarena.com/media/445",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "basta-lotus-jan9",
+   "title": "Баста — концерт",
+   "date": "2027-01-09",
+   "time": "20:00–22:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿3 500; фан-зона ฿4 600",
+   "description": "Большой сольный концерт Басты: главные песни разных лет и новые треки, со световым шоу и пиротехникой.",
+   "source": "https://lotusarena.com/ru/events/127---",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/95e3c943b3.webp",
+   "imageSource": "https://back.lotusarena.com/media/371",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "viki-show-royal-jan10",
+   "title": "Вики Шоу — семейный концерт",
+   "date": "2027-01-10",
+   "time": "17:00–18:30",
+   "venue": "Royal Phuket City Hotel, 154 Phang-Nga Road, Talat Yai",
+   "area": "Пхукет-таун",
+   "category": "Live music",
+   "price": "฿2 300–4 800; наличие зависит от места",
+   "description": "Музыкальное шоу певицы и блогера для всей семьи: песни, танцы и сюрпризы. 0+. Дети младше 12 лет проходят только со взрослым, взрослому нужен свой билет.",
+   "source": "https://lotusarena.com/ru/events/129----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/642a0bd052.webp",
+   "imageSource": "https://back.lotusarena.com/media/381",
+   "tags": [
+    "ru",
+    "kids"
+   ]
+  },
+  {
+   "id": "niletto-lotus-jan10",
+   "title": "NILETTO — концерт",
+   "date": "2027-01-10",
+   "time": "19:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 800; фан-зона ฿3 000, отдельные места от ฿4 000",
+   "description": "Сольный концерт NILETTO: «Любимка», «Худи», «Громче города» и другие песни. 12+.",
+   "source": "https://lotusarena.com/ru/events/99-niletto--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/0474958b99.webp",
+   "imageSource": "https://back.lotusarena.com/media/316",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "skryptonite-lotus-jan11",
+   "title": "Скриптонит — концерт",
+   "date": "2027-01-11",
+   "time": "20:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿2 347; цена привязана к курсу евро и немного меняется",
+   "description": "Концерт Скриптонита на Lotus Arena. Детям от 6 лет можно со взрослым, у которого тоже есть билет.",
+   "source": "https://lotusarena.com/ru/events/124-skryptonite",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/85182abdd3.webp",
+   "imageSource": "https://back.lotusarena.com/media/368",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "fight-nights-146-lotus-jan12",
+   "title": "Fight Nights 146: Warrior Island — турнир по боям",
+   "date": "2027-01-12",
+   "time": "19:00–22:00; двери с 17:00, на постере начало в 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Спорт и встречи",
+   "price": "От ฿3 000; наличие зависит от зоны",
+   "description": "Международный бойцовский турнир лиги Fight Nights. Главный бой вечера: Максим Буторин (Россия) против Дугласа Лимы (Бразилия).",
+   "source": "https://lotusarena.com/ru/events/133-fight-nights-146-warrior-island-maxim-bu",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/f186d6af98.webp",
+   "imageSource": "https://back.lotusarena.com/media/422"
+  },
+  {
+   "id": "gorilla-glue-lil-nakur-lava-jan12",
+   "title": "GORILLA GLUE & LIL NAKUR — концерт",
+   "date": "2027-01-12",
+   "time": "20:00–00:00",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿700 по раннему билету; танцпол ฿1 000, фан-зона ฿1 200",
+   "description": "Русскоязычный хип-хоп: трэп с аккордеоном и плотным басом. Концерт в рамках мирового тура.",
+   "source": "https://lotusarena.com/ru/events/111-gorilla-glue--lil-nakur-world-tour--phuk",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/0c3045830f.webp",
+   "imageSource": "https://back.lotusarena.com/media/323",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "ddt-lotus-jan13",
+   "title": "ДДТ — концерт",
+   "date": "2027-01-13",
+   "time": "19:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 500; наличие зависит от зоны",
+   "description": "Большой концерт группы Юрия Шевчука: новые песни и любимые хиты русского рока.",
+   "source": "https://lotusarena.com/ru/events/47-ddt-group-phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/c6fcae06a6.webp",
+   "imageSource": "https://back.lotusarena.com/media/149",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "daft-funk-live-banana-jan14",
+   "title": "Daft Funk Live — трибьют Daft Punk",
+   "date": "2027-01-14",
+   "time": "17:00–03:00 по билетной странице; на постере двери с 21:00, время уточнить",
+   "venue": "BANANA Beach Club by Sollis 2.0, Banana Beach, Layan",
+   "area": "Лаян",
+   "category": "Live music",
+   "price": "От ฿1 400; наличие зависит от тарифа",
+   "description": "Живое шоу-посвящение Daft Punk: музыканты в шлемах, световое шоу и самые известные треки дуэта.",
+   "source": "https://lotusarena.com/ru/events/62-daft-funk-live--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/428205de7c.webp",
+   "imageSource": "https://back.lotusarena.com/media/221"
+  },
+  {
+   "id": "poshlaya-molly-lotus-jan14",
+   "title": "Пошлая Молли — концерт",
+   "date": "2027-01-14",
+   "time": "18:00–22:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 500; фан-зона ฿2 000, супер фан-зона ฿3 000",
+   "description": "Концерт к десятилетию группы: главные хиты и редкие треки.",
+   "source": "https://lotusarena.com/ru/events/95----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/506280ff71.webp",
+   "imageSource": "https://back.lotusarena.com/media/286",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "nervy-lava-jan15",
+   "title": "Нервы — концерт",
+   "date": "2027-01-15",
+   "time": "19:00–21:30",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿1 900; отдельные места от ฿5 500",
+   "description": "Рок-группа «Нервы» играет живой концерт в LAVA: громкие гитары и песни, которые поют всем залом.",
+   "source": "https://lotusarena.com/ru/events/104-nervy--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/7d8d6d277c.webp",
+   "imageSource": "https://back.lotusarena.com/media/301",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "random-fest-sroast-jan15",
+   "title": "RANDOM FEST: OG Buda, MAYOT, Toxi$ и другие",
+   "date": "2027-01-15",
+   "time": "19:00–23:00; двери с 17:00, потом афтепати",
+   "venue": "SROAST STAGE (Wave Club Phuket), 2/21 Sirirat Road",
+   "area": "Патонг",
+   "category": "Фестивали",
+   "price": "От ฿1 600; фан-зона ฿3 100",
+   "description": "Хип-хоп фестиваль впервые в Таиланде. Выступают OG Buda, MAYOT, Toxi$, 163ONMYNECK, Inst Rinna и Джон Гарик. 12+, на входе нужен документ с фото.",
+   "source": "https://lotusarena.com/ru/events/153-random-fest--phuket-og-buda-toxi-mayot-1",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/d02d4f61bd.webp",
+   "imageSource": "https://back.lotusarena.com/media/452",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "komnata-kultury-lotus-jan16",
+   "title": "Женя Трофимов и «Комната культуры» — концерт",
+   "date": "2027-01-16",
+   "time": "20:00–23:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 200; фан-зона ฿1 700, супер фан-зона ฿2 000",
+   "description": "Вечер тёплых песен: «Поезда», «Привет», «Нравится», «Море» и другие.",
+   "source": "https://lotusarena.com/ru/events/82----",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/885d63e027.webp",
+   "imageSource": "https://back.lotusarena.com/media/408",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "linda-lava-jan17",
+   "title": "Линда — концерт",
+   "date": "2027-01-17",
+   "time": "19:45–22:00",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿1 500; столы от ฿35 000",
+   "description": "«Ворона», «Мало огня», «Цепи и кольца», «Северный ветер» и другие песни вживую.",
+   "source": "https://lotusarena.com/ru/events/53-linda--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/043aaaa2fa.webp",
+   "imageSource": "https://back.lotusarena.com/media/267",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "navai-lotus-jan17",
+   "title": "NAVAI — концерт",
+   "date": "2027-01-17",
+   "time": "20:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿722; цена привязана к курсу евро и немного меняется",
+   "description": "Сольный концерт с песнями из нового альбома и хитами. Дети 3–6 лет бесплатно на руках у взрослого, 7–11 лет только на трибуны со своим билетом и со взрослым.",
+   "source": "https://lotusarena.com/ru/events/126-navai--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/998c9d2ec4.webp",
+   "imageSource": "https://back.lotusarena.com/media/370",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "mr-credo-lotus-jan18",
+   "title": "Mr. Credo — концерт",
+   "date": "2027-01-18",
+   "time": "20:00–22:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿2 000; фан-зона ฿3 000, отдельные места от ฿4 000",
+   "description": "Золотые хиты 90-х: «Медляк», «Мама Азия», «Воздушный шар», «Чудная долина» и другие. 18+.",
+   "source": "https://lotusarena.com/ru/events/140-mr-credo--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/a35a4aea55.webp",
+   "imageSource": "https://back.lotusarena.com/media/411",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "platina-lava-jan19",
+   "title": "Платина — концерт",
+   "date": "2027-01-19",
+   "time": "20:00–22:30",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿1 800; отдельные места от ฿4 400",
+   "description": "Сольный концерт рэпера Платины в рамках азиатского тура.",
+   "source": "https://lotusarena.com/ru/events/103-platina--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/5d1f4bc862.webp",
+   "imageSource": "https://back.lotusarena.com/media/300",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "shevchuk-ramada-jan20",
+   "title": "Никита Шевчук — стендап «Фантазёр»",
+   "date": "2027-01-20",
+   "time": "19:00–21:00; двери с 18:00",
+   "venue": "Ramada Plaza by Wyndham Chao Fah, 88/99 Moo 2, Chaofah West Road",
+   "area": "Вичит",
+   "category": "Кино и культура",
+   "price": "฿1 400–2 800; наличие зависит от места",
+   "description": "Новая сольная программа с шутками, которых ещё нет в интернете. На русском языке, 18+.",
+   "source": "https://lotusarena.com/ru/events/106----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/8cda9dd0f4.webp",
+   "imageSource": "https://back.lotusarena.com/media/306",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "nicole-scherzinger-lotus-jan20",
+   "title": "Nicole Scherzinger — концерт",
+   "date": "2027-01-20",
+   "time": "20:00; двери с 17:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿2 816; цена привязана к курсу евро и немного меняется",
+   "description": "Николь Шерзингер, солистка The Pussycat Dolls, с живым концертом и любимыми хитами.",
+   "source": "https://lotusarena.com/ru/events/137-nicole-scherzinger--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/6a232a18e5.webp",
+   "imageSource": "https://back.lotusarena.com/media/398"
+  },
+  {
+   "id": "big-standup-lava-jan21",
+   "title": "Большой стендап: Гурбанов, Найданов, Жаров",
+   "date": "2027-01-21",
+   "time": "20:00–22:00; сбор с 19:00",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Кино и культура",
+   "price": "฿1 000–2 500; наличие зависит от места",
+   "description": "Амир Гурбанов, Александр Найданов и Алексей Жаров в одном концерте: шутки, импровизация и общение с залом. На русском языке.",
+   "source": "https://lotusarena.com/ru/events/130----2101--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/7c13088d05.webp",
+   "imageSource": "https://back.lotusarena.com/media/410",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "xolidayboy-lotus-jan23",
+   "title": "XOLIDAYBOY — концерт",
+   "date": "2027-01-23",
+   "time": "20:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 700; фан-зона ฿2 500, супер фан-зона ฿3 000",
+   "description": "Первый большой концерт артиста в Азии: «Моя хулиганка», «Пожары» и другие песни.",
+   "source": "https://lotusarena.com/ru/events/61-xolidayboy--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/ff16c742bb.webp",
+   "imageSource": "https://back.lotusarena.com/media/409",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "icegergert-lava-jan24",
+   "title": "ICEGERGERT — клубное шоу",
+   "date": "2027-01-24",
+   "time": "21:00–23:45",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿1 700; фан-зона ฿2 800, отдельные места от ฿4 400",
+   "description": "Клубный концерт рэпера с главными хитами. 18+.",
+   "source": "https://lotusarena.com/ru/events/66-icegergert--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/0fd10b54bf.webp",
+   "imageSource": "https://back.lotusarena.com/media/404",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "akhmedova-royal-jan25",
+   "title": "Юлия Ахмедова — стендап",
+   "date": "2027-01-25",
+   "time": "19:00–21:00",
+   "venue": "Royal Phuket City Hotel, 154 Phang-Nga Road, Talat Yai",
+   "area": "Пхукет-таун",
+   "category": "Кино и культура",
+   "price": "฿2 000–8 000; наличие зависит от места",
+   "description": "Новый сольный концерт: честно и смешно о том, что обычно оставляют для разговоров с друзьями. На русском языке, 18+.",
+   "source": "https://lotusarena.com/ru/events/149---phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/0ad29de800.webp",
+   "imageSource": "https://back.lotusarena.com/media/438",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "tima-belorusskih-lava-jan26",
+   "title": "Тима Белорусских — концерт",
+   "date": "2027-01-26",
+   "time": "19:00–22:00",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿700 по раннему билету; танцпол ฿1 300, фан-зона от ฿1 600",
+   "description": "«Незабудка», «Мокрые кроссы» и другие песни вживую.",
+   "source": "https://lotusarena.com/ru/events/122-tim-belorusskikh--lava",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/e34d61e409.webp",
+   "imageSource": "https://back.lotusarena.com/media/359",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "aranova-ramada-jan27",
+   "title": "Елизавета Варвара Аранова — стендап",
+   "date": "2027-01-27",
+   "time": "19:00–21:00; двери с 18:00",
+   "venue": "Ramada Plaza by Wyndham Chao Fah, 88/99 Moo 2, Chaofah West Road",
+   "area": "Вичит",
+   "category": "Кино и культура",
+   "price": "฿1 400–2 800; наличие зависит от места",
+   "description": "Сольный концерт резидентки шоу «Женский стендап»: прямолинейно и откровенно. На русском языке, 18+.",
+   "source": "https://lotusarena.com/ru/events/113-----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/cb2eb44ac7.webp",
+   "imageSource": "https://back.lotusarena.com/media/348",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "kasta-lava-jan28",
+   "title": "Каста — концерт",
+   "date": "2027-01-28",
+   "time": "20:00–23:00",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿800; столы от ฿3 500",
+   "description": "Лучшие треки группы за всю историю, на которых выросло целое поколение.",
+   "source": "https://lotusarena.com/ru/events/93---phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/462ac6464e.webp",
+   "imageSource": "https://back.lotusarena.com/media/280",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "konkretika-lava-jan29",
+   "title": "KONKRETIKA — рэп-концерт",
+   "date": "2027-01-29",
+   "time": "18:00–23:00; двери с 16:30",
+   "venue": "LAVA Restobar & More, 277/1 Srisoonthorn Road, Choeng Thale",
+   "area": "Чернгталай",
+   "category": "Live music",
+   "price": "От ฿1 600; отдельные места ฿4 101",
+   "description": "Русский рэп-андеграунд в одном вечере: The Chemodan, Murovei, Brick Bazuka, Казян, «Восточный округ» и другие. 18+.",
+   "source": "https://lotusarena.com/ru/events/131-konkretika--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/44bb0bf34b.webp",
+   "imageSource": "https://back.lotusarena.com/media/387",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "akmal-lotus-feb5",
+   "title": "AKMAL’ — концерт",
+   "date": "2027-02-05",
+   "time": "19:00–22:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿1 000; фан-зона ฿1 500, отдельные места от ฿4 100",
+   "description": "Сольный концерт поп-исполнителя, финалиста «Голос. Дети» и участника шоу «Маска».",
+   "source": "https://lotusarena.com/ru/events/86-akmal--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/bf8edffebf.webp",
+   "imageSource": "https://back.lotusarena.com/media/255",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "saburov-royal-feb7",
+   "title": "Нурлан Сабуров — стендап «Контекст»",
+   "date": "2027-02-07",
+   "time": "19:00–21:00",
+   "venue": "Royal Phuket City Hotel, 154 Phang-Nga Road, Talat Yai",
+   "area": "Пхукет-таун",
+   "category": "Кино и культура",
+   "price": "฿2 000–8 000; наличие зависит от места",
+   "description": "Обновлённая сольная программа с импровизацией и разговором с залом. На русском языке, на постере 20+.",
+   "source": "https://lotusarena.com/ru/events/152----phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/afd6d0a92d.webp",
+   "imageSource": "https://back.lotusarena.com/media/451",
+   "tags": [
+    "ru"
+   ]
+  },
+  {
+   "id": "anna-asti-lotus-mar8",
+   "title": "ANNA ASTI — шоу «Царица»",
+   "date": "2027-03-08",
+   "time": "20:00–23:00; двери с 18:00",
+   "venue": "Lotus Arena Phuket, 2/1 Soi Cherng Talay 1, Choeng Thale",
+   "area": "Банг Тао",
+   "category": "Live music",
+   "price": "От ฿2 200; фан-зона ฿3 000, супер фан-зона ฿3 500",
+   "description": "Большое шоу на 8 марта: хиты, новые песни, хореография и спецэффекты.",
+   "source": "https://lotusarena.com/ru/events/98-anna-asti--phuket",
+   "sourceName": "Lotus Arena",
+   "verifiedAt": "2026-12-24T15:07:14Z",
+   "official": true,
+   "imageUrl": "/posters/events/cf858e29c4.webp",
+   "imageSource": "https://back.lotusarena.com/media/407",
+   "tags": [
+    "ru"
+   ]
   }
  ]
 }
