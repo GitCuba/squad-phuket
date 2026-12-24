@@ -23,6 +23,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install --quiet Pillow && python tools/thumbs.py # лёгкие картинки для карточек
+        continue-on-error: true
       - run: node build.mjs
         env:
           BASE: ${{ vars.BASE }}
