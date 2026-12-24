@@ -7,3 +7,4 @@ GitHub Pages здесь временно, пока не обновится ли�
 3. Две TXT-записи проверки (`_openai-site-verification`, `_cf-custom-hostname`) не удалять ни сейчас, ни потом.
 4. Удалить CNAME `www` → `gitcuba.github.io` и вернуть в Spaceship редирект 301 с `www` на `https://squadphuket.com`.
 5. Убрать домен из настроек GitHub Pages.
+6. Проверить, что на новом месте открываются `/api/events.json` и `/api/home.json` с теми же полями и доступны с других адресов (CORS): из них берёт афишу мобильное приложение.

@@ -97,6 +97,8 @@ if (fs.existsSync(THUMBS + '/t')) fs.cpSync(THUMBS + '/t', OUT + '/posters/t', {
 write('style.css', (read('src/base.css') + '\n' + read('src/extra.css')).replaceAll('/images/phuket-sunset.png', BASE + '/images/phuket-sunset.jpg'));
 for (const f of ['app.js', 'lib.mjs', 'map.mjs']) write('js/' + f.replace('.mjs', '.js'), read('src/' + f).replace(/'\.\/(lib|map)\.mjs'/g, `'./$1.js?v=${version}'`));
 write('api/events.json', JSON.stringify({ updatedAt, timezone: 'Asia/Bangkok', events }));
+// Закрепы и топ-10 для приложения. Срок и даты оно проверяет само, поэтому топ отдаём вместе с запасом.
+write('api/home.json', JSON.stringify({ updatedAt, pinned: live, top: topList }));
 
 const upcoming = select(events, initialState('all'), today);
 page('/', 'Squad Phuket — афиша Пхукета сегодня, события и тусовки', 'Куда пойти на Пхукете сегодня? Актуальная афиша, вечеринки, фестивали, рынки, концерты, события на выходные и Telegram-сообщество Squad Phuket.', home('Остров.<br>Люди.<br>События', 'all'),
