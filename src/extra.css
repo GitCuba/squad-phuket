@@ -254,7 +254,7 @@
   .slide-labels{margin-bottom:12px}
   .slide-when{font-size:16px}
   .slide-text{font-size:15px}
-  .slide-prices{gap:7px}.slide-prices div{flex:1;padding:8px 10px}
+  .slide-prices{gap:7px}.slide-prices div{display:flex;flex:1;flex-direction:column;justify-content:space-between;padding:8px 10px}
   .slide-prices strong{font-size:18px;white-space:nowrap}.slide-prices s{display:block}
   .lane.top10{margin-left:-16px;margin-right:-16px;padding:24px 16px 26px;border-radius:0}
   .top10 .rank{flex-basis:196px}
