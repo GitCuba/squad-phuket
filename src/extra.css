@@ -53,3 +53,26 @@
 .detail-poster figcaption{margin-top:8px;font-size:13px;color:#62675f}
 .has-poster .category-tag{position:absolute;left:12px;bottom:12px}
 .has-poster .hot-tag{left:auto;right:12px;top:12px;bottom:auto}
+
+/* Топ-10 */
+.top-block{margin:34px 0 38px}
+.top-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:16px}
+.top-head h3{margin:0;font-size:clamp(26px,2.6vw,34px);font-weight:900;letter-spacing:-.03em}
+.top-strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}
+.top-card{flex:0 0 212px;scroll-snap-align:start;display:flex;flex-direction:column;color:inherit}
+.top-pic{display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden;border-radius:12px;background:#252d27;color:#fff}
+.top-pic img{width:100%;height:100%;object-fit:cover}
+.top-pic span{padding:18px;font-size:23px;font-weight:900;line-height:1.1;letter-spacing:-.02em;overflow-wrap:anywhere}
+.top-card small{margin:11px 0 4px;color:#a64a34;font-size:13px;font-weight:700}
+.top-card strong{font-size:16px;line-height:1.25}
+.top-card:hover strong,.top-list h2 a:hover{color:#b34123}
+.top-list{margin:40px 0 0;padding:0;list-style:none}
+.top-list li{display:grid;grid-template-columns:220px 1fr;gap:34px;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.top-list h2{margin:0 0 10px;font-size:clamp(25px,3vw,38px);font-weight:900;line-height:1.08;letter-spacing:-.03em}
+.top-list p{max-width:680px;margin:0 0 12px}
+.top-list .top-when{margin-bottom:8px;color:#a64a34;font-size:15px;font-weight:700}
+.top-why{font-size:18px;line-height:1.5}
+.top-info{color:var(--muted);font-size:14px;line-height:1.55}
+.top-note{margin:26px 0;color:var(--muted);font-size:14px}
+@media (max-width:640px){.top-card{flex-basis:164px}.top-list li{grid-template-columns:104px 1fr;gap:16px;align-items:start;padding:20px 0}.top-why{font-size:16px}.top-list .top-pic span{padding:9px;font-size:14px}.top-list h2{font-size:21px}}
+.top-head a{white-space:nowrap}
