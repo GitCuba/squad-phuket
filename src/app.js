@@ -36,6 +36,13 @@ function markFavs() {
 const toTop = document.querySelector('[data-to-top]');
 if (toTop) addEventListener('scroll', () => { toTop.hidden = scrollY < 1400; }, { passive: true });
 
+// Окошко «В календарь» закрывается по нажатию мимо и по Esc.
+const cal = document.querySelector('.cal');
+if (cal) {
+  document.addEventListener('click', e => { if (!cal.contains(e.target) || e.target.closest('.cal a')) cal.open = false; });
+  addEventListener('keydown', e => { if (e.key === 'Escape' && cal.open) { cal.open = false; cal.querySelector('summary').focus(); } });
+}
+
 let redraw = () => {};
 document.addEventListener('click', ev => {
   const b = ev.target.closest('button'); if (!b) return;

@@ -324,3 +324,16 @@
 @media (max-width:860px){.nye-help{grid-template-columns:1fr;gap:14px;margin-top:44px}.nye-help>div{padding:26px 22px}}
 @media (max-width:690px){.nye.subpage{padding-top:16px}.nye-hero{padding:136px 22px 28px}.nye-sky{right:-24px;top:-58px;height:222px;max-width:none}.nye-filters{margin:20px 0}.nye-row{flex-wrap:nowrap}.nye-row .chip,.nye-row select{flex:none;padding:10px 14px;font-size:14px}.nye-row select{flex:1 1 0;min-width:0}}
 @media (prefers-reduced-motion:reduce){.nye-sky g{animation:none}}
+
+/* ——— «Позвать друзей» и «В календарь» */
+.event-actions{display:flex;flex-wrap:wrap;gap:10px;margin:-8px 0 28px}
+.cal{position:relative}
+.cal summary{list-style:none;cursor:pointer}
+.cal summary::-webkit-details-marker{display:none}
+.cal summary:focus-visible{outline:3px solid #ff8b50;outline-offset:3px}
+.cal>div{position:absolute;left:0;top:calc(100% + 6px);z-index:5;display:grid;min-width:100%;padding:6px;background:#fff;border-radius:12px;box-shadow:0 10px 34px #16181733}
+.cal a,.cal small{padding:12px 14px;border-radius:8px;font-size:15px;white-space:nowrap}
+.cal a{font-weight:700}
+.cal a:hover{background:#f1eee6}
+.cal small{padding-bottom:4px;color:var(--muted);font-size:13px}
+@media (max-width:690px){.event-actions{gap:8px;margin:-14px 0 22px}.event-actions>*{flex:1 1 0}.event-actions .button{width:100%;padding:13px 8px;gap:7px;white-space:nowrap}.cal>div{left:auto;right:0}}
