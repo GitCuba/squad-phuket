@@ -1,0 +1,20 @@
+[
+  {
+    "id": "lotus-opening-dec27",
+    "until": "2026-12-27T22:00:00+07:00",
+    "poster": "/posters/lotus-opening-dec27.webp",
+    "posterAlt": "Афиша Grand Opening: A.V.G, INSTASAMKA и секретный гость, 27 декабря, Пхукет",
+    "title": "INSTASAMKA и A.V.G на Lotus Arena",
+    "when": "Воскресенье, 27 декабря, 18:00.",
+    "place": "Lotus Arena Phuket",
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Lotus+Arena+Phuket",
+    "text": "Открываем концертный сезон на Пхукете: две звезды и секретный гость на одной сцене. Squad Phuket тоже будет там, собираемся большой компанией.",
+    "sale": "Скидка 50% на билеты по ссылкам Squad",
+    "prices": [["Normal, танцпол", "650 ฿", "1 300 ฿"], ["Fan", "750 ฿", "1 500 ฿"], ["Super Fan", "900 ฿", "1 800 ฿"]],
+    "buttons": [
+      ["Купить билет", "https://vsenashi.online/booking/concert/concert-261227-phk?p=karina"],
+      ["Купить в Telegram", "https://t.me/vse_nashi_phuket_bot?start=c__concert-261227-phk__karina"]
+    ],
+    "note": "Организатор: ВСЕ НАШИ. Количество мест ограничено."
+  }
+]
