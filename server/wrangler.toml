@@ -1,0 +1,15 @@
+# Настройки Cloudflare для сервера знакомств. Секретов здесь нет: их вводят командой wrangler secret put.
+name = "squad-friends"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+
+[vars]
+SITE = "https://squadphuket.com"
+
+[triggers]
+crons = ["20 20 * * *"] # 03:20 на Пхукете: убрать прошедшие планы и заброшенные анкеты
+
+[[d1_databases]]
+binding = "DB"
+database_name = "squad-friends"
+database_id = "" # подставить после wrangler d1 create squad-friends
