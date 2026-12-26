@@ -12,6 +12,11 @@ SITE = "https://squadphuket.com"
 [triggers]
 crons = ["20 20 * * *"] # 03:20 на Пхукете: убрать прошедшие планы и заброшенные анкеты
 
+[[ratelimits]] # счётчик посещений: не больше 60 страниц в минуту с одного адреса
+name = "HITS"
+namespace_id = "1001"
+simple = { limit = 60, period = 60 }
+
 [[d1_databases]]
 binding = "DB"
 database_name = "squad-friends"

@@ -12,6 +12,9 @@ PEOPLE.forEach(([name, age, about, langs], i) => { const id = 'demo' + i, f = pa
   put('INSERT INTO users (id, tg, nick, name, age, about, langs, photo, state, created, seen) VALUES (?,?,?,?,?,?,?,?,?,?,?)', id, 'd' + i, 'squad_demo_' + i, name, age, about, langs, pic ? 1 : 0, 'on', now, now - i * 60);
   if (pic) put('INSERT INTO photos VALUES (?,?,?)', id, 'image/jpeg', fs.readFileSync(f).toString('base64'));
   for (let k = 0; k < 4; k++) { const e = soon[(i * 3 + k * (k + 1)) % Math.min(12, soon.length)]; put('INSERT OR IGNORE INTO plans VALUES (?,?,?)', id, e, ev.get(e).endDate || ev.get(e).date); } });
+// Выдуманные посещения за 20 дней, чтобы посмотреть /friends#stats.
+for (let i = 19; i >= 0; i--) { const n = 20 + (i * 37) % 90 + (i === 4 ? 400 : 0), add = (kind, key, k) => put('INSERT INTO visits VALUES (?,?,?,?)', day(-i), kind, key, Math.max(1, Math.round(n * k)));
+  add('people', 'ru', .8); add('people', 'en', .2); add('from', 'direct', .45); add('from', 'telegram', .3); add('from', 'google', .15); add('from', 'chat', .1); add('page', '/', 1); add('page', '/friends', .6); soon.slice(0, 6).forEach((id, k) => add('page', '/events/' + id, .5 / (k + 1))); }
 http.createServer(async (q, s) => {
   const url = new URL(q.url, SELF), chunks = []; for await (const c of q) chunks.push(c); const body = Buffer.concat(chunks);
   if (url.pathname === '/tg/auth') { s.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }); const to = id => url.searchParams.get('redirect_uri') + '?' + new URLSearchParams({ code: Buffer.from(JSON.stringify({ id, preferred_username: id === 3 ? undefined : 'proba_' + id, given_name: id === 1 ? 'Проба' : 'Гость' })).toString('base64url'), state: url.searchParams.get('state') });

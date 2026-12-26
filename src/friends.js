@@ -47,7 +47,7 @@ async function savePlans() {
   await api('PUT', '/plans', { events: mem.yes.map(id => ({ id, day: byId.get(id).day })) }); plansSaved = now;
 }
 const loadMatches = async () => { met = me?.state === 'on' ? (await api('GET', '/matches')).matches : []; drawTabs(); };
-async function loadMe() { me = await api('GET', '/me'); const own = me.events.filter(id => byId.has(id)); plansSaved = own.join(); mem.yes = [...new Set([...mem.yes, ...own])]; mem.no = mem.no.filter(id => !mem.yes.includes(id)); keep(); }
+async function loadMe() { me = await api('GET', '/me'); if (me.admin) try { localStorage.setItem('squad-nocount', '1'); } catch {} const own = me.events.filter(id => byId.has(id)); plansSaved = own.join(); mem.yes = [...new Set([...mem.yes, ...own])]; mem.no = mem.no.filter(id => !mem.yes.includes(id)); keep(); }
 
 // ——— Колода: тянем верхнюю карточку пальцем, мышью, стрелками или кнопками
 function stack(box, { items, draw, done, undo, labels, empty }) {
@@ -179,7 +179,7 @@ function profile() {
 <label class="fr-agree"><input type="checkbox" name="agree"${isNew ? '' : ' checked'}><span>${tr('Мне есть 18 лет, и я согласен показывать анкету и планы другим участникам.')}</span></label>
 <button class="button orange">${tr(isNew ? 'Показать людей' : 'Сохранить')}</button>
 <details><summary>${tr('Что мы храним')}</summary><p>${tr('Анкету, фото, отмеченные события, твой выбор в карточках и имя пользователя в Telegram. Номер телефона и геопозицию не запрашиваем. Анкету видят только вошедшие участники, имя пользователя видят только совпадения. После удаления анкеты данные стираются. Если её закрыли по жалобам, остаётся только отметка о закрытии.')}</p></details>
-<div class="fr-end"><button type="button" class="fr-text" data-out>${tr('Выйти')}</button>${me.admin ? `<a class="fr-text" href="#admin">${tr('Жалобы')}</a>` : ''}<button type="button" class="fr-text" data-forget>${tr('Удалить анкету')}</button></div></form>`;
+<div class="fr-end"><button type="button" class="fr-text" data-out>${tr('Выйти')}</button>${me.admin ? `<a class="fr-text" href="#stats">Посещения</a><a class="fr-text" href="#admin">${tr('Жалобы')}</a>` : ''}<button type="button" class="fr-text" data-forget>${tr('Удалить анкету')}</button></div></form>`;
   const f = view.firstChild, spot = f.querySelector('[data-face]'), drop = f.querySelector('[data-nophoto]'), forget = f.querySelector('[data-forget]');
   f.querySelector('[type=file]').onchange = async e => { try { pic = await shrink(e.target.files[0]); spot.innerHTML = `<img src="${pic}" alt="">`; drop.hidden = false; } catch { toast(tr(TEXT.photo)); } e.target.value = ''; };
   drop.onclick = () => { pic = null; spot.textContent = tr('Добавить фото'); drop.hidden = true; };
@@ -195,8 +195,13 @@ async function admin() {
     view.querySelectorAll('[data-state]').forEach(b => b.onclick = async () => { try { show(await api('POST', '/admin', { id: b.dataset.id, state: b.dataset.state })); } catch (e) { say(e); } }); };
   try { show(await api('GET', '/admin')); } catch { location.hash = 'events'; }
 }
+// Посещения сайта: код подгружается только владельцу.
+async function stats() {
+  if (!await gate()) return;
+  try { const s = await api('GET', '/stats'), { statsPage } = await import('./stats.mjs'); if (at === 'stats') view.innerHTML = statsPage(s, id => byId.get(id)?.title || id); } catch (e) { if (e.message === 'admin') location.hash = 'events'; else say(e); }
+}
 
-const VIEWS = { events, people: peopleView, matches: matchesView, profile: async () => { if (await gate() || me?.state === 'hidden') profile(); }, admin };
+const VIEWS = { events, people: peopleView, matches: matchesView, profile: async () => { if (await gate() || me?.state === 'hidden') profile(); }, admin, stats };
 function open() { at = API && VIEWS[location.hash.slice(1)] ? location.hash.slice(1) : 'events'; main.dataset.at = at; drawTabs(); return VIEWS[at](); }
 addEventListener('hashchange', () => { if (dialog.open) dialog.close(); scrollTo({ top: 0, behavior: 'instant' }); open(); });
 

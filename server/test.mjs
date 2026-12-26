@@ -83,3 +83,16 @@ test('чужой сайт не получает доступ, уборка чи�
   assert.equal(w.env.DB.raw.prepare('SELECT count(*) n FROM users').get().n, 1); assert.equal(w.env.DB.raw.prepare('SELECT count(*) n FROM plans').get().n, 0);
   assert.equal((await w.call('PUT', '/me', null, a.token, {})).status, 400);
 });
+test('счётчик: люди по дням, источники, без роботов и чужих сайтов, смотрит только владелец', async () => {
+  const w = world(), boss = await w.person(1), guest = await w.person(2), UA = 'Mozilla/5.0 Chrome/140', go = (b, ip = '1.1.1.1', h = {}) => w.call('POST', '/v', b, null, { 'cf-connecting-ip': ip, 'user-agent': UA, ...h });
+  assert.equal((await go({ p: '/', l: 'ru', r: 'web.telegram.org' })).status, 204); await go({ p: '/events/a-1', l: 'ru', r: 'www.google.com' }); await go({ p: '/', l: 'en', r: 'www.google.co.th' }, '2.2.2.2'); await go({ p: '/friends', f: 'Chat' }, '3.3.3.3');
+  await go({ p: '/' }, '4.4.4.4', { 'user-agent': 'Mozilla/5.0 Telegram-Android/12' }); await go({ p: '/', r: 'blog.example.com' }, '2001:db8:1:2:aaaa::1'); await go({ p: '/' }, '2001:db8:1:2:bbbb::9');
+  await go({ p: '/' }, '5.5.5.5', { 'user-agent': 'Googlebot/2.1' }); await go({ p: '/' }, '6.6.6.6', { origin: 'https://evil.test' }); for (const p of ['/<b>', '//x', 7, undefined, '/a/b/c']) await go({ p }, '7.7.7.7');
+  assert.equal((await w.j('GET', '/stats', null, guest.token)).error, 'admin'); assert.equal((await w.j('GET', '/stats')).status, 401);
+  const s = await w.j('GET', '/stats', null, boss.token), map = l => Object.fromEntries(l.map(x => [x.key, x.n]));
+  assert.deepEqual(s.days.map(d => [d.day, d.people, d.views]), [[s.today, 5, 7]]); assert.deepEqual(map(s.from), { telegram: 2, google: 1, chat: 1, 'blog.example.com': 1 }); assert.deepEqual(map(s.pages), { '/': 5, '/events/a-1': 1, '/friends': 1 }); assert.deepEqual(map(s.langs), { ru: 4, en: 1 }); assert.deepEqual({ ...s.cards }, { n: 2, plans: 2 });
+  for (let i = 0; i < 320; i++) await go({ p: '/guide' }, '8.8.8.8'); assert.equal(map((await w.j('GET', '/stats', null, boss.token)).pages)['/guide'], 300);
+  assert.ok(!JSON.stringify(w.env.DB.raw.prepare('SELECT * FROM visitors').all()).includes('1.1.1.1')); w.env.DB.raw.exec("UPDATE visitors SET day = '2026-01-01'"); await worker.scheduled(null, w.env);
+  assert.equal(w.env.DB.raw.prepare('SELECT count(*) n FROM visitors').get().n, 0); assert.ok(w.env.DB.raw.prepare('SELECT count(*) n FROM visits').get().n > 0);
+  const lim = world({ HITS: { limit: async () => ({ success: false }) } }); await lim.call('POST', '/v', { p: '/' }, null, { 'user-agent': UA }); assert.equal(lim.env.DB.raw.prepare('SELECT count(*) n FROM visits').get().n, 0);
+});

@@ -181,6 +181,36 @@ async function photo(url, env) {
   return new Response(Buffer.from(p.data, 'base64'), { headers: { 'content-type': p.type, 'cache-control': 'private, max-age=86400', 'x-content-type-options': 'nosniff', 'cross-origin-resource-policy': 'cross-origin' } });
 }
 
+// ——— Счётчик посещений. Без cookies: человека за день узнаём по отпечатку адреса и браузера с секретом и датой.
+// Отпечатки живут до ночи, дальше остаются только суммы. Источник и язык считаем по первому заходу за день.
+const HITS_A_DAY = 300, BOTS = /(?<!cu)bot|crawl|spider|slurp|preview|headless|lighthouse|monitor|curl|wget|python|axios|electron|facebookexternalhit/i;
+const APPS = [[/Telegram/i, 'telegram'], [/Instagram/i, 'instagram'], [/FBA[NV]/, 'facebook']];
+const FROM = [[/(^|\.)(t\.me|telegram\.(org|me)|org\.telegram\..+)$/, 'telegram'], [/(^|\.)google\.[a-z.]+$|^com\.google\./, 'google'], [/(^|\.)(yandex\.[a-z.]+|ya\.ru|dzen\.ru)$/, 'yandex'], [/(^|\.)instagram\.com$/, 'instagram'], [/(^|\.)(facebook\.com|fb\.(com|me))$/, 'facebook'], [/(^|\.)(vk\.(com|ru)|com\.vkontakte\..+)$/, 'vk']];
+const source = (b, ua) => {
+  const tag = String(b.f || '').toLowerCase(), host = String(b.r || '').toLowerCase().replace(/^www\./, '');
+  if (/^[a-z0-9_-]{1,20}$/.test(tag)) return tag;
+  return APPS.find(x => x[0].test(ua))?.[1] || (!/^[a-z0-9.-]{3,60}$/.test(host) ? 'direct' : FROM.find(x => x[0].test(host))?.[1] || host);
+};
+async function hit(req, body, env) {
+  const ua = req.headers.get('user-agent') || '', ip = req.headers.get('cf-connecting-ip') || '', done = new Response(null, { status: 204 });
+  if (!sites(env).includes(req.headers.get('origin')) || !ua || BOTS.test(ua) || !/^\/(?:[a-z0-9-]{1,20}|events\/[a-z0-9-]{1,90})?$/.test(body.p)) return done;
+  if (env.HITS && !(await env.HITS.limit({ key: ip })).success) return done;
+  const day = today(), id = (await mac(env, `visit.${day}.${ip.includes(':') ? ip.split(':').slice(0, 4).join(':') : ip}.${ua}`)).slice(0, 16);
+  const v = await env.DB.prepare('INSERT INTO visitors (day, id, n) VALUES (?, ?, 1) ON CONFLICT (day, id) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n').bind(day, id, HITS_A_DAY).first();
+  if (!v) return done;
+  const add = (kind, key) => env.DB.prepare('INSERT INTO visits (day, kind, key, n) VALUES (?, ?, ?, 1) ON CONFLICT (day, kind, key) DO UPDATE SET n = n + 1').bind(day, kind, key);
+  await env.DB.batch([add('page', body.p), ...(v.n === 1 ? [add('people', body.l === 'en' ? 'en' : 'ru'), add('from', source(body, ua))] : [])]);
+  return done;
+}
+async function stats(env) {
+  const ago = n => new Date(Date.now() + 7 * 36e5 - n * 864e5).toISOString().slice(0, 10), all = async (sql, ...a) => (await env.DB.prepare(sql).bind(...a).all()).results;
+  const top = kind => all('SELECT key, sum(n) AS n FROM visits WHERE day >= ? AND kind = ? GROUP BY key ORDER BY n DESC, key LIMIT 15', ago(6), kind);
+  const [days, from, pages, langs, cards] = await Promise.all([
+    all(`SELECT day, sum(CASE WHEN kind = 'people' THEN n ELSE 0 END) AS people, sum(CASE WHEN kind = 'page' THEN n ELSE 0 END) AS views FROM visits WHERE day >= ? GROUP BY day ORDER BY day`, ago(29)),
+    top('from'), top('page'), top('people'), env.DB.prepare(`SELECT count(*) AS n, (SELECT count(DISTINCT user) FROM plans WHERE day >= ?) AS plans FROM users WHERE state = 'on'`).bind(today()).first()]);
+  return { today: today(), days, from, pages, langs, cards };
+}
+
 async function route(req, env, ctx) {
   const url = new URL(req.url), at = `${req.method} ${url.pathname}`, base = url.origin, later = p => ctx?.waitUntil ? ctx.waitUntil(p) : p;
   if (at === 'GET /auth/start') return start(url, env);
@@ -189,6 +219,7 @@ async function route(req, env, ctx) {
   let body = {};
   if (req.method === 'POST' || req.method === 'PUT') { const t = await req.text(); if (t.length > 420000) throw new Fail(413, 'photo'); try { body = JSON.parse(t) || {}; } catch { throw new Fail(400, 'bad'); } }
   if (at === 'POST /auth/finish') return finish(body, env);
+  if (at === 'POST /v') return hit(req, body, env);
   const s = await open(env, 'session', (req.headers.get('authorization') || '').replace(/^Bearer /, ''));
   const u = s && await env.DB.prepare('SELECT * FROM users WHERE id = ?').bind(s.u).first();
   if (!u) throw new Fail(401, 'login');
@@ -197,9 +228,9 @@ async function route(req, env, ctx) {
   if (at === 'GET /me') { if (now() - u.seen > 3600) await env.DB.prepare('UPDATE users SET seen = ? WHERE id = ?').bind(now(), u.id).run(); return me(env, base, u); }
   if (at === 'PUT /me') return saveMe(body, env, base, u);
   if (at === 'PUT /plans') return savePlans(body, env, u);
-  if (url.pathname === '/admin') {
+  if (url.pathname === '/admin' || at === 'GET /stats') {
     if (!env.ADMIN_TG || u.tg !== String(env.ADMIN_TG)) throw new Fail(403, 'admin');
-    return req.method === 'POST' ? judge(body, env, base) : reports(env, base);
+    return at === 'GET /stats' ? stats(env) : req.method === 'POST' ? judge(body, env, base) : reports(env, base);
   }
   // Смотреть людей может только тот, кого видно самому.
   if (u.state === 'new') throw new Fail(403, 'profile');
@@ -219,10 +250,11 @@ export default {
     try { const r = await route(req, env, ctx); return r instanceof Response ? r : json(r); }
     catch (e) { if (e instanceof Fail) return json({ error: e.message }, e.status); console.error(e); return json({ error: 'server' }, 500); }
   },
-  // Раз в сутки: прошедшие планы и анкеты, где полгода никого не было.
+  // Раз в сутки: прошедшие планы, анкеты, где полгода никого не было, вчерашние отпечатки и суммы старше 400 дней.
   async scheduled(_, env) {
     const old = now() - 180 * DAY, stale = `(SELECT id FROM users WHERE seen < ? AND state IN ('on', 'new'))`;
-    await env.DB.batch([env.DB.prepare('DELETE FROM plans WHERE day < ?').bind(today()),
+    await env.DB.batch([env.DB.prepare('DELETE FROM plans WHERE day < ?').bind(today()), env.DB.prepare('DELETE FROM visitors WHERE day < ?').bind(today()),
+      env.DB.prepare('DELETE FROM visits WHERE day < ?').bind(new Date(Date.now() - 400 * 864e5).toISOString().slice(0, 10)),
       ...['photos WHERE user', 'plans WHERE user', 'swipes WHERE who', 'swipes WHERE whom', 'blocks WHERE who', 'blocks WHERE whom'].map(x => env.DB.prepare(`DELETE FROM ${x} IN ${stale}`).bind(old)),
       env.DB.prepare(`DELETE FROM users WHERE seen < ? AND state IN ('on', 'new')`).bind(old)]);
   },
