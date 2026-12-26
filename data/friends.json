@@ -1,1 +1,4 @@
-{ "on": false, "api": "" }
+{
+  "on": false,
+  "api": "https://squad-friends.squadphuket.workers.dev"
+}

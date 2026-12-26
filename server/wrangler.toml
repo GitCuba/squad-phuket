@@ -15,4 +15,4 @@ crons = ["20 20 * * *"] # 03:20 на Пхукете: убрать прошедш
 [[d1_databases]]
 binding = "DB"
 database_name = "squad-friends"
-database_id = "" # подставить после wrangler d1 create squad-friends
+database_id = "72ecb797-0827-4a5f-99e1-3e71c1f538e7" # номер базы, не секрет
