@@ -5,7 +5,7 @@ CREATE TABLE IF NOT EXISTS users (
   state TEXT NOT NULL DEFAULT 'new', -- new: анкеты ещё нет, on: видна, hidden: скрыта по жалобам, banned: закрыта владельцем
   created INTEGER NOT NULL, seen INTEGER NOT NULL
 );
-CREATE TABLE IF NOT EXISTS photos (user TEXT PRIMARY KEY, type TEXT NOT NULL, data BLOB NOT NULL);
+CREATE TABLE IF NOT EXISTS photos (user TEXT PRIMARY KEY, type TEXT NOT NULL, data TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS plans (user TEXT NOT NULL, event TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (user, event)) WITHOUT ROWID;
 CREATE INDEX IF NOT EXISTS plans_event ON plans (event, user);
 CREATE TABLE IF NOT EXISTS swipes (who TEXT NOT NULL, whom TEXT NOT NULL, yes INTEGER NOT NULL, at INTEGER NOT NULL, PRIMARY KEY (who, whom)) WITHOUT ROWID;

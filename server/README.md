@@ -3,11 +3,11 @@
 Анкеты, выбор и совпадения живут здесь, сайт остаётся статичным. Cloudflare Workers + D1, бесплатный тариф: 100 000 запросов в сутки, база до 500 МБ. Вход через Telegram.
 
 ## Запуск (один раз)
-1. Владелец заводит аккаунт на cloudflare.com и бота в @BotFather. У бота в разделе Login Widget добавляет адрес `https://<адрес сервера>/auth/callback` и берёт Client ID и Client Secret.
-2. В папке `server`: `npx wrangler login`, `npx wrangler d1 create squad-friends`, номер базы записать в `wrangler.toml`.
-3. `npx wrangler d1 execute squad-friends --remote --file schema.sql`
-4. `npx wrangler secret put` для `SECRET` (случайная строка от 32 знаков), `TG_CLIENT`, `TG_SECRET`, `BOT_TOKEN` (для сообщений о совпадениях), `ADMIN_TG` (номер владельца в Telegram, ему приходят жалобы). Секреты вводит владелец, в репозиторий и в чат их не класть.
-5. `npx wrangler deploy`, адрес записать в `../data/friends.json` и поставить `"on": true`.
+1. Владелец заводит аккаунт на cloudflare.com и входит: `npx wrangler@4.177.0 login`.
+2. В папке `server`: `npx wrangler@4.177.0 d1 create squad-friends --location apac`, номер базы записать в `wrangler.toml`, затем `npx wrangler@4.177.0 d1 execute squad-friends --remote --file schema.sql` и `npx wrangler@4.177.0 deploy`. Команда покажет адрес сервера.
+3. Владелец создаёт бота в @BotFather, в его настройках Login Widget добавляет `https://squadphuket.com` и `https://<адрес сервера>/auth/callback`, берёт Client ID и Client Secret.
+4. Владелец сам запускает `node server/keys.mjs` и вставляет три ключа. В репозиторий и в чат их не класть.
+5. Адрес записать в `data/friends.json`. Владелец входит первым, его номер Telegram из базы кладём в `ADMIN_TG` (`wrangler secret put`): он разбирает жалобы. После этого `"on": true`.
 
 Выключить: `"on": false` в `data/friends.json`. Страница и все ссылки на неё пропадут, анкеты останутся в базе.
 

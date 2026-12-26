@@ -1,6 +1,7 @@
 // Сервер знакомств Squad Phuket: Cloudflare Worker + база D1. Вход через Telegram (OpenID Connect).
 // Настройки: DB (база), SITE (адреса сайта через запятую, первый главный), TG_CLIENT, ADMIN_TG.
 // Секреты: SECRET, TG_SECRET, BOT_TOKEN (необязательный, для сообщений о совпадениях). В репозиторий их не класть.
+import { Buffer } from 'node:buffer';
 const DAY = 86400, ACTIVE = 45 * DAY, LIKES_A_DAY = 60, PASS_FOR = 14 * DAY, HIDE_AT = 3;
 export const LANGS = ['ru', 'en', 'uk', 'th'], REASONS = ['fake', 'rude', 'spam', 'minor', 'other'];
 const now = () => Math.floor(Date.now() / 1000), enc = new TextEncoder();
@@ -40,12 +41,13 @@ async function callback(url, env) {
   if (!r.ok) return go(page + '#login=no');
   // id_token пришёл прямо от Telegram по HTTPS, поэтому достаточно проверить, кто, кому и на какой срок его выдал.
   const t = JSON.parse(new TextDecoder().decode(unb64((await r.json()).id_token.split('.')[1])));
-  if (t.iss !== tgBase(env) || ![t.aud].flat().map(String).includes(String(env.TG_CLIENT)) || !(t.exp > now()) || !t.id) return go(page + '#login=no');
-  const nick = /^\w{4,32}$/.test(t.preferred_username || '') ? t.preferred_username : null;
+  if (t.iss !== tgBase(env) || ![t.aud].flat().map(String).includes(String(env.TG_CLIENT)) || !(t.exp > now()) || !(t.id || t.sub)) return go(page + '#login=no');
+  // id это номер в Telegram, по нему пишет бот. Если его не прислали, узнаём человека по sub, но без сообщений.
+  const tg = t.id ? String(t.id) : 's' + t.sub, nick = /^\w{4,32}$/.test(t.preferred_username || '') ? t.preferred_username : null;
   await env.DB.prepare(`INSERT INTO users (id, tg, nick, lang, name, created, seen) VALUES (?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT (tg) DO UPDATE SET nick = excluded.nick, lang = excluded.lang, seen = excluded.seen`)
-    .bind(b64(crypto.getRandomValues(new Uint8Array(12))), String(t.id), nick, s.en ? 'en' : 'ru', String(t.given_name || t.name || '').slice(0, 30), now(), now()).run();
-  const u = await env.DB.prepare('SELECT id FROM users WHERE tg = ?').bind(String(t.id)).first();
+    .bind(b64(crypto.getRandomValues(new Uint8Array(12))), tg, nick, s.en ? 'en' : 'ru', String(t.given_name || t.name || '').slice(0, 30), now(), now()).run();
+  const u = await env.DB.prepare('SELECT id FROM users WHERE tg = ?').bind(tg).first();
   return go(`${page}#login=${await seal(env, 'ticket', { u: u.id, c: s.c }, 120)}`);
 }
 async function finish(body, env) {
@@ -68,11 +70,12 @@ async function me(env, base, u) {
 // Контакты до совпадения не показываем: ссылки, ники и телефоны в анкете не принимаем.
 const contacts = s => /https?:|www\.|t\.me|wa\.me|@\w{3,}|\d(?:[\s().-]?\d){7,}/i.test(s);
 const clean = s => String(s ?? '').replace(/[\u0000-\u001f<>]/g, ' ').replace(/\s+/g, ' ').trim();
+// Фото лежит в базе строкой base64: база отдаёт двоичные данные списком чисел, и на разбор ушла бы половина бесплатного времени процессора.
 function image(s) {
-  let d; try { d = unb64(String(s)); } catch { throw new Fail(400, 'photo'); }
-  const jpg = d[0] === 0xff && d[1] === 0xd8 && d[2] === 0xff, webp = String.fromCharCode(...d.slice(0, 4), ...d.slice(8, 12)) === 'RIFFWEBP';
+  if (typeof s !== 'string' || !/^[\w+/-]+={0,2}$/.test(s)) throw new Fail(400, 'photo');
+  const d = Buffer.from(s, 'base64'), jpg = d[0] === 0xff && d[1] === 0xd8 && d[2] === 0xff, webp = String.fromCharCode(...d.slice(0, 4), ...d.slice(8, 12)) === 'RIFFWEBP';
   if (d.length > 300000 || !jpg && !webp) throw new Fail(400, 'photo');
-  return [jpg ? 'image/jpeg' : 'image/webp', d];
+  return [jpg ? 'image/jpeg' : 'image/webp', d.toString('base64')];
 }
 async function saveMe(body, env, base, u) {
   if (!u.nick) throw new Fail(409, 'nick');
@@ -144,7 +147,7 @@ async function swipe(body, env, base, u, later) {
   if (m && !old?.yes) later(tell(env, x.tg, x.lang === 'en' ? `It’s a match on Squad Phuket: ${u.name} is up for going out with you.\n${sites(env)[0]}/en/friends#matches` : `Совпадение в Squad Phuket: ${u.name} тоже за то, чтобы пойти вместе.\n${sites(env)[0]}/friends#matches`));
   return { match: m ? await matched(env, base, m) : null };
 }
-const tell = async (env, chat, text) => { if (env.BOT_TOKEN && chat) try { await fetch(`${env.TG_API || 'https://api.telegram.org'}/bot${env.BOT_TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text }) }); } catch {} };
+const tell = async (env, chat, text) => { if (env.BOT_TOKEN && /^\d+$/.test(chat || '')) try { await fetch(`${env.TG_API || 'https://api.telegram.org'}/bot${env.BOT_TOKEN}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text }) }); } catch {} };
 
 // ——— Блокировка, жалобы и разбор жалоб владельцем
 async function block(body, env, u, later) {
@@ -175,7 +178,7 @@ async function photo(url, env) {
   if (!(Number(e) > now()) || !await same(env, `photo.${url.pathname}.${e}`, url.searchParams.get('s') || '')) throw new Fail(403, 'photo');
   const p = await env.DB.prepare('SELECT type, data FROM photos WHERE user = ?').bind(id).first();
   if (!p) throw new Fail(404, 'photo');
-  return new Response(new Uint8Array(p.data), { headers: { 'content-type': p.type, 'cache-control': 'private, max-age=86400', 'x-content-type-options': 'nosniff', 'cross-origin-resource-policy': 'cross-origin' } });
+  return new Response(Buffer.from(p.data, 'base64'), { headers: { 'content-type': p.type, 'cache-control': 'private, max-age=86400', 'x-content-type-options': 'nosniff', 'cross-origin-resource-policy': 'cross-origin' } });
 }
 
 async function route(req, env, ctx) {

@@ -1,3 +1,5 @@
 dist/
 .claude/
 .cache/
+.wrangler/
+.dev.vars

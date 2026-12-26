@@ -10,7 +10,7 @@ const PEOPLE = [['Марина', 29, 'Хаус и закаты. Обычно х�
 const art = '.cache/demo'; const db = env.DB.raw, put = (sql, ...a) => db.prepare(sql).run(...a);
 PEOPLE.forEach(([name, age, about, langs], i) => { const id = 'demo' + i, f = path.join(art, i + '.jpg'), pic = fs.existsSync(f);
   put('INSERT INTO users (id, tg, nick, name, age, about, langs, photo, state, created, seen) VALUES (?,?,?,?,?,?,?,?,?,?,?)', id, 'd' + i, 'squad_demo_' + i, name, age, about, langs, pic ? 1 : 0, 'on', now, now - i * 60);
-  if (pic) put('INSERT INTO photos VALUES (?,?,?)', id, 'image/jpeg', fs.readFileSync(f));
+  if (pic) put('INSERT INTO photos VALUES (?,?,?)', id, 'image/jpeg', fs.readFileSync(f).toString('base64'));
   for (let k = 0; k < 4; k++) { const e = soon[(i * 3 + k * (k + 1)) % Math.min(12, soon.length)]; put('INSERT OR IGNORE INTO plans VALUES (?,?,?)', id, e, ev.get(e).endDate || ev.get(e).date); } });
 http.createServer(async (q, s) => {
   const url = new URL(q.url, SELF), chunks = []; for await (const c of q) chunks.push(c); const body = Buffer.concat(chunks);
