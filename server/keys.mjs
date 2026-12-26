@@ -10,7 +10,7 @@ async function ask(text, test, secret) {
 }
 console.log('Проверяю сервер в Cloudflare…');
 const list = run(['secret', 'list']); if (list.status) stop('Cloudflare не отвечает или вход не выполнен. Ничего не сохранено.');
-const keys = { TG_CLIENT: await ask('1 из 3. Client ID', /^\d{5,20}$/), TG_SECRET: await ask('2 из 3. Client Secret', /^\S{16,200}$/, true), BOT_TOKEN: await ask('3 из 3. Токен бота', /^\d{5,20}:[\w-]{30,60}$/, true) };
+const keys = { TG_CLIENT: await ask('1 из 3. Client ID', /^[\w-]{5,64}$/), TG_SECRET: await ask('2 из 3. Client Secret', /^\S{16,200}$/, true), BOT_TOKEN: await ask('3 из 3. Токен бота', /^\d{5,20}:[\w-]{30,60}$/, true) };
 const bot = await fetch(`${process.env.TG_API || 'https://api.telegram.org'}/bot${keys.BOT_TOKEN}/getMe`).then(r => r.json()).catch(() => null);
 if (!bot?.ok) stop('Telegram не принял токен бота. Ничего не сохранено, запусти ещё раз.');
 if (!/"SECRET"/.test(list.stdout)) keys.SECRET = randomBytes(32).toString('hex'); // подпись входов: меняется только один раз, иначе всех выкинет
