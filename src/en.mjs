@@ -145,6 +145,8 @@ export default {
   'Посмотреть, кто куда идёт': 'See who’s going where',
   'Найти компанию на Пхукете: карточки событий и людей | Squad Phuket': 'Find company in Phuket: event and people cards | Squad Phuket',
   'Выбирай события на Пхукете свайпом и смотри, кто собирается туда же. Контакт открывается, когда вы выбрали друг друга.': 'Swipe through events in Phuket and see who else wants to go. Contacts open when you choose each other.',
+  // Подборки и прошедшие события, остальные тексты в src/collections.mjs
+  'Сообщество Пхукета': 'Phuket community', 'Это событие уже прошло. Смотри, что дальше:': 'This event is over. Here’s what’s next:', 'Афиша на': 'Events in',
   // Столик в YUUHI
   'Столик в YUUHI': 'A table at YUUHI',
   'Собираем компанию на пляже Банг Тао. Приходи с друзьями или в одиночку.': 'We’re getting a group together on Bang Tao beach. Come with friends or on your own.',

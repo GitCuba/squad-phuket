@@ -37,3 +37,6 @@ jobs:
           path: dist
       - id: deployment
         uses: actions/deploy-pages@v4
+      - run: sleep 20 && node tools/indexnow.mjs # сообщить Bing об изменившихся страницах
+        if: ${{ !vars.BASE }}
+        continue-on-error: true

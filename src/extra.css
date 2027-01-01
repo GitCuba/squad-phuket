@@ -390,3 +390,43 @@
 @media (max-width:860px){.yu-more{grid-template-columns:1fr;gap:14px}.yu-more>section{padding:26px 22px}.yu-facts{grid-template-columns:1fr 1fr}.yu-tables li{grid-template-columns:1fr auto;gap:12px 18px}.yu-what{grid-column:1/-1;grid-row:2}}
 @media (max-width:690px){.yu.subpage{padding-top:16px}.yu-hero{padding:206px 22px 26px;background:linear-gradient(#1b1730,#48264a 160px,#141a30 160px,#0f1424)}.yu-hero .yu-sun{right:-50px;top:0;height:250px}.yu-hero .yu-sun path:nth-child(n+3){display:none}.yu-hero .button{width:100%}.yu-day b{font-size:46px}.yu-promo{margin-top:12px;padding:20px;border-radius:22px;background:linear-gradient(90deg,#1b1730 50%,#1b173000 85%),linear-gradient(#1b1730,#48264a 64%,#141a30 64%,#0f1424)}.yu-promo>div{max-width:none;padding-right:96px}.yu-promo .yu-sun{right:-120px}.yu-promo strong{font-size:27px;white-space:nowrap}.yu-promo p{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.yu-sun g path{animation:none}}
+/* Подборки: афиша на месяц, концерты, вечеринки, бесплатное */
+.cl h1{font-size:clamp(40px,6.2vw,78px);line-height:.98}
+.cl .lead{max-width:760px}
+.cl-picks{max-width:760px;margin:12px 0 22px;font-size:17px;line-height:1.55}
+.cl-picks a,.cl-also a,.cl-ask a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.cl-nav{display:flex;flex-wrap:wrap;gap:8px}
+.cl-lane{margin-top:34px}
+.cl-day{margin-top:40px;scroll-margin-top:90px}
+.cl-day h2,.cl-h,.cl-fit h2{margin:0 0 12px;font-size:26px;font-weight:900;letter-spacing:-.02em}
+.cl-h{margin-top:46px}
+.cl-list{margin:0;padding:0;list-style:none}
+.cl-list li{display:grid;grid-template-columns:1fr 64px 150px;gap:6px 20px;align-items:baseline;padding:14px 0;border-top:1px solid var(--line)}
+.cl-list li.dated{grid-template-columns:86px 1fr 64px 150px}
+.cl-list li>div{min-width:0}
+.cl-list li>div>a{font-size:17px;font-weight:800;line-height:1.3;overflow-wrap:anywhere}
+.cl-list li>div>a:hover{color:#b34123}
+.cl-list p{margin:3px 0 0;color:#5e6159;font-size:14.5px;line-height:1.4}
+.cl-list li>span{font-size:15.5px;font-weight:700;font-variant-numeric:tabular-nums}
+.cl-list li>span:last-child{text-align:right}
+.cl-list .free{color:#2c6b45}
+.cl-list time{display:flex;gap:9px;align-items:center;align-self:start}
+.cl-list time b{font-size:30px;font-weight:900;line-height:1;letter-spacing:-.04em}
+.cl-list time span{color:#5e6159;font-size:12.5px;line-height:1.25}
+.cl-list time i{color:#5e6159;font-size:12.5px;font-style:normal}
+.cl-ask{display:grid;gap:22px;max-width:760px;margin:52px 0 0}
+.cl-ask dt{font-size:19px;font-weight:800}
+.cl-ask dd{margin:6px 0 0;color:#50534c;font-size:16px;line-height:1.55}
+.cl-ways{display:grid;grid-template-columns:1fr 1fr;gap:0 44px;margin-top:34px}
+.cl-ways section{padding:24px 0;border-top:1px solid var(--line)}
+.cl-ways h2{margin:0;font-size:23px;font-weight:900;letter-spacing:-.02em}
+.cl-ways p{margin:8px 0 12px;color:#50534c;font-size:16px;line-height:1.5}
+.cl-ways .details-link{font-size:16px}
+.cl-over{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0 24px}
+.cl-over p{margin:0 6px 0 0;font-size:17px;font-weight:700}
+.cl-fit{margin-top:44px}
+.cl-foot{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;font-size:13px;font-weight:700}
+.cl-foot .cl-nav{gap:10px 18px}
+.cl-foot .chip{padding:0;border:0;background:none;font-size:13px;font-weight:700}
+.cl-foot a:hover{text-decoration:underline}
+@media (max-width:690px){.cl-list li{grid-template-columns:1fr auto;gap:4px 14px}.cl-list li.dated{grid-template-columns:58px 1fr auto}.cl-list li>div{grid-row:1;grid-column:1/-1}.cl-list li.dated>div{grid-column:2/-1}.cl-list li.dated time{grid-row:1/3;display:block}.cl-list time span{display:block;margin-top:4px}.cl-list time i{display:block;margin-bottom:2px}.cl-list li>span{font-size:14.5px}.cl-list li.dated>span:nth-of-type(1){grid-column:2}.cl-day h2,.cl-h,.cl-fit h2{font-size:22px}.cl-ways{grid-template-columns:1fr;margin-top:22px}.cl-over .button{width:100%}}
