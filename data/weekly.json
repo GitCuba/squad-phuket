@@ -1,1 +1,2672 @@
-[]
+[
+ {
+  "id": "lard-yai",
+  "title": "Воскресный рынок Lard Yai",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "16:00–22:00",
+  "venue": "Thalang Road, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход",
+  "description": "Главная улица Старого города по воскресеньям становится пешеходной: уличная еда, ремёсла, музыканты между старыми сино-португальскими домами.",
+  "source": "https://www.facebook.com/phuketwalkingstreet",
+  "sourceName": "Thalang Road, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/ffd1fe3a6d.webp",
+  "imageSource": "https://img.anyplans.events/covers/6753409fe50302ed_w.webp",
+  "tags": [
+   "market",
+   "kids"
+  ],
+  "was": [
+   "lard-yai-dec27",
+   "lard-yai-jan3"
+  ]
+ },
+ {
+  "id": "naka-market",
+  "title": "Ночной рынок Naka",
+  "days": [
+   5,
+   6,
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "16:00–23:00",
+  "venue": "Naka Weekend Market, Wirat Hong Yok Road",
+  "area": "Вичит",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Самый большой рынок острова: сотни рядов с едой, одеждой и сувенирами и живая музыка. С января 2027 года открыт три вечера в неделю, с пятницы по воскресенье.",
+  "source": "https://www.instagram.com/p/DgwVRm2gVgD/",
+  "sourceName": "Naka Weekend Market, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-naka-market.webp",
+  "imageSource": "https://img.anyplans.events/covers/ab80d0b7de26cde2_w.webp",
+  "tags": [
+   "market",
+   "kids"
+  ],
+  "was": [
+   "naka-weekend-market-dec26",
+   "naka-friday-opening-jan1"
+  ]
+ },
+ {
+  "id": "indy-market",
+  "title": "Phuket Indy Market",
+  "days": [
+   3,
+   4,
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "16:00–22:00",
+  "venue": "Limelight Avenue, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Небольшой вечерний рынок для своих: вещи местных дизайнеров и художников, уличная еда и сцена для музыкантов острова.",
+  "source": "https://www.facebook.com/phuketindynightmarket",
+  "sourceName": "Limelight Avenue, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/5c6cc8813d.webp",
+  "imageSource": "https://img.anyplans.events/covers/870880ed4e1c0763_w.webp",
+  "tags": [
+   "market"
+  ],
+  "was": [
+   "phuket-indy-market-dec30"
+  ]
+ },
+ {
+  "id": "chillva-market",
+  "title": "Chillva Market",
+  "days": [
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "skip": [
+   "2027-01-30"
+  ],
+  "time": "17:00–23:00",
+  "venue": "Chillva Market, Yaowarat Road",
+  "area": "Ратсада",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Рынок из раскрашенных морских контейнеров: магазины, кафе и бары с террасами на крышах, в центре сцена с живой музыкой.",
+  "source": "https://www.facebook.com/Chillvamarket",
+  "sourceName": "Chillva Market, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-chillva-market.webp",
+  "imageSource": "https://img.anyplans.events/covers/be4c86a8bfbb1cb7_w.webp",
+  "tags": [
+   "market",
+   "kids"
+  ]
+ },
+ {
+  "id": "boat-avenue-friday-market",
+  "title": "Пятничный рынок на Boat Avenue",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "16:00–21:00",
+  "venue": "Boat Avenue, Cherngtalay",
+  "area": "Чернгталай",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Еда и изделия мастеров в центре Банг Тао, музыка и много семей с детьми.",
+  "source": "https://www.facebook.com/Funfriday2014",
+  "sourceName": "Boat Avenue, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/39b74dc0ff.webp",
+  "imageSource": "https://img.anyplans.events/covers/70d852fed3ef87bf_w.webp",
+  "tags": [
+   "market",
+   "kids"
+  ],
+  "was": [
+   "boat-avenue-fun-friday-jan1"
+  ]
+ },
+ {
+  "id": "mars-market-chalong",
+  "title": "Вечерний рынок Mars Market в Чалонге",
+  "days": [
+   1,
+   2
+  ],
+  "from": "2027-01-06",
+  "till": "2027-03-31",
+  "time": "16:00–21:00",
+  "venue": "Market Village (HomePro), Chalong",
+  "area": "Чалонг",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Компактный рынок еды со столиками под открытым небом и маленькой сценой для местных артистов.",
+  "source": "https://www.facebook.com/tuesdaymarket2013",
+  "sourceName": "Market Village, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-mars-market-chalong.webp",
+  "imageSource": "https://img.anyplans.events/covers/944b6fc8500a25bb_w.webp",
+  "tags": [
+   "market"
+  ],
+  "was": [
+   "mars-market-jan4-5"
+  ]
+ },
+ {
+  "id": "kata-walking-street",
+  "title": "Kata Walking Street",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "14:00–23:00",
+  "venue": "Kata Walking Street, у пляжа Ката",
+  "area": "Ката",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Уличная кухня недалеко от пляжа: шашлычки, морепродукты, роти, пад-тай и фрукты. Удобно зайти сразу после моря.",
+  "source": "https://www.facebook.com/katawalkingstreet",
+  "sourceName": "Kata Walking Street, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-kata-walking-street.webp",
+  "imageSource": "https://img.anyplans.events/covers/752c421323a05fb5_w.webp",
+  "tags": [
+   "market",
+   "kids"
+  ]
+ },
+ {
+  "id": "otop-market-patong",
+  "title": "OTOP Market в Патонге",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "17:00–00:00",
+  "venue": "OTOP Market, Patong",
+  "area": "Патонг",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Ночной рынок с сувенирами и фуд-кортом, рядом десятки открытых баров под соломенными крышами. Иногда здесь дают бесплатные концерты.",
+  "source": "https://www.facebook.com/otopmarket.official",
+  "sourceName": "OTOP Market, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-otop-market-patong.webp",
+  "imageSource": "https://img.anyplans.events/covers/bca91ea6440e6145_w.webp",
+  "tags": [
+   "market"
+  ]
+ },
+ {
+  "id": "selina-craft-market",
+  "title": "Крафт-маркет у моря в Selina",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "12:00–15:00",
+  "venue": "Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Еда и отдых",
+  "price": "Бесплатный вход",
+  "description": "Украшения с камнями, плетёные сумки, керамика и авторский чай. Рядом бассейн, пляжный ресторан и живая музыка.",
+  "source": "https://www.selinahotels.com/phuket/event/sunday-craft-market-4/2026-09-27/",
+  "sourceName": "Selina Serenity Rawai",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-selina-craft-market.webp",
+  "imageSource": "https://img.anyplans.events/covers/b3f43d087b5f8ec0_w.webp",
+  "tags": [
+   "market"
+  ],
+  "was": [
+   "selina-craft-market-jan3"
+  ]
+ },
+ {
+  "id": "phuket-circus",
+  "title": "Цирк Phuket Circus: The Adrenaline Rush",
+  "days": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-03-31",
+  "time": "14:30 и 19:30; около часа",
+  "venue": "Phuket Circus Show, Kathu",
+  "area": "Кату",
+  "category": "Кино и культура",
+  "price": "฿810–3 000, зависит от места",
+  "description": "Цирк без животных: акробаты под куполом, колесо смерти, канат, огонь и мотоциклисты в стальном шаре.",
+  "source": "https://phuketcircus.com/",
+  "sourceName": "Phuket Circus Show",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-phuket-circus.webp",
+  "imageSource": "https://img.anyplans.events/covers/6b74ca0d0c87aea0_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "phuket-circus-adrenaline-dec20-jan2"
+  ]
+ },
+ {
+  "id": "siam-niramit",
+  "title": "Шоу Siam Niramit",
+  "days": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "20:30–21:50; двери с 17:30",
+  "venue": "Siam Niramit Phuket, Koh Kaew",
+  "area": "Ко Кео",
+  "category": "Кино и культура",
+  "price": "От ฿1 800 за шоу, с ужином от ฿2 200; детям дешевле",
+  "description": "Большое шоу о тайской истории и верованиях. До начала можно погулять по старинной деревне и поужинать.",
+  "source": "https://www.siamniramitphuket.com/experience/",
+  "sourceName": "Siam Niramit Phuket",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-siam-niramit.webp",
+  "imageSource": "https://img.anyplans.events/covers/acea48c0c5a40485_w.webp",
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "fantasea",
+  "title": "Phuket FantaSea: Fantasy of a Kingdom",
+  "days": [
+   0,
+   2,
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "17:30–23:30; шоу в 21:00",
+  "venue": "Phuket FantaSea, Kamala",
+  "area": "Камала",
+  "category": "Кино и культура",
+  "price": "฿1 800–2 200",
+  "description": "Парк с вечерним шоу: мифы, иллюзии, воздушная акробатика и пиротехника. В постановке участвуют слоны, учитывай это, если тебе важно.",
+  "source": "https://www.phuketfantasea.fun/eng/",
+  "sourceName": "Phuket FantaSea",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-fantasea.webp",
+  "imageSource": "https://img.anyplans.events/covers/5f9d3041fa262050_w.webp",
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "carnival-magic",
+  "title": "Парк Carnival Magic",
+  "days": [
+   1,
+   3,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "17:30–23:30",
+  "venue": "Carnival Magic, Kamala",
+  "area": "Камала",
+  "category": "Кино и культура",
+  "price": "฿2 100 без ужина, ฿2 500 с ужином",
+  "description": "Парк огней в Камале: карнавальный парад на воде, миллионы лампочек и аттракционы.",
+  "source": "https://www.carnivalmagic.fun/eng/",
+  "sourceName": "Carnival Magic",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-carnival-magic.webp",
+  "imageSource": "https://img.anyplans.events/covers/42d1af27329eb853_w.webp",
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "junkyard-night",
+  "title": "A Night at Junkyard Theatre",
+  "days": [
+   6
+  ],
+  "from": "2027-01-09",
+  "till": "2027-01-30",
+  "time": "19:30–22:00",
+  "venue": "Junkyard Theatre, Rassada",
+  "area": "Ратсада",
+  "category": "Кино и культура",
+  "price": "От ฿1 500, дети от ฿1 000; VIP ฿4 000",
+  "description": "Театр, собранный из металлолома, и шоу с музыкой, танцем и юмором о жизни на Пхукете.",
+  "source": "https://www.junkyardtheatre.com/shows/a-night-at-junkyard-theatre-31",
+  "sourceName": "Junkyard Theatre",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-junkyard-night.webp",
+  "imageSource": "https://img.anyplans.events/covers/ccdc483dd2fcd9fc_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "junkyard-theatre-jan2"
+  ]
+ },
+ {
+  "id": "coolies-cabaret",
+  "title": "Chinoiserie Soirée: кабаре в Старом городе",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-03-31",
+  "time": "20:30–00:00",
+  "venue": "COOLIES CLUB, Soi Romanee, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход",
+  "description": "Вокал и drag-артисты в маленьком баре на самой красивой улочке города. Для взрослых, столик лучше забронировать.",
+  "source": "https://www.instagram.com/reels/DYrQNg8JP7q/",
+  "sourceName": "COOLIES CLUB, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/fa80a79d61.webp",
+  "imageSource": "https://img.anyplans.events/covers/09ac45c1d4a6f0d2_w.webp",
+  "was": [
+   "coolies-chinoiserie-dec26",
+   "coolies-chinoiserie-jan2"
+  ]
+ },
+ {
+  "id": "bangla-muay-thai",
+  "title": "Муай-тай на Bangla Boxing Stadium",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "21:00–23:00",
+  "venue": "Bangla Boxing Stadium, Patong",
+  "area": "Патонг",
+  "category": "Спорт и встречи",
+  "price": "฿1 500; у ринга ฿1 900",
+  "description": "Восемь боёв каждый вечер, по средам и субботам добавляют ММА. Каждому зрителю дарят футболку.",
+  "source": "https://hktboxingstadium.com/product/bangla-boxing-stadium-tickets/",
+  "sourceName": "hktboxingstadium.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-bangla-muay-thai.webp",
+  "imageSource": "https://img.anyplans.events/covers/f21afb50833384f8_w.webp",
+  "was": [
+   "bangla-boxing-dec21"
+  ]
+ },
+ {
+  "id": "patong-muay-thai",
+  "title": "Муай-тай на Patong Boxing Stadium",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-03-31",
+  "time": "21:00–23:00",
+  "venue": "Patong Boxing Stadium, Sainamyen Road",
+  "area": "Патонг",
+  "category": "Спорт и встречи",
+  "price": "฿1 500; у ринга ฿1 800",
+  "description": "Крупный стадион с экранами, креслами и баром: восемь боёв за вечер.",
+  "source": "https://hktboxingstadium.com/product/patong-boxing-stadium-tickets/",
+  "sourceName": "hktboxingstadium.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-patong-muay-thai.webp",
+  "imageSource": "https://img.anyplans.events/covers/6510ac058411c79b_w.webp",
+  "was": [
+   "patong-muaythai-dec28"
+  ]
+ },
+ {
+  "id": "sinbi-muay-thai",
+  "title": "Бои муай-тай на Sinbi Stadium",
+  "days": [
+   3,
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-03-31",
+  "time": "С 20:00",
+  "venue": "Sinbi Boxing Stadium, Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "฿1 500; у ринга ฿1 800, VIP ฿2 500",
+  "description": "Вечер боёв на юге острова. К местам у ринга и VIP дают футболку.",
+  "source": "https://www.instagram.com/p/DeJyiwMTMIX/",
+  "sourceName": "Sinbi Boxing Stadium, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "was": [
+   "sinbi-fight-night-jan2"
+  ]
+ },
+ {
+  "id": "rawai-muay-thai",
+  "title": "Бои муай-тай на стадионе Раваи",
+  "days": [
+   2,
+   5
+  ],
+  "from": "2027-01-06",
+  "till": "2027-03-31",
+  "time": "С 21:00",
+  "venue": "Rawai Boxing Stadium, Viset Road",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "฿1 300; у ринга ฿1 800, VIP ฿2 200",
+  "description": "Восемь поединков за вечер по вторникам и пятницам. В билет входит один напиток.",
+  "source": "https://www.instagram.com/p/DgVcaxhyQE-/",
+  "sourceName": "Rawai Boxing Stadium, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "was": [
+   "rawai-muay-thai-jan5"
+  ]
+ },
+ {
+  "id": "layan-fire-show",
+  "title": "Большое огненное шоу в Лаяне",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "С 19:30",
+  "venue": "Beach House Layan, Anantara Layan",
+  "area": "Лаян",
+  "category": "Кино и культура",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Артисты с огнём на песке у ресторана. Приходи к закату и садись поближе к воде.",
+  "source": "https://www.instagram.com/p/DgMhyVoRw4D/",
+  "sourceName": "Beach House Layan, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/e8143084ce.webp",
+  "imageSource": "https://img.anyplans.events/covers/09270f26f7778760_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "layan-grand-fire-show-dec25"
+  ]
+ },
+ {
+  "id": "carpe-diem-fire-show",
+  "title": "Огненное шоу в Carpe Diem",
+  "days": [
+   3,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "С 20:30",
+  "venue": "Carpe Diem Beach Club, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Кино и культура",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Представление с огнём на песке у пляжного клуба, дважды в неделю.",
+  "source": "https://www.instagram.com/p/DgrXMKIiGdJ/",
+  "sourceName": "Carpe Diem Beach Club, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-carpe-diem-fire-show.webp",
+  "imageSource": "https://img.anyplans.events/covers/2e8e01d8cb9268fe_w.webp"
+ },
+ {
+  "id": "nora-fire-show",
+  "title": "Закат и огненное шоу в NORA",
+  "days": [
+   3,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "19:00–23:00",
+  "venue": "NORA Beach Club, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Кино и культура",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Вечер на пляже Банг Тао: сначала закат, потом артисты с огнём.",
+  "source": "https://www.instagram.com/p/DfT3s4XiJci/",
+  "sourceName": "NORA Beach Club, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-nora-fire-show.webp",
+  "imageSource": "https://img.anyplans.events/covers/878958944e6d7fc9_w.webp"
+ },
+ {
+  "id": "rava-fire-show",
+  "title": "Огненное шоу в RAVA",
+  "days": [
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "С 19:00",
+  "venue": "RAVA Beach Club, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Кино и культура",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Воскресный вечер у моря: после заката на пляже начинается огненное шоу.",
+  "source": "https://www.facebook.com/ravabeachclub/posts/pfbid0Lc9u6Pg5xEDyuYeHuimrP7c4gnrUGa9ubVjt93ZkzZ8KbvPHxYxZcdXWaEy2bP4cl",
+  "sourceName": "RAVA Beach Club, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-rava-fire-show.webp",
+  "imageSource": "https://img.anyplans.events/covers/c191a1f7219a1ec8_w.webp"
+ },
+ {
+  "id": "flamingo-fire-show",
+  "title": "Живая музыка и огненное шоу в Flamingo",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "18:30–21:30; огонь в 20:00",
+  "venue": "Flamingo Beachfront Café, Panwa",
+  "area": "Панва",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Спокойный вечер на Панве: группа играет у самого моря, в 20:00 выходят артисты с огнём. В дождь шоу отменяют.",
+  "source": "https://www.instagram.com/p/Del830jjDfm/",
+  "sourceName": "Flamingo Beachfront Café, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/f742f62374.webp",
+  "imageSource": "https://img.anyplans.events/covers/ee40d806b2e77ada_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "flamingo-panwa-live-jan2"
+  ]
+ },
+ {
+  "id": "moonshine-live",
+  "title": "Живая музыка в Moonshine",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "20:00–23:30; в пятницу с 20:30",
+  "venue": "Moonshine, Boat Avenue, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Каждый вечер свой звук: Пн латино, Вт блюз, Ср саксофон и соул, Чт и Вс вокал Cole Ley, Пт трио Frankie Hong, Сб джаз.",
+  "source": "https://www.moonshinephuket.net/whats-on",
+  "sourceName": "Moonshine",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-moonshine-live.webp",
+  "imageSource": "https://img.anyplans.events/covers/be800c31d1cf8816_w.webp",
+  "was": [
+   "moonshine-jazz-dec26",
+   "moonshine-silk-soul-dec27",
+   "moonshine-latin-dec29",
+   "moonshine-jazz-jan2",
+   "moonshine-silk-soul-jan3"
+  ]
+ },
+ {
+  "id": "bebop-jazz-monday",
+  "title": "Джазовый понедельник в Bebop",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-02-28",
+  "time": "Вечером, до 00:00",
+  "venue": "Bebop Live Music Bar, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Бар Старого города с живой сценой отдаёт понедельник джазу.",
+  "source": "https://www.instagram.com/p/DgHUNLypb6o/",
+  "sourceName": "Bebop Live Music Bar, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-bebop-jazz-monday.webp",
+  "imageSource": "https://img.anyplans.events/covers/26cd40cc1c75187f_w.webp",
+  "was": [
+   "bebop-boy-navio-jan4"
+  ]
+ },
+ {
+  "id": "naughty-band",
+  "title": "The Naughty Band в Naughty Nuri’s",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:30–23:00",
+  "venue": "Naughty Nuri’s, Patong",
+  "area": "Патонг",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Громкая группа с духовыми играет каверы шесть вечеров в неделю. Столик у сцены лучше занять до 20:00.",
+  "source": "https://www.instagram.com/p/DbLQQ7DnTrZ",
+  "sourceName": "Naughty Nuri’s, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-naughty-band.webp",
+  "imageSource": "https://img.anyplans.events/covers/7426e52bdec935b7_w.webp"
+ },
+ {
+  "id": "black-out-live",
+  "title": "Живая группа и DJ в Black Out",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:30–00:00; DJ до 04:00",
+  "venue": "BLACK OUT PATONG, в здании FLY-O",
+  "area": "Патонг",
+  "category": "Live music",
+  "price": "Бесплатный вход",
+  "description": "Каждый вечер живая группа, после полуночи клуб переходит на диджея.",
+  "source": "https://www.instagram.com/p/DavRikJTXkg/",
+  "sourceName": "BLACK OUT PATONG, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-black-out-live.webp",
+  "imageSource": "https://img.anyplans.events/covers/a8e704d3f691e3fe_w.webp",
+  "was": [
+   "black-out-live-dec21-27"
+  ]
+ },
+ {
+  "id": "so-xorry-live",
+  "title": "Живая музыка в So Xorry",
+  "days": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-06",
+  "till": "2027-02-28",
+  "time": "19:00–02:00",
+  "venue": "So Xorry, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Live music",
+  "price": "Бесплатный вход",
+  "description": "Коктейльный бар Старого города с живыми группами каждый вечер, кроме вторника.",
+  "source": "https://www.instagram.com/p/Dej006my4eJ/",
+  "sourceName": "So Xorry, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/ca6aac8155.webp",
+  "imageSource": "https://img.anyplans.events/covers/68d21c07d540f8b9_w.webp",
+  "was": [
+   "so-xorry-live-jan2"
+  ]
+ },
+ {
+  "id": "hard-rock-karaoke-band",
+  "title": "Спой с группой в Hard Rock Cafe",
+  "days": [
+   3
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 19:30; песни в 20:30 и 21:30",
+  "venue": "Hard Rock Cafe Phuket, Patong",
+  "area": "Патонг",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Вытяни песню из шляпы и спой её вместе с вокалисткой Maricar Jorda. За смелость дают начос на всю компанию.",
+  "source": "https://www.facebook.com/hardrockphuket/posts/pfbid02jXdTAS8ifKnLSAKTAVhqsy8gteA9mTxYns5xLXFZgcDLrcFXydiH1ofijNKCGffXl",
+  "sourceName": "Hard Rock Cafe Phuket, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-hard-rock-karaoke-band.webp",
+  "imageSource": "https://img.anyplans.events/covers/252fae0217e3c20a_w.webp"
+ },
+ {
+  "id": "hard-rock-tuesday",
+  "title": "Вторник в Hard Rock Cafe: Black Rose",
+  "days": [
+   2
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "17:00–19:00 Dan J; с 19:30 Black Rose",
+  "venue": "Hard Rock Cafe Phuket, Patong",
+  "area": "Патонг",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Вечер тако и живого рока: сначала диджей Dan J, потом группа Black Rose.",
+  "source": "https://www.facebook.com/hardrockphuket/posts/pfbid027F3Na4Gytm7VAtTGVZPpj5Y5WPk2v5LKJgXBTh2kDvKsdR5cP4mtNcwytsrmR2Z5l",
+  "sourceName": "Hard Rock Cafe Phuket, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-hard-rock-tuesday.webp",
+  "imageSource": "https://img.anyplans.events/covers/d8a0bbf485e47169_w.webp",
+  "was": [
+   "hardrock-taco-tuesday-dec29"
+  ]
+ },
+ {
+  "id": "riviera-saturdays",
+  "title": "Riviera Saturdays в Лаяне",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "13:00–16:00",
+  "venue": "Beach House Layan, Anantara Layan",
+  "area": "Лаян",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Субботний обед у моря под живую группу, минимального заказа нет.",
+  "source": "https://www.instagram.com/p/DfmVSqjGgzF/",
+  "sourceName": "Beach House Layan, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/ad8a6de679.webp",
+  "imageSource": "https://img.anyplans.events/covers/78fc91b7d630d814_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "layan-riviera-saturdays-dec26",
+   "riviera-saturdays-jan2"
+  ]
+ },
+ {
+  "id": "summore-day-live",
+  "title": "Живая музыка с видом на Промтеп",
+  "days": [
+   6,
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "14:30–19:00",
+  "venue": "Summore Day Cafe, Nai Harn",
+  "area": "Най Харн",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Кафе с садом и морем до горизонта. Играют до заката, столов на веранде немного, приходи заранее.",
+  "source": "https://www.instagram.com/p/DVa0UyviYVK",
+  "sourceName": "Summore Day Cafe, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-summore-day-live.webp",
+  "imageSource": "https://img.anyplans.events/covers/acfa580cc8608815_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "summore-live-jan3"
+  ]
+ },
+ {
+  "id": "grove-live",
+  "title": "Живая музыка на закате в Grove",
+  "days": [
+   5,
+   6,
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "17:30–20:30",
+  "venue": "Grove Phuket, Panwa",
+  "area": "Панва",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Зелёное место на Панве, где можно поужинать под живую музыку всей семьёй и с собакой.",
+  "source": "https://www.instagram.com/p/DdvBS-ihyd1/",
+  "sourceName": "Grove Phuket, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-grove-live.webp",
+  "imageSource": "https://img.anyplans.events/covers/f0d9c2b096cd64df_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "grove-live-music-jan1"
+  ]
+ },
+ {
+  "id": "dara-jazz",
+  "title": "Джаз под звёздами в Dara Cuisine",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 18:00",
+  "venue": "Dara Cuisine Phuket, Layan",
+  "area": "Лаян",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Ужин современной тайской кухни под открытым небом и живой джаз.",
+  "source": "https://www.instagram.com/p/Dfy69Inm595/",
+  "sourceName": "Dara Cuisine Phuket, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-dara-jazz.webp",
+  "imageSource": "https://img.anyplans.events/covers/c4acae9dbbac1a1b_w.webp"
+ },
+ {
+  "id": "playyard-piano",
+  "title": "Пианино по воскресеньям в PlayYard",
+  "days": [
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 14:30",
+  "venue": "The PlayYard, Thalang",
+  "area": "Таланг",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Тихое воскресенье за кофе, пока рядом играет пианист.",
+  "source": "https://www.facebook.com/theplayyardphuket/videos/4831220787164264/",
+  "sourceName": "The PlayYard, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-playyard-piano.webp",
+  "imageSource": "https://img.anyplans.events/covers/606b6bb0b94d75e5_w.webp",
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "b2p-band",
+  "title": "B2P Band в Alchemy",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:00–22:00",
+  "venue": "Alchemy Dining, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Живая группа в ресторане современной азиатской кухни, в зале много русскоязычных.",
+  "source": "https://www.instagram.com/p/DdJA1BrRX6p/",
+  "sourceName": "Alchemy Dining, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/a541575e78.webp",
+  "imageSource": "https://img.anyplans.events/covers/63ea6f6a3e8540c9_w.webp",
+  "tags": [
+   "ru"
+  ],
+  "was": [
+   "b2p-alchemy-dec25"
+  ]
+ },
+ {
+  "id": "moody-paul",
+  "title": "Moody Paul Band: блюз-рок",
+  "days": [
+   3
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:00–22:00",
+  "venue": "Kindee Pizzeria & Steakhouse, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Живой блюз-рок под пиццу и стейки каждую среду.",
+  "source": "https://www.facebook.com/KindeeBistro/posts/pfbid02KwVywf7WzNZ1vCN8RZMm5L39UntXtUujDgMBxL1CdnjPBxyF8xWtCMr19cja9LhPl",
+  "sourceName": "Kindee Pizzeria & Steakhouse, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-moody-paul.webp",
+  "imageSource": "https://img.anyplans.events/covers/7800733ca8e30dff_w.webp",
+  "was": [
+   "kindee-moody-paul-dec30"
+  ]
+ },
+ {
+  "id": "nong-book",
+  "title": "Воскресенье с Nong Book",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "С 22:00",
+  "venue": "Old Town Road Bar, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Live music",
+  "price": "Бесплатный вход",
+  "description": "Камерное выступление в баре Старого города, хороший финал после рынка Lard Yai.",
+  "source": "https://www.facebook.com/100077675795579/videos/1186845683677625/",
+  "sourceName": "Old Town Road Bar, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/0d33cde908.webp",
+  "imageSource": "https://img.anyplans.events/covers/ae24747c09c50fcb_w.webp",
+  "was": [
+   "oldtown-nong-book-dec27",
+   "oldtown-nong-book-jan3"
+  ]
+ },
+ {
+  "id": "coconut-rawai",
+  "title": "Субботняя музыка в Coconut",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "Вечером; время уточнить у бара",
+  "venue": "Coconut, Rawai Beach Road",
+  "area": "Раваи",
+  "category": "Live music",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Живая музыка на террасе у моря в Раваи.",
+  "source": "https://www.instagram.com/p/DeUEXNdvILY/",
+  "sourceName": "Coconut, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/14007ae3c4.webp",
+  "imageSource": "https://img.anyplans.events/covers/16a14782f1ab242e_w.webp",
+  "was": [
+   "coconut-rawai-live-jan2"
+  ]
+ },
+ {
+  "id": "karon-guitar-jam",
+  "title": "Гитарник на пляже Карон",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 22:30",
+  "venue": "Пляж Карон",
+  "area": "Карон",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Русскоязычная компания собирается на песке с гитарами. Можно играть, подпевать или просто слушать море.",
+  "source": "https://t.me/kvartirant_lampa/4152",
+  "sourceName": "Пляж Карон, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-karon-guitar-jam.webp",
+  "imageSource": "https://img.anyplans.events/covers/db477a05e938e4fa_w.webp",
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "selina-drum-circle",
+  "title": "Барабанный круг в Selina",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:00–22:30",
+  "venue": "Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Live music",
+  "price": "Бесплатно, нужна запись",
+  "description": "Барабаны дают на месте, опыт не нужен: можно играть, хлопать и танцевать.",
+  "source": "https://www.selinahotels.com/phuket/event/drum-circle-jam-2-2/2026-10-30/",
+  "sourceName": "Selina Serenity Rawai",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-selina-drum-circle.webp",
+  "imageSource": "https://img.anyplans.events/covers/6f7b815253c43818_w.webp"
+ },
+ {
+  "id": "tempo-sbk",
+  "title": "SBK Night: сальса, бачата, кизомба",
+  "days": [
+   2
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:00–00:00",
+  "venue": "TEMPO Restaurant Bar & Karaoke, Chalong",
+  "area": "Чалонг",
+  "category": "Спорт и встречи",
+  "price": "฿300 с уроками, ฿150 только вечеринка",
+  "description": "С 19:00 до 21:00 уроки, потом свободные танцы до полуночи.",
+  "source": "https://www.instagram.com/p/DeO5GCUvxyk/",
+  "sourceName": "TEMPO Restaurant Bar & Karaoke, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/f58e652df5.webp",
+  "imageSource": "https://img.anyplans.events/covers/c7f7b99d512aee9a_w.webp",
+  "was": [
+   "tempo-sbk-night-dec24"
+  ]
+ },
+ {
+  "id": "tempo-latin-saturday",
+  "title": "Latin Social Saturdays в TEMPO",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "19:00–01:00",
+  "venue": "TEMPO Restaurant Bar & Karaoke, Chalong",
+  "area": "Чалонг",
+  "category": "Спорт и встречи",
+  "price": "฿150 вечеринка, ฿200–300 с уроком",
+  "description": "Урок для новичков, а потом сальса и бачата с диджеями до часу ночи.",
+  "source": "https://www.instagram.com/p/DgYpjekBbU1/",
+  "sourceName": "TEMPO Restaurant Bar & Karaoke, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-tempo-latin-saturday.webp",
+  "imageSource": "https://img.anyplans.events/covers/258d41af42270e3b_w.webp",
+  "was": [
+   "tempo-latin-social-jan2"
+  ]
+ },
+ {
+  "id": "alis-latin-sunday",
+  "title": "Sunday Latin Nights в Ali’s",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "С 19:00",
+  "venue": "Ali’s BBQ, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Цена не указана",
+  "description": "Отдельная зона для урока новичков и танцпол с сальсой, бачатой и кизомбой.",
+  "source": "https://www.instagram.com/p/DeFDKTtBvKe/",
+  "sourceName": "Ali’s BBQ, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-alis-latin-sunday.webp",
+  "imageSource": "https://img.anyplans.events/covers/22791819548136ef_w.webp",
+  "was": [
+   "alis-latin-social-dec27",
+   "alis-latin-social-jan3"
+  ]
+ },
+ {
+  "id": "latin-social-rawai",
+  "title": "The Latin Social в Раваи",
+  "days": [
+   5
+  ],
+  "from": "2027-01-08",
+  "till": "2027-05-28",
+  "time": "21:30–01:00",
+  "venue": "Together Factory, Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "Цена не указана",
+  "description": "Открытый урок бачаты с Elena, затем сальса, бачата и кизомба с DJ KAT.",
+  "source": "https://www.instagram.com/p/DhsI3WVk-dq/",
+  "sourceName": "Together Factory, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "katche-latin",
+  "title": "KATCHÉ Latin Nights в Pinzeria",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:00–23:30",
+  "venue": "Pinzeria, Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "฿100",
+  "description": "Класс по работе ног, потом танцы под сальсу и бачату. Кухня итальянская, можно прийти голодным.",
+  "source": "https://www.instagram.com/p/DgdH78tp3Ma/",
+  "sourceName": "Pinzeria, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-katche-latin.webp",
+  "imageSource": "https://img.anyplans.events/covers/2e7ee4a9d5d47bc0_w.webp"
+ },
+ {
+  "id": "distillery-latin",
+  "title": "Латинская фиеста в The Distillery",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "18:00–23:00",
+  "venue": "The Distillery Phuket, Chalong",
+  "area": "Чалонг",
+  "category": "Спорт и встречи",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Барбекю, коктейли и латинские ритмы. Базовым шагам учат прямо на месте.",
+  "source": "https://www.instagram.com/p/DhSNtakkpPo/",
+  "sourceName": "The Distillery Phuket, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "lucha-latin",
+  "title": "Latín Vibes в Lucha Cantina",
+  "days": [
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:30–23:30",
+  "venue": "Lucha Cantina, Chalong",
+  "area": "Чалонг",
+  "category": "Спорт и встречи",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Сальса, бачата и кизомба в мексиканском ресторане.",
+  "source": "https://www.instagram.com/p/DgOf7i1TKO8/",
+  "sourceName": "Lucha Cantina, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "selina-bachata",
+  "title": "Урок бачаты и танцы в Selina",
+  "days": [
+   3
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:00–22:00; урок до 20:30",
+  "venue": "Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "Добровольный взнос",
+  "description": "Урок для начинающих в баре у моря, после него общие танцы.",
+  "source": "https://www.selinahotels.com/phuket/event/bachata-class-social-dance-2-2/2026-09-30/",
+  "sourceName": "Selina Serenity Rawai",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-selina-bachata.webp",
+  "imageSource": "https://img.anyplans.events/covers/4176172d8ce5493d_w.webp"
+ },
+ {
+  "id": "fira-pool-party",
+  "title": "Вечеринки у бассейна в FIRA",
+  "days": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-05",
+  "till": "2027-02-28",
+  "time": "12:00–21:00",
+  "venue": "Fira Beach Club, Kata Noi",
+  "area": "Ката Ной",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход, кроме воскресенья: ฿1 500, женщинам от ฿750. Лежаки отдельно",
+  "description": "Бассейн на холме над морем и каждый день своя вечеринка: Пн AKRI, Вт KYMA, Ср GAIA, Чт One Island, Пт ETHOS, Сб AURA, Вс House in Paradise. Во многие вечера огненное шоу.",
+  "source": "https://firaphuket.com/event/aura-pool-party-at-fira-beach-club/2026-09-26/",
+  "sourceName": "firaphuket.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-fira-pool-party.webp",
+  "imageSource": "https://img.anyplans.events/covers/7fa32f87c80e7907_w.webp",
+  "was": [
+   "fira-akri-jan4",
+   "fira-house-in-paradise-jan3"
+  ]
+ },
+ {
+  "id": "barracuda-azur",
+  "title": "AZUR по понедельникам в Barra Cuda",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-01-31",
+  "time": "12:00–23:55",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Средиземноморская вечеринка у бассейна и моря, столик лучше забронировать.",
+  "source": "https://www.barracudaphuket.com/qa-event/azur-festival-2/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-azur.webp",
+  "imageSource": "https://img.anyplans.events/covers/cf7b89a30cb09bf3_w.webp",
+  "was": [
+   "azur-barracuda-dec28",
+   "azur-barracuda-jan4"
+  ]
+ },
+ {
+  "id": "barracuda-uvtopia",
+  "title": "Paradisio и UVTOPIA в Barra Cuda",
+  "days": [
+   2
+  ],
+  "from": "2027-01-06",
+  "till": "2027-02-28",
+  "time": "12:00–23:55",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Днём бассейны и надувные аттракционы, после заката всё светится: дресс-код флуоресцентный.",
+  "source": "https://www.barracudaphuket.com/qa-event/paradisio-uvtopia-tuesdays/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-uvtopia.webp",
+  "imageSource": "https://img.anyplans.events/covers/1799021f66086a07_w.webp",
+  "was": [
+   "paradisio-uvtopia-jan5"
+  ]
+ },
+ {
+  "id": "barracuda-o-beach",
+  "title": "O Beach Ibiza в Barra Cuda",
+  "days": [
+   3,
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-03",
+  "time": "12:00–23:55",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Билеты на сайте клуба",
+  "description": "Знаменитая дневная вечеринка с Ибицы: диджеи, танцоры и бассейн. Даты и гостей смотри в календаре клуба.",
+  "source": "https://www.barracudaphuket.com/qa-event/o-beach-ibiza-x-barra-cuda-phuket-3/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-o-beach.webp",
+  "imageSource": "https://img.anyplans.events/covers/0c62922ad5dcbb7d_w.webp"
+ },
+ {
+  "id": "barracuda-paradise-thu",
+  "title": "House of Paradise в Barra Cuda",
+  "days": [
+   4
+  ],
+  "from": "2027-01-14",
+  "till": "2027-01-28",
+  "time": "12:00–23:55",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Пляжная вечеринка в египетском стиле: богини, бассейн и танцы до ночи.",
+  "source": "https://www.barracudaphuket.com/qa-event/the-house-of-paradise-mondays/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-paradise-thu.webp",
+  "imageSource": "https://img.anyplans.events/covers/a14f76842e33f85a_w.webp"
+ },
+ {
+  "id": "barracuda-paradise-mon",
+  "title": "House of Paradise по понедельникам",
+  "days": [
+   1
+  ],
+  "from": "2027-02-01",
+  "till": "2027-02-28",
+  "time": "12:00–23:55; программа с 14:00",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "С февраля египетская вечеринка Barra Cuda переезжает на понедельник.",
+  "source": "https://www.barracudaphuket.com/qa-event/the-house-of-paradise-mondays/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-paradise-mon.webp",
+  "imageSource": "https://img.anyplans.events/covers/a14f76842e33f85a_w.webp"
+ },
+ {
+  "id": "barracuda-mas-amor",
+  "title": "Más Amor Fridays в Barra Cuda",
+  "days": [
+   5
+  ],
+  "from": "2027-02-05",
+  "till": "2027-02-28",
+  "time": "14:00–23:55",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Пятничная вечеринка в красном у моря, весь февраль.",
+  "source": "https://www.barracudaphuket.com/qa-event/mas-amor-fridays/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-mas-amor.webp",
+  "imageSource": "https://img.anyplans.events/covers/e055b47c172a8b45_w.webp"
+ },
+ {
+  "id": "barracuda-pulse",
+  "title": "PULSE по субботам в Barra Cuda",
+  "days": [
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 14:00",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Дневная вечеринка у моря: танцпол вокруг бассейна и неоновое оформление.",
+  "source": "https://www.barracudaphuket.com/qa-event/pulse-saturdays-3/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-barracuda-pulse.webp",
+  "imageSource": "https://img.anyplans.events/covers/62a72dae98382b76_w.webp"
+ },
+ {
+  "id": "barracuda-zaro",
+  "title": "ZARO по воскресеньям в Barra Cuda",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "12:00–23:55; диджеи с 14:00",
+  "venue": "Barra Cuda Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Цена не указана; условия уточнить у клуба",
+  "description": "Афро-хаус у бассейна: четыре диджея и шоу.",
+  "source": "https://www.barracudaphuket.com/qa-event/zaro/",
+  "sourceName": "Barra Cuda Beach Club",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/aaad6b8cb4.webp",
+  "imageSource": "https://img.anyplans.events/covers/8d436c037e9c8dc7_w.webp",
+  "was": [
+   "zaro-barra-cuda-dec27",
+   "zaro-barra-cuda-jan3"
+  ]
+ },
+ {
+  "id": "kudo-parties",
+  "title": "Дневные вечеринки в KUDO",
+  "days": [
+   2,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-01-30",
+  "skip": [
+   "2027-01-22",
+   "2027-01-23"
+  ],
+  "time": "С 15:00",
+  "venue": "KUDO Beach Club, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход",
+  "description": "Бассейн у пляжа Патонг: Вт французский рэп, Чт диско и фанк, Пт R&B и реггетон, Сб афро-хаус. В пятницу в 19:00 огненное шоу.",
+  "source": "https://www.instagram.com/p/DhhTkPPE86B/",
+  "sourceName": "KUDO Beach Club, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-kudo-parties.webp",
+  "imageSource": "https://img.anyplans.events/covers/36892d87f5edc213_w.webp"
+ },
+ {
+  "id": "levitate-afro-heat",
+  "title": "Afro Heat на Levitate",
+  "days": [
+   2,
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "С 17:00",
+  "venue": "Levitate Viewpoint, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход",
+  "description": "Афро-хаус, амапиано и дансхолл на смотровой площадке над Патонгом. Приходи к закату.",
+  "source": "https://www.instagram.com/p/Den0sjnR2Sc/",
+  "sourceName": "Levitate Viewpoint, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/76acf72353.webp",
+  "imageSource": "https://img.anyplans.events/covers/c47c9e83e6e3f9e7_w.webp",
+  "was": [
+   "levitate-afro-heat-dec27",
+   "levitate-afro-heat-dec29",
+   "levitate-afro-heat-jan3"
+  ]
+ },
+ {
+  "id": "levitate-sunset",
+  "title": "Sunset Connections на Levitate",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "16:00–00:00",
+  "venue": "Levitate Viewpoint, Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход; регистрацию уточнить у площадки",
+  "description": "Диджеи играют на закате с видом на весь залив Патонг. 20+.",
+  "source": "https://www.instagram.com/p/DeHjSrUsRbc/",
+  "sourceName": "Levitate Viewpoint, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/127d28e5a9.webp",
+  "imageSource": "https://media.megatix.com.au/e/73169/WdKUK5suj3EGlFphdsUT23h30kezWqIqk7kEDpxp.jpg",
+  "was": [
+   "levitate-sunset-dec25",
+   "levitate-sunset-jan1"
+  ]
+ },
+ {
+  "id": "thursday-session",
+  "title": "Thursday Session в Старом городе",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:00–00:00",
+  "venue": "Good Vibes P-Town @ Eden’s, 71 Yaowarad Road",
+  "area": "Пхукет-таун",
+  "category": "Вечеринки",
+  "price": "Бесплатно",
+  "description": "Хаус и открытые деки: за пульт могут встать и гости.",
+  "source": "https://www.instagram.com/p/DeOk2UKEoWh/",
+  "sourceName": "Good Vibes P-Town @ Eden’s, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/b8ec2a9bca.webp",
+  "imageSource": "https://img.anyplans.events/covers/b413a4ecf755b7b9_w.webp",
+  "was": [
+   "eden-thursday-session-dec24",
+   "eden-thursday-session-dec31"
+  ]
+ },
+ {
+  "id": "sedo-open-decks",
+  "title": "UNDGRND: открытые деки в Sédo",
+  "days": [
+   2
+  ],
+  "from": "2027-01-06",
+  "till": "2027-02-28",
+  "time": "20:00–00:00",
+  "venue": "Sédo Izikura, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход",
+  "description": "Камерный японский бар и андеграундная электроника. Возьми флешку, если хочешь сыграть.",
+  "source": "https://www.instagram.com/p/DfevzOSE8LV/",
+  "sourceName": "Sédo Izikura, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-sedo-open-decks.webp",
+  "imageSource": "https://img.anyplans.events/covers/d94181e8ee7d4ff0_w.webp",
+  "was": [
+   "sedo-undgrnd-open-decks-dec29",
+   "sedo-undgrnd-open-decks-jan5"
+  ]
+ },
+ {
+  "id": "joya-vinyl",
+  "title": "Виниловый вечер в Joya",
+  "days": [
+   3,
+   4,
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "20:00–00:00",
+  "venue": "Joya Restaurant, Boat Avenue",
+  "area": "Банг Тао",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход",
+  "description": "DJ Imperfect крутит пластинки в коктейльном баре.",
+  "source": "https://www.instagram.com/p/DfRxxZ2TUEx/",
+  "sourceName": "Joya Restaurant, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-joya-vinyl.webp",
+  "imageSource": "https://img.anyplans.events/covers/ba475a6e655c5439_w.webp",
+  "was": [
+   "joya-vinyl-imperfect-dec23-25"
+  ]
+ },
+ {
+  "id": "flyo-amazonia",
+  "title": "Amazonia Jungle Party на крыше FLY-O",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "Вечером; огненное шоу в 23:00",
+  "venue": "FLY-O Rooftop, Beyond Patong",
+  "area": "Патонг",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход; условия уточнить у площадки",
+  "description": "Вечеринка на крыше в центре Патонга, каждый день в 23:00 здесь показывают шоу с огнём.",
+  "source": "https://www.instagram.com/p/DcJQEreuJDL/",
+  "sourceName": "FLY-O Rooftop, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/b7f6abb2c2.webp",
+  "imageSource": "https://img.anyplans.events/covers/47dd6685cfbb6291_w.webp",
+  "was": [
+   "flyo-amazonia-jan2"
+  ]
+ },
+ {
+  "id": "courage-pop-zhara",
+  "title": "Поп ЖАРА в Courage Bar",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:00–01:00",
+  "venue": "Courage Bar, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Вечеринки",
+  "price": "Цена не указана",
+  "description": "Поп-хиты, которые все знают, но стесняются включать. Поют хором и танцуют до закрытия.",
+  "source": "https://www.instagram.com/p/DfUM1bWTPi0/",
+  "sourceName": "Courage Bar, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-courage-pop-zhara.webp",
+  "imageSource": "https://img.anyplans.events/covers/efbc6848117ab535_w.webp",
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "phuketrun-saturday",
+  "title": "PhuketRun: субботняя пробежка",
+  "days": [
+   6
+  ],
+  "from": "2027-01-03",
+  "till": "2027-02-28",
+  "time": "С 06:40",
+  "venue": "Bang Wad Dam, Kathu",
+  "area": "Кату",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Один, два или три круга по 6,3 км у водохранилища, группы на любой темп и отдельно для тех, кто идёт пешком. После финиша растяжка и завтрак.",
+  "source": "https://t.me/runningphuket/91535",
+  "sourceName": "Bang Wad Dam, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "tags": [
+   "ru"
+  ],
+  "was": [
+   "phuketrun-saturday-jan2"
+  ]
+ },
+ {
+  "id": "phuketrun-nai-harn",
+  "title": "PhuketRun: пробежка у озера Най Харн",
+  "days": [
+   2
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 06:20",
+  "venue": "BadGuy Coffee, озеро Най Харн",
+  "area": "Най Харн",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Круги по 2 км в разговорном темпе, по желанию подъём к смотровой Windmill. Потом кофе со скидкой.",
+  "source": "https://t.me/runningphuket/94443",
+  "sourceName": "BadGuy Coffee, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-phuketrun-nai-harn.webp",
+  "imageSource": "https://img.anyplans.events/covers/d49137967822581a_w.webp",
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "laguna-run",
+  "title": "Laguna Run + Coffee",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "С 07:00",
+  "venue": "JOYA, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Разминка, лёгкие 4 км и бесплатный кофе на финише.",
+  "source": "https://www.instagram.com/p/Df1nHyGTavi/",
+  "sourceName": "JOYA, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-laguna-run.webp",
+  "imageSource": "https://img.anyplans.events/covers/aa273ff2538fb634_w.webp",
+  "was": [
+   "phuketrun-laguna-dec27",
+   "phuketrun-laguna-jan3"
+  ]
+ },
+ {
+  "id": "pao-yoga",
+  "title": "Йога с Kru Paeng в парке",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "06:30–07:30",
+  "venue": "Phuket PAO Public Park",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Час утренней йоги в павильоне парка, можно с детьми.",
+  "source": "https://www.facebook.com/PPAONews/posts/pfbid02R1E3neNFH3mX6AJVvirTFWXjwMownsrDgFR2x4JepoLK1dQpoSbWxcg3a8owqVe5l",
+  "sourceName": "Phuket PAO Public Park, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/f712cc8cd1.webp",
+  "imageSource": "https://img.anyplans.events/covers/da28ff393f44069c_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "pao-yoga-paeng-dec27",
+   "pao-yoga-paeng-jan3"
+  ]
+ },
+ {
+  "id": "pao-qigong",
+  "title": "Цигун в парке",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "06:30–08:00 и 16:00–18:00",
+  "venue": "Phuket PAO Public Park",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Местный клуб занимается дважды в день и рад новичкам.",
+  "source": "https://www.facebook.com/PPAONews/posts/pfbid02R1E3neNFH3mX6AJVvirTFWXjwMownsrDgFR2x4JepoLK1dQpoSbWxcg3a8owqVe5l",
+  "sourceName": "Phuket PAO Public Park, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "rama-ix-yoga",
+  "title": "Йога в парке Рамы IX",
+  "days": [
+   2,
+   4,
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "09:30–11:00; во вторник и четверг ещё в 18:30",
+  "venue": "Парк Рамы IX (Suan Luang)",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Добровольный взнос от ฿200",
+  "description": "Полтора часа для шеи, спины и поясницы на траве в большом парке.",
+  "source": "https://t.me/sinoteaphuket/57945",
+  "sourceName": "Парк Рамы IX, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-rama-ix-yoga.webp",
+  "imageSource": "https://img.anyplans.events/covers/172354954340c544_w.webp",
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "breathe-yoga",
+  "title": "Йога и звуковая медитация в BREATHE",
+  "days": [
+   4
+  ],
+  "from": "2027-01-05",
+  "till": "2027-02-28",
+  "time": "С 09:15; медитация в 10:30",
+  "venue": "BREATHE Phuket, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Спорт и встречи",
+  "price": "฿600 за занятие, ฿1 200 за оба",
+  "description": "Виньяса для разных уровней, а после неё медитация со звуком. За доплату можно остаться на бранч и в спа.",
+  "source": "https://www.instagram.com/p/DgeKAdPkrTG/",
+  "sourceName": "BREATHE Phuket, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "was": [
+   "breathe-yoga-jan4"
+  ]
+ },
+ {
+  "id": "patong-aerobics",
+  "title": "Бесплатная аэробика в Патонге",
+  "days": [
+   2,
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 16:00",
+  "venue": "Газон у муниципалитета Патонга",
+  "area": "Патонг",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Занятия устраивает муниципалитет, прийти может каждый.",
+  "source": "https://www.facebook.com/patongcity.pr/posts/pfbid02ibJccHAnsRpvDXPZdb66Zr5Eh76wH8taXUzew5imtyTx41X9d6ffCJoM8xKzinBQl",
+  "sourceName": "Газон у муниципалитета Патонга, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-patong-aerobics.webp",
+  "imageSource": "https://img.anyplans.events/covers/12c952862999ca9d_w.webp"
+ },
+ {
+  "id": "lard-yai-aerobics",
+  "title": "Аэробика на рынке Lard Yai",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "Вечером, во время рынка (16:00–22:00)",
+  "venue": "Dragon Plaza, Queen Sirikit Park",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Открытая тренировка на площади с золотым драконом рядом с воскресным рынком.",
+  "source": "https://www.facebook.com/phuketwalkingstreet/posts/pfbid0t6Pd2H6LgXUPzJZGagUhCwQ5EDhCW9jhcTye6zGv2CpKLyN3iomjrEAiqPChRai7l",
+  "sourceName": "Dragon Plaza, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/2deb699a73.webp",
+  "imageSource": "https://img.anyplans.events/covers/e314b4a654169218_w.jpg",
+  "was": [
+   "aerobics-lardyai-jan3"
+  ]
+ },
+ {
+  "id": "nai-harn-boxing",
+  "title": "Боксёрская тренировка на Най Харн",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-02-28",
+  "time": "С 10:00",
+  "venue": "Nai Harn Beach Island",
+  "area": "Най Харн",
+  "category": "Спорт и встречи",
+  "price": "Добровольный взнос",
+  "description": "Тренировка сообщества Phuket Sport Life: разминка, бокс, координация и растяжка. Опыт не нужен.",
+  "source": "https://t.me/phuket_sport_life/1652",
+  "sourceName": "Nai Harn Beach Island, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/60e3b0c9d9.webp",
+  "imageSource": "https://img.anyplans.events/covers/cf27f6b7cec9b702_w.webp",
+  "tags": [
+   "ru"
+  ],
+  "was": [
+   "naiharn-boxing-workout-jan3"
+  ]
+ },
+ {
+  "id": "dacha-volleyball",
+  "title": "Пляжный волейбол с «ДАЧА»",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 16:00",
+  "venue": "VBL Stadium, Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "Бесплатный вход",
+  "description": "Можно прийти без компании: команды собирают на месте.",
+  "source": "https://www.instagram.com/p/DfpkztcK7qt/",
+  "sourceName": "VBL Stadium, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-dacha-volleyball.webp",
+  "imageSource": "https://img.anyplans.events/covers/d3d69dc05669dd14_w.webp",
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "promthep-hike",
+  "title": "Поход на закат к мысу Промтеп",
+  "days": [
+   2
+  ],
+  "from": "2027-01-06",
+  "till": "2027-02-28",
+  "time": "17:30–19:30; сбор в 17:15",
+  "venue": "Сбор в Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "฿200",
+  "description": "Короткая тропа минут на 15 и лучший закат острова в компании. Надень закрытую обувь.",
+  "source": "https://www.selinahotels.com/phuket/event/sunset-hike-to-promthep-cape-3/2026-09-29/",
+  "sourceName": "Сбор в Selina Serenity Rawai",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-promthep-hike.webp",
+  "imageSource": "https://img.anyplans.events/covers/d8ea82bb5ee18216_w.webp",
+  "was": [
+   "selina-sunset-hike-jan5"
+  ]
+ },
+ {
+  "id": "selina-beach-movie",
+  "title": "Кино на пляже в Selina",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-03-31",
+  "time": "20:00–22:00",
+  "venue": "Пляж Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход; наушников ограниченное число",
+  "description": "Фильм под звёздами в беспроводных наушниках, что смотреть, выбирают сами гости. В дождь переносят под крышу.",
+  "source": "https://www.selinahotels.com/phuket/event/movie-night-2-2/2026-09-28/",
+  "sourceName": "selinahotels.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/2c2c0a59f7.webp",
+  "imageSource": "https://img.anyplans.events/covers/2b5944ee5bf92a7f_w.webp",
+  "was": [
+   "selina-beach-movie-jan4"
+  ]
+ },
+ {
+  "id": "my-beach-movie",
+  "title": "Кино под звёздами на Панве",
+  "days": [
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "19:00–21:00",
+  "venue": "My Beach Resort, Panwa",
+  "area": "Панва",
+  "category": "Кино и культура",
+  "price": "Цена не указана",
+  "description": "Пятничный фильм на газоне у моря. Можно взять плед и закуски.",
+  "source": "https://www.instagram.com/p/Dge-PhEEwnV/",
+  "sourceName": "My Beach Resort, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-my-beach-movie.webp",
+  "imageSource": "https://img.anyplans.events/covers/65b2ec32ab1f8df6_w.webp",
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "courage-movie",
+  "title": "Киновечер в Courage Bar",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "С 20:00",
+  "venue": "Courage Bar, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход",
+  "description": "Фильм выбирают голосованием гости бара.",
+  "source": "https://www.instagram.com/p/DeTfDKVJ3E4/",
+  "sourceName": "Courage Bar, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "courage-chess",
+  "title": "Мини-турнир по шахматам",
+  "days": [
+   3
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 20:00",
+  "venue": "Courage Bar, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "Цена не указана; уточнить у бара",
+  "description": "Быстрые партии в баре Старого города и знакомство с местными игроками.",
+  "source": "https://www.instagram.com/p/DaLDqpNpNSm/",
+  "sourceName": "Courage Bar, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/bdefa61563.webp",
+  "imageSource": "https://img.anyplans.events/covers/c712d0e1e3385d95_w.webp",
+  "was": [
+   "courage-mini-chess-dec30"
+  ]
+ },
+ {
+  "id": "alis-mafia",
+  "title": "Мафия в Ali’s BBQ",
+  "days": [
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "19:00–23:00",
+  "venue": "Ali’s BBQ, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Спорт и встречи",
+  "price": "฿400",
+  "description": "Несколько партий с ведущим, правила объясняют новичкам. Играют по-русски.",
+  "source": "https://t.me/Phuket_best_people/41810",
+  "sourceName": "Ali’s BBQ, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "bang-tao-board-games",
+  "title": "Настольные игры в Банг Тао",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 19:00",
+  "venue": "Ali’s BBQ Bang Tao",
+  "area": "Банг Тао",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно",
+  "description": "Codenames, Dixit, Catan и другие. Перед выездом проверь в чате игроков, что встреча в силе.",
+  "source": "https://t.me/tabletophuket/48272",
+  "sourceName": "Ali’s BBQ Bang Tao, Telegram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "tags": [
+   "ru"
+  ]
+ },
+ {
+  "id": "cromwells-quiz",
+  "title": "Квиз в Cromwell’s",
+  "days": [
+   4
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "С 19:30",
+  "venue": "Cromwell’s, Kamala",
+  "area": "Камала",
+  "category": "Спорт и встречи",
+  "price": "Цена не указана",
+  "description": "Командный квиз в баре Камалы каждый четверг.",
+  "source": "https://www.facebook.com/cromwellsphuket/posts/pfbid021qoAnnRSWtKmEK25GhxknHxgP5mjoGJv9D3jnqbuDJHXvjs1JCJjppqfkg1jRmLYl",
+  "sourceName": "Cromwell’s, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ },
+ {
+  "id": "grandma-jazz-quiz",
+  "title": "Квиз в Grandma Jazz",
+  "days": [
+   6
+  ],
+  "from": "2027-01-09",
+  "till": "2027-01-30",
+  "time": "16:20–18:20",
+  "venue": "Grandma Jazz, Kamala",
+  "area": "Камала",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно, нужна бронь",
+  "description": "Викторина на английском в маленьком баре с виниловой коллекцией. Мест мало, бронируй на сайте.",
+  "source": "https://www.grandmajazz.com/events/quiz-session-2027-01-16/",
+  "sourceName": "Grandma Jazz",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true
+ },
+ {
+  "id": "selina-thai-class",
+  "title": "Разговорный тайский в Selina",
+  "days": [
+   3
+  ],
+  "from": "2027-01-02",
+  "till": "2027-02-28",
+  "time": "15:00–16:00",
+  "venue": "Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "Бесплатно; можно оставить пожертвование",
+  "description": "Час простых фраз с преподавателем, пригодится на рынке и в такси.",
+  "source": "https://www.selinahotels.com/phuket/event/thai-language-class-3/2026-09-30/",
+  "sourceName": "selinahotels.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/f13b19f236.webp",
+  "imageSource": "https://img.anyplans.events/covers/a380860fcb8e3cb1_w.webp",
+  "was": [
+   "selina-thai-language-dec30"
+  ]
+ },
+ {
+  "id": "selina-capoeira",
+  "title": "Капоэйра в Selina",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-02-28",
+  "time": "18:00–19:00",
+  "venue": "Selina Serenity Rawai",
+  "area": "Раваи",
+  "category": "Спорт и встречи",
+  "price": "Добровольный взнос",
+  "description": "Движение, музыка и немного акробатики, новичкам рады.",
+  "source": "https://www.selinahotels.com/phuket/event/capoeira-class-2/2026-09-28/",
+  "sourceName": "selinahotels.com",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/95157df5b1.webp",
+  "imageSource": "https://img.anyplans.events/covers/b985f6e382f62836_w.webp",
+  "was": [
+   "selina-capoeira-dec28",
+   "selina-capoeira-jan4"
+  ]
+ },
+ {
+  "id": "momentary-printmaking",
+  "title": "Мастер-классы по печатной графике",
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "16:00–18:00; длинные занятия по записи",
+  "venue": "Momentary Coffee & Host-tell, Phuket Old Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "฿590 цианотипия, ฿990 линогравюра, ฿1 590 меццо-тинто",
+  "description": "Сделай свой отпечаток и забери домой. Напиток и закуска входят в цену, на линогравюру и меццо-тинто записывайся за три дня.",
+  "source": "https://www.instagram.com/p/Dg2PMFnTjFN/",
+  "sourceName": "Momentary Coffee & Host-tell, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-momentary-printmaking.webp",
+  "imageSource": "https://img.anyplans.events/covers/2d0380dc1345ada3_w.webp",
+  "was": [
+   "momentary-printmaking-dec21-31"
+  ]
+ },
+ {
+  "id": "bege-portraits",
+  "title": "Нарисуй того, кто напротив",
+  "days": [
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "10:00–12:00",
+  "venue": "bége guesthouse, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "฿480",
+  "description": "Садитесь парами и рисуете друг друга. Опыт не нужен, знакомство гарантировано.",
+  "source": "https://www.instagram.com/p/DdIyoMYmvRU/",
+  "sourceName": "bége guesthouse, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-bege-portraits.webp",
+  "imageSource": "https://img.anyplans.events/covers/1abc8d628d43716d_w.webp",
+  "was": [
+   "bege-portrait-drawing-dec27"
+  ]
+ },
+ {
+  "id": "place-painting",
+  "title": "Мастер-класс по живописи",
+  "days": [
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "С 14:00",
+  "venue": "Place Coworking, Chalong",
+  "area": "Чалонг",
+  "category": "Кино и культура",
+  "price": "Цена не указана; материалы включены",
+  "description": "Пишешь свою картину с нуля вместе с художником.",
+  "source": "https://www.instagram.com/p/DeeFTEQm4QS/",
+  "sourceName": "Place Coworking, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/dc1b82d3b7.webp",
+  "imageSource": "https://img.anyplans.events/covers/564bdb6a3961626f_w.webp",
+  "tags": [
+   "ru"
+  ],
+  "was": [
+   "place-painting-workshop-dec26"
+  ]
+ },
+ {
+  "id": "kindee-roast",
+  "title": "Британский воскресный обед в Kindee",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "Днём; время подачи уточнить",
+  "venue": "Kindee Pizzeria & Steakhouse, Bandon-Cherngtalay Road",
+  "area": "Чернгталай",
+  "category": "Еда и отдых",
+  "price": "฿390–660",
+  "description": "Запечённое мясо с картофелем, овощами, йоркширским пудингом и соусом.",
+  "source": "https://www.facebook.com/Kindeepizzeriaandsteakhouse/posts/pfbid022gQNqg5ARxtJD91ujVFxRoWqTYfFxAYBn5KeLMSq3mkf4j8VZYt8ry5Mo9d8HN9ol",
+  "sourceName": "Kindee Pizzeria & Steakhouse, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/5e5353ee47.webp",
+  "imageSource": "https://img.anyplans.events/covers/c24b692b0dacf8e1_w.webp",
+  "was": [
+   "kindee-sunday-roast-jan3"
+  ]
+ },
+ {
+  "id": "rava-brunch",
+  "title": "Воскресный бранч в RAVA",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "Днём; часы уточнить у клуба",
+  "venue": "RAVA Beach Club, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Еда и отдых",
+  "price": "Цена не указана",
+  "description": "Бранч у самой воды, а вечером в этот же день огненное шоу.",
+  "source": "https://www.facebook.com/ravabeachclub/posts/pfbid0rcYsqGxBTvQDWsoyjrZD5Wu411K1C3jESzvUh78mQAMC81BBZdvU9Pm2HeDwwbvDl",
+  "sourceName": "RAVA Beach Club, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/90595c3024.webp",
+  "imageSource": "https://img.anyplans.events/covers/afbe0ee5cac4b49f_w.webp",
+  "was": [
+   "rava-brunch-jan3"
+  ]
+ },
+ {
+  "id": "trisara-brunch",
+  "title": "Воскресный бранч в Trisara",
+  "days": [
+   0
+  ],
+  "from": "2027-01-02",
+  "till": "2027-03-31",
+  "time": "12:00–16:00",
+  "venue": "Trisara Phuket, Cherngtalay",
+  "area": "Чернгталай",
+  "category": "Еда и отдых",
+  "price": "฿3 300++ с человека",
+  "description": "Омары без ограничений, устрицы, вагю и живой джаз с видом на океан.",
+  "source": "https://www.instagram.com/p/DeeOqu5CiK8/",
+  "sourceName": "Trisara Phuket, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-trisara-brunch.webp",
+  "imageSource": "https://img.anyplans.events/covers/f7f2e74dd03187a8_w.webp"
+ },
+ {
+  "id": "layan-brunch",
+  "title": "House of Brunch в Лаяне",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "12:00–15:00",
+  "venue": "Beach House Layan, Anantara Layan",
+  "area": "Лаян",
+  "category": "Еда и отдых",
+  "price": "От ฿4 000++",
+  "description": "Долгий бранч у пляжа под диджейский сет.",
+  "source": "https://www.instagram.com/p/DejKWaxxq64/",
+  "sourceName": "Beach House Layan, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-layan-brunch.webp",
+  "imageSource": "https://img.anyplans.events/covers/83e70f643e6dfad9_w.webp",
+  "was": [
+   "layan-white-riviera-jan3"
+  ]
+ },
+ {
+  "id": "catch-brunch",
+  "title": "Воскресный бранч в Catch",
+  "days": [
+   0
+  ],
+  "from": "2027-01-04",
+  "till": "2027-03-31",
+  "time": "С 12:00",
+  "venue": "Catch Beach Club, Bang Tao",
+  "area": "Банг Тао",
+  "category": "Еда и отдых",
+  "price": "Цена не указана; нужна бронь",
+  "description": "Закуски и холодные коктейли у моря, потом бранч плавно переходит в закатную вечеринку.",
+  "source": "https://www.instagram.com/p/Dengg7fDLLH/",
+  "sourceName": "Catch Beach Club, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-catch-brunch.webp",
+  "imageSource": "https://img.anyplans.events/covers/22fedbfe9830b294_w.webp",
+  "was": [
+   "catch-sunday-brunch-jan3"
+  ]
+ },
+ {
+  "id": "elevated-taco",
+  "title": "Taco Tuesday в Elevated Hype",
+  "days": [
+   2
+  ],
+  "from": "2027-01-06",
+  "till": "2027-03-31",
+  "time": "С 18:00",
+  "venue": "Elevated Hype, Patong",
+  "area": "Патонг",
+  "category": "Еда и отдых",
+  "price": "Вход бесплатный; еда и напитки по меню",
+  "description": "Тако, напитки по специальному меню и живая музыка с видом на море.",
+  "source": "https://www.instagram.com/p/Dd0JPoTRnSA/",
+  "sourceName": "Elevated Hype, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/6118544664.webp",
+  "imageSource": "https://img.anyplans.events/covers/c77e60bee6d34f99_w.webp",
+  "was": [
+   "elevated-taco-tuesday-jan5"
+  ]
+ },
+ {
+  "id": "zenmaya-fire-flow",
+  "title": "Fire & Flow в Zenmaya",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-03-31",
+  "time": "17:30–19:30",
+  "venue": "Zenmaya Oceanfront, Kamala",
+  "area": "Камала",
+  "category": "Еда и отдых",
+  "price": "฿650 с человека",
+  "description": "Закат над морем: закуски и напитки, живая музыка и шоу с огнём.",
+  "source": "https://www.instagram.com/p/De8X8x4Cj-8/",
+  "sourceName": "Zenmaya Oceanfront, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/a6c293dc23.webp",
+  "imageSource": "https://img.anyplans.events/covers/1c5ce111a2db7081_w.webp",
+  "was": [
+   "zenmaya-fire-flow-jan4"
+  ]
+ },
+ {
+  "id": "andara-italian",
+  "title": "Итальянский вечер в La Seta",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-03-31",
+  "time": "18:30–21:30",
+  "venue": "La Seta, Andara Resort",
+  "area": "Камала",
+  "category": "Еда и отдых",
+  "price": "฿1 950++ с взрослого",
+  "description": "Ужин из шести блюд под живую гитару с видом на побережье Камалы.",
+  "source": "https://www.facebook.com/AndaraResortandVillasPhuket/posts/pfbid02XWS4D5BhdSEGBrYXv9cCQuCeJ5PWbe85dCFYsjXSoWJJWpkmu6mrjo1KBUYs1JHel",
+  "sourceName": "La Seta, Facebook",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/bd8ffba6ad.webp",
+  "imageSource": "https://img.anyplans.events/covers/b9d28c809c1cbec2_w.webp",
+  "was": [
+   "andara-italian-jan4"
+  ]
+ },
+ {
+  "id": "saii-mediterranean",
+  "title": "Средиземноморский ужин в SAii Laguna",
+  "days": [
+   1
+  ],
+  "from": "2027-01-05",
+  "till": "2027-03-31",
+  "time": "18:30–21:30",
+  "venue": "Miss Olive Oyl, SAii Laguna Phuket",
+  "area": "Банг Тао",
+  "category": "Еда и отдых",
+  "price": "฿1 250++ взрослый, ฿650++ ребёнок",
+  "description": "Мезе, морепродукты и блюда с гриля.",
+  "source": "https://www.instagram.com/p/DeZE75ogWua/",
+  "sourceName": "Miss Olive Oyl, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/4d81526a86.webp",
+  "imageSource": "https://img.anyplans.events/covers/6cdcbcabd5d1894c_w.webp",
+  "tags": [
+   "kids"
+  ],
+  "was": [
+   "saii-mediterranean-jan4"
+  ]
+ },
+ {
+  "id": "the-19s-exhibition",
+  "title": "Выставка The 19s Art Collective",
+  "days": [
+   0,
+   1,
+   2,
+   4,
+   5,
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-01-28",
+  "time": "Днём; часы уточнить у галереи",
+  "venue": "GO ON GALLERY, Phuket Town",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход",
+  "description": "Выставка коллектива из 19 современных художников.",
+  "source": "https://www.instagram.com/p/DhW5kH_vkF4/",
+  "sourceName": "GO ON GALLERY, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-the-19s-exhibition.webp",
+  "imageSource": "https://img.anyplans.events/covers/eeb27b37cc35ebea_w.webp"
+ },
+ {
+  "id": "kong-ride-or-die",
+  "title": "Ride or Die: силовая тренировка",
+  "days": [
+   0
+  ],
+  "from": "2027-01-17",
+  "till": "2027-01-31",
+  "time": "С 09:30",
+  "venue": "KONG Strength & Conditioning, Chalong",
+  "area": "Чалонг",
+  "category": "Спорт и встречи",
+  "price": "Цена не указана",
+  "description": "Командная тренировка на силу и выносливость с тренерами Ryan и Jana.",
+  "source": "https://www.instagram.com/p/DhsHQULkYcM/",
+  "sourceName": "KONG Strength & Conditioning, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-kong-ride-or-die.webp",
+  "imageSource": "https://img.anyplans.events/covers/e16ec2213c258bab_w.webp",
+  "was": [
+   "kong-ride-or-die-jan3"
+  ]
+ },
+ {
+  "id": "blic-crafty-club",
+  "title": "Crafty Club — творческая суббота для детей",
+  "days": [
+   6
+  ],
+  "from": "2027-01-16",
+  "till": "2027-02-27",
+  "time": "16:00–17:30",
+  "venue": "BLIC Rawai",
+  "area": "Раваи",
+  "category": "Кино и культура",
+  "price": "฿690 с материалами и детским обедом",
+  "description": "Каждую субботу новая поделка: 16.01 подставка с узором перанакан, 23.01 морская черепаха, 30.01 китайский знак удачи, 6.02 фонарик, 13.02 рамка ко Дню влюблённых, 20.02 подвеска из смолы, 27.02 батик.",
+  "source": "https://www.instagram.com/p/DhSYT4DE0k6/",
+  "sourceName": "BLIC Rawai, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "tags": [
+   "kids"
+  ]
+ },
+ {
+  "id": "inhouse-film-nights",
+  "title": "Бесплатное кино в Inhouse Cafe Bar",
+  "days": [
+   3,
+   5,
+   6
+  ],
+  "from": "2027-01-16",
+  "till": "2027-01-30",
+  "time": "С 19:00",
+  "venue": "Inhouse Cafe Bar",
+  "area": "Пхукет-таун",
+  "category": "Кино и культура",
+  "price": "Бесплатный вход",
+  "description": "Вечернее кино в кафе: 16.01 «Вонка», 20.01 «Гарри Поттер и Дары Смерти 2», 22.01 «Дюна», 23.01 «Дюна 2», 27.01 «Джокер», 29.01 «Меню», 30.01 «Мой ужасный сосед». Язык показа уточни в кафе.",
+  "source": "https://www.instagram.com/p/DhVhJQfAKjX/",
+  "sourceName": "Inhouse Cafe Bar, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-inhouse-film-nights.webp",
+  "imageSource": "https://img.anyplans.events/covers/911377228a556ae0_w.webp"
+ },
+ {
+  "id": "fog-harry-potter",
+  "title": "Гарри Поттер по субботам в FOG Cinema",
+  "days": [
+   6
+  ],
+  "from": "2027-01-02",
+  "till": "2027-01-23",
+  "time": "19:00–23:00",
+  "venue": "FOG Cinema Lounge, Meat Point",
+  "area": "Раваи",
+  "category": "Кино и культура",
+  "price": "฿300, засчитываются в еду и напитки",
+  "description": "Финал марафона: 2.01 «Орден Феникса», 9.01 «Принц-полукровка», 16.01 и 23.01 обе части «Даров Смерти». Мест всего 10–12, нужна бронь, есть меню Хогвартса.",
+  "source": "https://www.instagram.com/p/DgZX0c5k3mZ/",
+  "sourceName": "FOG Cinema Lounge, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false,
+  "imageUrl": "/posters/events/w-fog-harry-potter.webp",
+  "imageSource": "https://img.anyplans.events/covers/e041646fad677c62_w.webp"
+ },
+ {
+  "id": "sunbios-cafe",
+  "title": "SUNBIOS — воскресенья в Clubroom",
+  "days": [
+   0
+  ],
+  "from": "2027-01-10",
+  "till": "2027-01-31",
+  "time": "С 22:00",
+  "venue": "Clubroom, Café del Mar Phuket",
+  "area": "Камала",
+  "category": "Вечеринки",
+  "price": "Бесплатный вход",
+  "description": "Ночные клубные воскресенья: 17.01 играет Alex Puche, 24.01 Vicky Kroon, 31.01 Aiwaska.",
+  "source": "https://phuket.cafedelmar.com/events/sunbios-10-jan",
+  "sourceName": "Clubroom",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": true,
+  "imageUrl": "/posters/events/w-sunbios-cafe.webp",
+  "imageSource": "https://cdn.prod.website-files.com/677cebd252a609f07773a974/6b3353e7c9c65cdf3ba3beff_27.01.10(SUN)_SUNBIOS_CLUBROOM_1080x1080%20NO%20TEXT.jpg"
+ },
+ {
+  "id": "gaz-gaz-fridays",
+  "title": "Gaz-Gaz — пятницы на пляже Банана",
+  "days": [
+   5
+  ],
+  "from": "2027-02-05",
+  "till": "2027-02-26",
+  "time": "19:00–02:00",
+  "venue": "BANANA Beach Club by Sollis 2.0, Banana Beach, Layan",
+  "area": "Лаян",
+  "category": "Вечеринки",
+  "price": "Цена не указана",
+  "description": "Диджеи и водное шоу на закате, потом танцы до ночи.",
+  "source": "https://www.instagram.com/p/Dg634_IyAJ4/",
+  "sourceName": "BANANA Beach Club by Sollis 2.0, Instagram",
+  "verifiedAt": "2027-01-02T16:40:00Z",
+  "official": false
+ }
+]

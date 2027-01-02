@@ -222,6 +222,7 @@ write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /nearby\nDisallow: /en/n
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${['', '/en'].flatMap(r => paths.map(([u, d]) => `<url><loc>${SITE}${r}${u}</loc>${d ? `<lastmod>${d}</lastmod>` : ''}</url>`)).join('\n')}\n</urlset>\n`);
 if (missed.size) console.log('Нет в src/en.mjs, на английской версии останется русский:\n  ' + [...missed].join('\n  '));
 if (untranslated.size) console.log(`Нет перевода в data/en.json (${untranslated.size}):\n  ` + [...untranslated].slice(0, 40).join('\n  '));
-const ending = weekly.filter(w => w.till && w.till < new Date(Date.parse(today) + 14 * 864e5).toISOString().slice(0, 10)).map(w => w.id);
+const near = n => new Date(Date.parse(today) + n * 864e5).toISOString().slice(0, 10); // напоминаем за две недели до конца серии и ещё неделю после
+const ending = weekly.filter(w => w.till && w.till < near(14) && w.till > near(-7)).map(w => w.id);
 if (ending.length) console.log('Проверь расписание и продли till в data/weekly.json: ' + ending.join(', '));
 console.log(`Готово: ${events.length} событий (регулярных ${weekly.length}), ${paths.filter(p => p[0].startsWith('/events/')).length} актуальных, закрепов ${live.length}. Языков: 2.`);
