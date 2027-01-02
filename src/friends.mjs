@@ -5,7 +5,7 @@ import { tr, orig } from './i18n.mjs';
 const FIRST = ['Фестивали', 'Вечеринки', 'Live music', 'Кино и культура'];
 // Порядок в колоде: топ-10, потом концерты, вечеринки и фестивали по датам, потом остальное.
 export function deck(list, top, today) {
-  const rank = e => top.includes(e.id) ? top.indexOf(e.id) : FIRST.includes(e.category) ? 100 : 200;
+  const rank = e => top.includes(e.id) ? top.indexOf(e.id) : (FIRST.includes(e.category) ? 100 : 200) + (e.days ? 150 : 0);
   return [...list].sort((a, b) => rank(a) - rank(b) || a.date.localeCompare(b.date)).map(e => ({ id: e.id, title: e.title, date: e.date, day: e.endDate || e.date, time: (orig(e).time.match(/\d{1,2}:\d{2}/) || [''])[0],
     venue: e.venue.split(',')[0], cat: tr(e.category), slug: SLUG[e.category], price: priceShort(orig(e).price), ...(e.imageUrl && { img: e.imageUrl }), ...(e.blur && { blur: e.blur }) }));
 }

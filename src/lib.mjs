@@ -25,6 +25,33 @@ const dm = d => `${+d.slice(-2)} ${month(d).replace('.', '')}`;
 export const range = e => e.endDate && e.endDate !== e.date ? longDate(e.date) + (lang === 'en' ? ' – ' : ' — ') + longDate(e.endDate) : longDate(e.date);
 const last = e => e.endDate || e.date;
 const overlaps = (e, a, b) => e.date <= b && last(e) >= a;
+
+// ——— Регулярные события из data/weekly.json: days это дни недели (0 воскресенье), till последний проверенный день, skip даты, когда встречи нет.
+// В date у них всегда ближайшая дата. meet(e, a, b) находит первую дату с a по b, разовое событие возвращает как есть.
+export function meet(e, a, b = '9999') {
+  if (!e.days) return overlaps(e, a, b) ? e : null;
+  for (let d = a > e.date ? a : e.date, i = 0; i < 40 && d <= b && d <= e.till; i++, d = addDays(d, 1))
+    if (e.days.includes(noon(d).getUTCDay()) && !e.skip?.includes(d)) return d === e.date ? e : { ...e, date: d };
+  return null;
+}
+const RU_ONE = ['каждое воскресенье', 'каждый понедельник', 'каждый вторник', 'каждую среду', 'каждый четверг', 'каждую пятницу', 'каждую субботу'];
+const RU_MANY = ['воскресеньям', 'понедельникам', 'вторникам', 'средам', 'четвергам', 'пятницам', 'субботам'], RU_NOT = ['воскресенья', 'понедельника', 'вторника', 'среды', 'четверга', 'пятницы', 'субботы'];
+const EN_DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+export const weekOrder = days => [...days].sort((a, b) => (a + 6) % 7 - (b + 6) % 7);
+// «каждое воскресенье», «по средам и субботам», «каждый день, кроме вторника».
+export function every(e) {
+  const d = weekOrder(e.days), en = lang === 'en', and = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + (en ? ' and ' : ' и ') + l.at(-1);
+  if (d.length === 7) return en ? 'every day' : 'каждый день';
+  if (d.length === 6) { const x = [0, 1, 2, 3, 4, 5, 6].find(i => !d.includes(i)); return en ? 'every day except ' + EN_DAY[x] : 'каждый день, кроме ' + RU_NOT[x]; }
+  if (d.join() === '1,2,3,4,5') return en ? 'on weekdays' : 'по будням';
+  if (d.join() === '6,0') return en ? 'every weekend' : 'по выходным';
+  if (d.length === 1) return en ? 'every ' + EN_DAY[d[0]] : RU_ONE[d[0]];
+  return en ? 'every ' + and(d.map(x => EN_DAY[x])) : 'по ' + and(d.map(x => RU_MANY[x]));
+}
+// Дата словами: у регулярных дни недели, у разовых число.
+export const span = e => e.days ? every(e).replace(/^./, c => c.toUpperCase()) : range(e);
+// Короткие дни недели для списков: «Вт, Пт».
+export const dayNames = e => e.days.length > 5 ? '' : weekOrder(e.days).map(x => weekday('2023-01-0' + (x + 1))).join(', ');
 export function weekend(d) {
   const w = noon(d).getUTCDay();
   if (w === 6) return [d, addDays(d, 1)];
@@ -77,16 +104,13 @@ export const initialState = period => ({ period, category: 'Все', area: 'Вс
 export const firstDay = (s, today) => s.date || (s.period === 'tomorrow' ? addDays(today, 1) : s.period === 'weekend' ? weekend(today)[0] : today);
 export function select(events, s, today, favs = []) {
   const [a, b] = weekend(today), t1 = addDays(today, 1), q = s.query.toLowerCase().trim();
-  const out = events.filter(e => {
-    const inTime = s.date ? overlaps(e, s.date, s.date)
-      : s.period === 'today' ? overlaps(e, today, today)
-      : s.period === 'tomorrow' ? overlaps(e, t1, t1)
-      : s.period === 'weekend' ? overlaps(e, a, b)
-      : last(e) >= today;
+  const [from, to] = s.date ? [s.date, s.date] : s.period === 'today' ? [today, today] : s.period === 'tomorrow' ? [t1, t1] : s.period === 'weekend' ? [a, b] : [today, '9999'];
+  const out = events.map(e => meet(e, from, to)).filter(e => {
+    if (!e) return false;
     const quick = s.quick === 'free' ? isFree(orig(e).price)
       : s.quick === 'evening' ? /^(1[89]|2[0-3]):/.test(e.time)
       : s.quick ? !!e.tags?.includes(s.quick) : true;
-    return inTime && quick && (!s.favOnly || favs.includes(e.id)) && (s.category === 'Все' || e.category === s.category)
+    return quick && (!s.favOnly || favs.includes(e.id)) && (s.category === 'Все' || e.category === s.category)
       && (s.area === 'Все районы' || e.area === s.area)
       && (!q || [e.title, e.venue, e.description, e.area, e.category, tr(e.area), tr(e.category), orig(e).title].join(' ').toLowerCase().includes(q));
   }).sort((x, y) => x.date.localeCompare(y.date) || orig(x).time.localeCompare(orig(y).time));
@@ -132,9 +156,9 @@ export function lane({ key, title, go = '', total = 0, items, kind = '', note = 
   const href = page ? o.site + page : go && `${o.site}/?${go}#events`, more = go && total > items.length;
   return `<section class="lane ${kind}" data-lane="${key}" aria-label="${esc(title)}"><div class="lane-head"><h3>${href ? `<a href="${href}"${go && ` data-go="${go}"`}>${esc(title)}${chevron}</a>` : esc(title)}</h3>${note ? `<span class="lane-note">${note}</span>` : ''}${arrows()}</div><div class="lane-track">${items.map(e => kind === 'rows' ? row(e, o) : card(e, o, kind === 'wide')).join('')}${more ? `<a class="lane-more" href="${href}" data-go="${go}"><strong>${total}</strong><span>${plural(total)}<br>${tr('Смотреть все')}</span></a>` : page ? `<a class="lane-more" href="${href}"><strong>${+NYE.slice(0, 4) + 1}</strong><span>${tr('Сравнить')}<br>${tr('все варианты')}</span></a>` : ''}</div></section>`;
 }
-// Берёт в ленту разные события: без повторов по названию, сначала с постером и ещё не показанные выше.
+// Берёт в ленту разные события: без повторов по названию, сначала с постером, разовые и ещё не показанные выше.
 function pick(list, n, used, o, from = o.today) {
-  const seen = new Set(), score = e => (e.imageUrl ? 0 : 2) + (used.has(e.id) ? 3 : 0) + (e.date < from ? 1.5 : 0) + (stale(e, o.today, o.now) ? 4 : 0) + Math.min(daysBetween(o.today, e.date < o.today ? o.today : e.date), 12) / 6;
+  const seen = new Set(), score = e => (e.imageUrl ? 0 : 2) + (used.has(e.id) ? 3 : 0) + (e.date < from ? 1.5 : 0) + (e.days ? 1 + (e.days.length > 4) : 0) + (stale(e, o.today, o.now) ? 4 : 0) + Math.min(daysBetween(o.today, e.date < o.today ? o.today : e.date), 12) / 6;
   const out = list.filter(e => !seen.has(e.title) && seen.add(e.title) && phase(e, o.today, o.now) !== 'over')
     .map(e => [score(e), e]).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]);
   out.forEach(e => used.add(e.id));

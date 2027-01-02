@@ -29,7 +29,7 @@ const fold = s => { const out = []; let cur = '', size = 0; for (const c of s) {
 const safe = s => s.replace(/[\\;,]/g, '\\$&').replace(/\r?\n/g, '\\n');
 export function ics(e) {
   const s = slot(e), a = about(e);
-  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Squad Phuket//RU', 'METHOD:PUBLISH', 'BEGIN:VEVENT', `UID:${e.id}@squadphuket.com`, `DTSTAMP:${new Date(e.verifiedAt).toISOString().replace(/[-:]|\.\d+/g, '')}`,
+  return ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Squad Phuket//RU', 'METHOD:PUBLISH', 'BEGIN:VEVENT', `UID:${e.id}${e.days ? '-' + e.date : ''}@squadphuket.com`, `DTSTAMP:${new Date(e.verifiedAt).toISOString().replace(/[-:]|\.\d+/g, '')}`,
     ...(s.from ? [`DTSTART:${s.from}`, `DTEND:${s.to}`] : [`DTSTART;VALUE=DATE:${plain(s.day)}`, `DTEND;VALUE=DATE:${plain(s.till)}`]),
     `SUMMARY:${safe(a.title)}`, `LOCATION:${safe(a.place)}`, `DESCRIPTION:${safe(a.text)}`, `URL:${link(e)}`,
     'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${safe(a.title)}`, `TRIGGER:${s.from ? '-PT3H' : '-PT6H'}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].map(fold).join('\r\n');
