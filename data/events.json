@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T17:58:00.000Z",
+ "updatedAt": "2027-01-02T19:19:00.000Z",
  "timezone": "Asia/Bangkok",
  "events": [
   {
@@ -10141,7 +10141,7 @@
   },
   {
    "id": "dnb-allstars-festival-jan22",
-   "title": "DnB Allstars Thailand 2027",
+   "title": "DnB Allstars Thailand 2027: Pendulum DJ set",
    "date": "2027-01-22",
    "endDate": "2027-01-24",
    "time": "14:00–23:00; открытие в пятницу уточнить",
@@ -10152,7 +10152,7 @@
    "description": "Три дня драм-н-бейса среди зелени Чалонга: две сцены под открытым небом, больше 100 артистов, хедлайнер Pendulum с диджей-сетом. Билетов на один день нет. 20+.",
    "source": "https://megatix.in.th/events/dnballstars2027-thb",
    "sourceName": "Megatix",
-   "verifiedAt": "2026-12-24T18:02:03Z",
+   "verifiedAt": "2027-01-02T19:19:00.000Z",
    "official": true,
    "imageUrl": "/posters/events/cbe9e1b3f8.webp",
    "imageSource": "https://media.megatix.com.au/e/69527/Wuaq7zyhYuANfnzwpYKZAbVmLXOAiInvzUAnthjk.jpg"
@@ -10497,7 +10497,7 @@
   },
   {
    "id": "electric-ibiza-banana-jan7",
-   "title": "Electric Ibiza — открытие",
+   "title": "Enzo Siragusa — открытие Electric Ibiza",
    "date": "2027-01-07",
    "time": "16:00–02:00",
    "venue": "BANANA Beach Club by Sollis 2.0, Banana Beach, Layan",
@@ -10507,7 +10507,7 @@
    "description": "Вечеринка с Ибицы открывает сезон в бухте Банана: Enzo Siragusa, Locky, Reeshy, Wilba и Lissy Lübeck.",
    "source": "https://sales.ticketing.cm.com/electricpresents-7jan/en-gb/79204c1e-86ed-46f7-8fa8-00f0987f5b15",
    "sourceName": "CM.com",
-   "verifiedAt": "2027-01-02T16:40:00Z",
+   "verifiedAt": "2027-01-02T19:19:00.000Z",
    "official": true,
    "imageUrl": "/posters/events/o-electric-ibiza-banana-jan7.webp",
    "imageSource": "https://api.ticketing.cm.com/ticketingresourceapi/v2.0/resource/d6f9950f-125b-43e7-aa19-24138e7f65e2/content"
@@ -10621,26 +10621,26 @@
   },
   {
    "id": "gardens-of-babylon-banana-feb6",
-   "title": "The Gardens of Babylon — BANANA",
+   "title": "Christian Löffler — The Gardens of Babylon",
    "date": "2027-02-06",
    "time": "16:00–02:00",
    "venue": "BANANA Beach Club by Sollis 2.0, Banana Beach, Layan",
    "area": "Лаян",
    "category": "Вечеринки",
    "price": "Вход в любое время от ฿1 900 до ฿2 900, VIP ฿4 000",
-   "description": "Международная серия мелодичной электроники: от церемонии открытия до финального танца. Armen Miran, Christian Löffler, Deer Jade, Omer Tayar, Dan Buri b2b Inna Ra и Vicky Kroon.",
+   "description": "Мелодичная электроника у моря от заката до ночи: Christian Löffler (Кристиан Лёффлер), Armen Miran, Deer Jade, Omer Tayar, Dan Buri b2b Inna Ra и Vicky Kroon. 20+.",
    "source": "https://megatix.in.th/events/the-garden-of-babylon-hosted-by-midnight-sun-phuket-banana-beach-club-by-sollis-2",
    "sourceName": "Megatix",
-   "verifiedAt": "2027-01-02T16:40:00Z",
+   "verifiedAt": "2027-01-02T19:19:00.000Z",
    "official": true,
    "imageUrl": "/posters/events/o-gardens-of-babylon-banana-feb6.webp",
    "imageSource": "https://img.anyplans.events/covers/85f1b0f872db18dd_w.webp"
   },
   {
    "id": "gardens-of-babylon-banana-mar6",
-   "title": "The Gardens of Babylon — второй вечер",
+   "title": "Rampue, Superflu — The Gardens of Babylon",
    "date": "2027-03-06",
-   "time": "Часы уточнить; 6 февраля играли с 16:00 до 02:00",
+   "time": "С 16:00; окончание уточнить",
    "venue": "BANANA Beach Club by Sollis 2.0, Banana Beach, Layan",
    "area": "Лаян",
    "category": "Вечеринки",
@@ -10648,7 +10648,7 @@
    "description": "Второй вечер серии в бухте Банана: An!ka b2b Claudine, Darco, Jenia Tarsol, Rampue Live, Superflu и Inna Ra.",
    "source": "https://www.instagram.com/p/DfZZXWxoUEk/",
    "sourceName": "The Gardens of Babylon, Instagram",
-   "verifiedAt": "2027-01-02T16:40:00Z",
+   "verifiedAt": "2027-01-02T19:19:00.000Z",
    "official": true,
    "imageUrl": "/posters/events/o-gardens-of-babylon-banana-mar6.webp",
    "imageSource": "https://img.anyplans.events/covers/fce611b7a65d42ee_w.webp"

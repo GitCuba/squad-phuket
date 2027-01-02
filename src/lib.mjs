@@ -118,8 +118,10 @@ export function when(e, today) {
 export const initialState = period => ({ period, category: 'Все', area: 'Все районы', query: '', date: '', quick: '', favOnly: false, sort: 'date' });
 // Первый день выбранного периода: под ним стоят события, которые начались раньше и ещё идут.
 export const firstDay = (s, today) => s.date || (s.period === 'tomorrow' ? addDays(today, 1) : s.period === 'weekend' ? weekend(today)[0] : today);
+// Поиск не смотрит на точки и чёрточки над буквами: «loffler» находит Löffler, «леффлер» находит Лёффлер.
+const plain = x => x.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 export function select(events, s, today, favs = []) {
-  const [a, b] = weekend(today), t1 = addDays(today, 1), q = s.query.toLowerCase().trim();
+  const [a, b] = weekend(today), t1 = addDays(today, 1), q = plain(s.query).trim();
   const [from, to] = s.date ? [s.date, s.date] : s.period === 'today' ? [today, today] : s.period === 'tomorrow' ? [t1, t1] : s.period === 'weekend' ? [a, b] : [today, '9999'];
   const out = events.map(e => meet(e, from, to)).filter(e => {
     if (!e) return false;
@@ -128,7 +130,7 @@ export function select(events, s, today, favs = []) {
       : s.quick ? !!e.tags?.includes(s.quick) : true;
     return quick && (!s.favOnly || favs.includes(e.id)) && (s.category === 'Все' || e.category === s.category)
       && (s.area === 'Все районы' || e.area === s.area)
-      && (!q || [e.title, e.venue, e.description, e.area, e.category, tr(e.area), tr(e.category), orig(e).title].join(' ').toLowerCase().includes(q));
+      && (!q || [e.title, e.venue, e.description, e.area, e.category, tr(e.area), tr(e.category), orig(e).title, orig(e).description].map(plain).join(' ').includes(q));
   }).sort((x, y) => x.date.localeCompare(y.date) || orig(x).time.localeCompare(orig(y).time));
   if (s.sort === 'price') { const v = e => priceValue(orig(e).price) ?? 1e9; out.sort((x, y) => v(x) - v(y)); }
   return out;
