@@ -1,10 +1,10 @@
 {
   "on": true,
   "telegram": "squad_phuket",
-  "sizes": ["S", "M", "L"],
+  "price": "",
   "stock": { "S": 5, "M": 8, "L": 3 },
-  "items": [
-    {"id": "carousel", "name": "Карусель", "image": "/images/merch-carousel.webp", "text": "Красная карусель с танцующими силуэтами и надписью Squad Phuket.", "price": ""},
-    {"id": "words", "name": "Филворд", "image": "/images/merch-words.webp", "text": "Среди букв спрятаны сквад, Пхукет, СНГ и коммьюнити.", "price": ""}
+  "photos": [
+    { "side": "Спереди", "image": "/images/merch-front.webp", "print": "карусель с танцующими силуэтами" },
+    { "side": "На спине", "image": "/images/merch-back.webp", "print": "филворд" }
   ]
 }

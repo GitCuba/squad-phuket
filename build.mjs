@@ -186,7 +186,7 @@ if (friends.on) {
   page('/friends', tr('Найти компанию на Пхукете: карточки событий и людей | Squad Phuket'), tr('Выбирай события на Пхукете свайпом и смотри, кто собирается туда же. Контакт открывается, когда вы выбрали друг друга.'), friendsPage({ api: friends.api, data: `${BASE}${data}?v=${version}`, tg: TG }), `<script type="module" src="/js/friends.js?v=${version}"></script>`);
 }
 if (yuuhi.on) page('/yuuhi', tr('Столик в YUUHI Beach Club на Пхукете: запись | Squad Phuket'), tr('Собираем компанию за столик в YUUHI Beach Club на пляже Банг Тао. Вход с 21:00, запись до 19:00 через Telegram-бота. Можно прийти в одиночку.'), yuuhiPage(yuuhi), `<script type="module" src="/js/yuuhi.js?v=${version}"></script>`);
-if (merch.on) page('/merch', tr('Мерч Squad Phuket: футболки лимитированной серии | Squad Phuket'), tr('Футболки Squad Phuket, лимитированная серия: «Карусель» и «Филворд». Заказ через Telegram.'), merchPage(merch, { plane, tg: TG }), `<script type="module" src="/js/merch.js?v=${version}"></script>`, '/images/merch.webp');
+if (merch.on) page('/merch', tr('Мерч Squad Phuket: футболка лимитированной серии | Squad Phuket'), tr('Футболка Squad Phuket, лимитированная серия: карусель спереди, филворд на спине. Размеры S, M, L, заказ через Telegram.'), merchPage(merch, { plane, tg: TG }), `<script type="module" src="/js/merch.js?v=${version}"></script>`, '/images/merch.webp');
 // Страницы под вопросы из поиска, см. src/collections.mjs.
 const topEvents = topList.map(x => events.find(e => e.id === x.id)).filter(e => e && (e.endDate || e.date) >= today);
 const checkedOn = new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', timeZone: 'Asia/Bangkok' }).format(new Date(updatedAt));
