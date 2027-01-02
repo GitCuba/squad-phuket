@@ -502,3 +502,26 @@ html:lang(zh) main :is(h1,h2,h3,h4,strong,b,dd){letter-spacing:0!important}
 html:lang(zh) main :is(h1,h2){line-height:1.16!important}
 /* Немецкий: слова длиннее, на телефоне заголовки мельче. Где переносить совсем длинные, отмечено в тексте через &shy;. */
 @media (max-width:690px){html:lang(de) main :is(h1,h2,h3){overflow-wrap:break-word}html:lang(de) .hero h1{font-size:clamp(40px,13vw,60px)}}
+
+/* Площадки и праздники */
+.vn-facts{display:grid;gap:0 44px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));max-width:980px;margin:26px 0 0}
+.vn-facts div{display:grid;grid-template-columns:128px 1fr;gap:14px;padding:12px 0;border-top:1px solid var(--line)}
+.vn-facts dt{color:#5e6159;font-size:15px}
+.vn-facts dd{margin:0;font-size:16px;font-weight:700;line-height:1.45}
+.vn-top .actions{margin-top:18px}
+.vn-next{margin:0;font-size:15px;font-weight:700}
+.vn-next a,.ev-more a,.vn-facts a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.ev-more{max-width:760px;margin-top:40px}
+.ev-more h2{margin:0 0 10px;font-size:26px;font-weight:900;letter-spacing:-.02em}
+.ev-more p{margin:0 0 12px;color:#3c403a;font-size:17px;line-height:1.6}
+.ev-more ul{display:grid;gap:10px;margin:0 0 14px;padding-left:20px;color:#3c403a;font-size:17px;line-height:1.55}
+.cl-ways h2 a:hover{color:#b34123}
+.cl .crumb{margin-bottom:14px}
+@media (max-width:690px){.vn-facts{grid-template-columns:1fr}.vn-facts div{grid-template-columns:104px 1fr}}
+.vn-pic{max-width:760px;margin:28px 0 0}
+.spots{margin:54px 0}
+.ev-details p{margin:0 0 12px;color:#3c403a;font-size:16.5px;line-height:1.6}
+.ev-details a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.detail-grid .ev-more{margin-top:34px}
+.detail-grid .ev-more h2{font-size:24px;font-weight:700;letter-spacing:-.04em}
+.detail-grid .ev-more p{font-size:16.5px}

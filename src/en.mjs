@@ -1,5 +1,8 @@
 // Английский интерфейса: ключ — русский текст из tr('…'). Добавил tr() в разметку, добавь строку и сюда: сборка подскажет, чего нет.
 export default {
+  "Афиша Пхукета: события сегодня, концерты, вечеринки | Squad Phuket": "Phuket events today: concerts, parties, markets | Squad Phuket",
+  "Что происходит на Пхукете сегодня": "What’s on in Phuket today",
+  "Куда пойти на Пхукете на выходных": "What’s on in Phuket this weekend",
   // Категории и районы
   'Фестивали': 'Festivals', 'Вечеринки': 'Parties', 'Live music': 'Live music', 'Кино и культура': 'Film and culture', 'Еда и отдых': 'Food and leisure', 'Спорт и встречи': 'Sport and meet-ups', 'Концерты': 'Concerts',
   'Фестиваль': 'Festival', 'Вечеринка': 'Party', 'Живая музыка': 'Live music',

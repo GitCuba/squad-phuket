@@ -1,0 +1,1003 @@
+[
+ {
+  "id": "chinese-new-year",
+  "checked": "2027-01-03",
+  "until": "2027-02-07",
+  "from": "2027-02-05",
+  "events": [
+   "phuket-lantern-festival-jan30",
+   "ozo-little-fortune-feb6",
+   "wat-chalong-fair-feb6"
+  ],
+  "near": [
+   "2027-02-05",
+   "2027-02-07"
+  ],
+  "sources": [
+   [
+    "TAT Phuket",
+    "https://www.facebook.com/TourismAuthorityOfThailandPhuket/posts/pfbid0C6VQ1qxUkt6eUR9U8fLh12wzHFPgmUP5U8ZLAWjk1nQd6gQ6uhRP9TKuHpZGHuG3l"
+   ],
+   [
+    "OZO Phuket",
+    "https://www.ozohotels.com/phuket/festive"
+   ],
+   [
+    "Nation Thailand",
+    "https://www.nationthailand.com/news/general/40070369"
+   ]
+  ],
+  "text": {
+   "ru": {
+    "nav": "Китайский Новый год",
+    "title": "Китайский Новый год на Пхукете 2027: 6 февраля, куда пойти",
+    "h1": "Китайский<br>Новый год 2027",
+    "desc": "Китайский Новый год 2027 на Пхукете: суббота, 6 февраля. Фонари в Старом городе, танец льва, храмы, ярмарка Ват Чалонг и что будет открыто.",
+    "lead": "В 2027 году Китайский Новый год приходится на субботу, 6 февраля. На Пхукете много семей с китайскими корнями, поэтому праздник здесь живой: фонари над улицами, подношения в храмах и танцы льва.",
+    "facts": [
+     [
+      "Главный день",
+      "суббота, 6 февраля 2027, начало года Козы"
+     ],
+     [
+      "Канун, день подношений",
+      "пятница, 5 февраля"
+     ],
+     [
+      "День покупок",
+      "четверг, 4 февраля"
+     ],
+     [
+      "Выходной?",
+      "На Пхукете нет. Торговые центры работают, семейные лавки могут закрыться на день-два"
+     ]
+    ],
+    "list": "Главное на праздник",
+    "blocks": [
+     [
+      "Где почувствовать праздник",
+      [
+       "<b>Старый город.</b> С 30 января по 20 февраля улицы украшают фонарями, ещё одно место с фонарями перед торговым центром Limelight. <a href=\"/lantern-festival\">Всё про фестиваль фонарей</a>.",
+       "<b>Храм Джуи Туй</b> (Jui Tui Shrine) в Пхукет-тауне. Сюда семьи приносят подношения, бывает тесно и дымно от благовоний. Приходи утром.",
+       "<b>Ват Чалонг.</b> Вечером 6 февраля открывается главная ярмарка острова с бесплатными концертами. <a href=\"/wat-chalong-fair\">Кто выступает и как добраться</a>.",
+       "<b>Ката.</b> В отеле OZO танец льва в 10:00, а с 16:00 семейный праздник."
+      ]
+     ],
+     [
+      "Будет ли уличный фестиваль в Старом городе?",
+      "Обычно его проводят через несколько дней после Нового года. В 2026 году он шёл 22–24 февраля. Даты на 2027 год ещё не объявили, добавим их сюда, как только появятся."
+     ]
+    ],
+    "ask": [
+     [
+      "Когда Китайский Новый год в 2027 году?",
+      "6 февраля 2027 года, в субботу."
+     ],
+     [
+      "Будут ли работать магазины и рестораны?",
+      "Да, большинство. Закрыться на день-два могут небольшие семейные магазины и кафе, особенно в Старом городе."
+     ],
+     [
+      "Как вести себя в китайском храме?",
+      "Закрой плечи и колени, не мешай тем, кто молится, и спроси, прежде чем снимать людей."
+     ]
+    ]
+   },
+   "en": {
+    "nav": "Chinese New Year",
+    "title": "Chinese New Year 2027 in Phuket: 6 February, where to go",
+    "h1": "Chinese New Year<br>2027 in Phuket",
+    "desc": "Chinese New Year 2027 in Phuket falls on Saturday 6 February. Lanterns in the Old Town, lion dance, shrines, the Wat Chalong Fair and what stays open.",
+    "lead": "In 2027 Chinese New Year falls on Saturday 6 February. Many Phuket families have Chinese roots, so this is a living holiday here: lanterns over the streets, offerings at the shrines and lion dances.",
+    "facts": [
+     [
+      "Main day",
+      "Saturday 6 February 2027, start of the Year of the Goat"
+     ],
+     [
+      "Eve, offering day",
+      "Friday 5 February"
+     ],
+     [
+      "Shopping day",
+      "Thursday 4 February"
+     ],
+     [
+      "Public holiday?",
+      "Not in Phuket. Malls stay open, family-run shops may close for a day or two"
+     ]
+    ],
+    "list": "Main events",
+    "blocks": [
+     [
+      "Where to feel the holiday",
+      [
+       "<b>Phuket Old Town.</b> From 30 January to 20 February the streets are hung with lanterns, with a second spot in front of the Limelight mall. <a href=\"/lantern-festival\">All about the lantern festival</a>.",
+       "<b>Jui Tui Shrine</b> in Phuket Town. Families bring offerings here, and it gets crowded and smoky with incense. Go in the morning.",
+       "<b>Wat Chalong.</b> The island’s main fair opens on the evening of 6 February, with free concerts. <a href=\"/wat-chalong-fair\">Line-up and how to get there</a>.",
+       "<b>Kata.</b> The OZO hotel has a lion dance at 10:00 and a family festival from 16:00."
+      ]
+     ],
+     [
+      "Will there be a street festival in the Old Town?",
+      "It is usually held a few days after New Year’s Day. In 2026 it ran on 22–24 February. The 2027 dates have not been announced yet; we will add them here once they are."
+     ]
+    ],
+    "ask": [
+     [
+      "When is Chinese New Year 2027?",
+      "On Saturday 6 February 2027."
+     ],
+     [
+      "Will shops and restaurants be open?",
+      "Most will. Small family shops and cafés may close for a day or two, especially in the Old Town."
+     ],
+     [
+      "How should I behave at a Chinese shrine?",
+      "Cover your shoulders and knees, keep out of the way of people praying, and ask before taking photos of them."
+     ]
+    ]
+   },
+   "de": {
+    "nav": "Chinesisches Neujahr",
+    "title": "Chinesisches Neujahr 2027 auf Phuket: Wohin am 6. Februar?",
+    "h1": "Chinesisches Neujahr<br>2027 auf Phuket",
+    "desc": "Chinesisches Neujahr 2027 auf Phuket: Samstag, 6. Februar. Laternen in der Old Town, Löwentanz, Tempel, Tempelfest Wat Chalong und was geöffnet hat.",
+    "lead": "2027 fällt das Chinesische Neujahr auf Samstag, den 6. Februar. Viele Familien auf Phuket haben chinesische Wurzeln, deshalb wird das Fest hier wirklich gelebt: Laternen über den Straßen, Opfergaben in den Tempeln und Löwentänze.",
+    "facts": [
+     [
+      "Haupttag",
+      "Samstag, 6. Februar 2027, Beginn des Jahres der Ziege"
+     ],
+     [
+      "Vorabend, Tag der Opfergaben",
+      "Freitag, 5. Februar"
+     ],
+     [
+      "Einkaufstag",
+      "Donnerstag, 4. Februar"
+     ],
+     [
+      "Feiertag?",
+      "Auf Phuket nicht. Einkaufszentren haben geöffnet, kleine Familienläden schließen vielleicht für ein, zwei Tage"
+     ]
+    ],
+    "list": "Die wichtigsten Events",
+    "blocks": [
+     [
+      "Wo du das Fest am besten erlebst",
+      [
+       "<b>Phuket Old Town.</b> Vom 30. Januar bis 20. Februar hängen Laternen über den Straßen, weitere stehen vor dem Einkaufszentrum Limelight. <a href=\"/lantern-festival\">Alles über das Laternenfest</a>.",
+       "<b>Jui Tui Shrine</b> in Phuket Town. Hierher bringen Familien ihre Opfergaben. Es kann eng werden und durch die Räucherstäbchen ziemlich rauchig. Komm am besten morgens.",
+       "<b>Wat Chalong.</b> Am Abend des 6. Februar beginnt das größte Tempelfest der Insel, mit kostenlosen Konzerten. <a href=\"/wat-chalong-fair\">Wer auftritt und wie du hinkommst</a>.",
+       "<b>Kata.</b> Im Hotel OZO gibt es um 10:00 Uhr einen Löwentanz und ab 16:00 Uhr ein Familienfest."
+      ]
+     ],
+     [
+      "Gibt es ein Straßenfest in der Old Town?",
+      "Normalerweise findet es ein paar Tage nach Neujahr statt. 2026 lief es vom 22. bis 24. Februar. Die Termine für 2027 sind noch nicht bekannt. Sobald sie feststehen, ergänzen wir sie hier."
+     ]
+    ],
+    "ask": [
+     [
+      "Wann ist Chinesisches Neujahr 2027?",
+      "Am Samstag, dem 6. Februar 2027."
+     ],
+     [
+      "Haben Geschäfte und Restaurants geöffnet?",
+      "Ja, die meisten. Kleine Familienläden und Cafés schließen vielleicht für ein, zwei Tage, vor allem in der Old Town."
+     ],
+     [
+      "Wie verhalte ich mich in einem chinesischen Tempel?",
+      "Bedecke Schultern und Knie, störe niemanden beim Beten und frag, bevor du Leute fotografierst."
+     ]
+    ]
+   },
+   "zh": {
+    "nav": "春节",
+    "title": "普吉岛春节 2027：2月6日大年初一，去哪儿玩",
+    "h1": "普吉岛<br>春节 2027",
+    "desc": "2027 年普吉岛春节：大年初一是2月6日，周六。普吉老城的灯笼、舞狮、华人庙宇、查龙寺庙会，以及哪些店照常营业。",
+    "lead": "2027 年的大年初一是2月6日，周六。普吉岛很多家庭有华人血统，所以这里的春节很有年味：街上挂灯笼，庙里摆供品，还有舞狮。",
+    "facts": [
+     [
+      "大年初一",
+      "2027年2月6日，周六，羊年第一天"
+     ],
+     [
+      "除夕，拜神祭祖日",
+      "2月5日，周五"
+     ],
+     [
+      "年货采购日",
+      "2月4日，周四"
+     ],
+     [
+      "放假吗？",
+      "普吉岛不放假。商场照常营业，家庭小店可能关一两天"
+     ]
+    ],
+    "list": "春节重点活动",
+    "blocks": [
+     [
+      "去哪儿感受年味",
+      [
+       "<b>普吉老城。</b>1月30日至2月20日，街道上挂满灯笼，Limelight 商场门前还有一处灯展。<a href=\"/lantern-festival\">灯会详情</a>。",
+       "<b>Jui Tui Shrine（水碓斗母宫）</b>在普吉镇。很多家庭来这里上供，人多拥挤，香烟缭绕。建议早上去。",
+       "<b>查龙寺（Wat Chalong）。</b>2月6日晚上，岛上最大的庙会开场，有免费演唱会。<a href=\"/wat-chalong-fair\">演出阵容和交通</a>。",
+       "<b>卡塔。</b>OZO 酒店 10:00 有舞狮，16:00 开始是亲子活动。"
+      ]
+     ],
+     [
+      "普吉老城会办街头庆典吗？",
+      "一般在大年初一过后几天举办。2026 年是2月22日至24日。2027 年的日期还没公布，公布后会更新在这里。"
+     ]
+    ],
+    "ask": [
+     [
+      "2027 年春节是哪天？",
+      "大年初一是2027年2月6日，周六。"
+     ],
+     [
+      "商店和餐厅营业吗？",
+      "大部分营业。家庭小店和咖啡馆可能关一两天，普吉老城里尤其多。"
+     ],
+     [
+      "去华人庙宇要注意什么？",
+      "衣服要遮住肩膀和膝盖，别妨碍拜神的人，拍人之前先问一声。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "wat-chalong-fair",
+  "checked": "2027-01-03",
+  "until": "2027-02-12",
+  "from": "2027-02-06",
+  "main": "wat-chalong-fair-feb6",
+  "events": [
+   "wat-chalong-fair-feb6",
+   "makha-bucha-wat-chalong-feb21"
+  ],
+  "image": "/posters/events/o-wat-chalong-fair-feb6.webp",
+  "sources": [
+   [
+    "Phuket Smart News",
+    "https://www.facebook.com/PhuketSmartNewss/posts/pfbid0c5aXie8sMow8rCMDqgHUe7ifsHwfCzoYsfve6yt977bzp8gWnHLwVTf6A2XY2nGpl"
+   ],
+   [
+    "Phuket Insider",
+    "https://phuket-insider.com/en/blog/temple-festival-at-wat-chalong-2026"
+   ],
+   [
+    "wat-chalong-phuket.com",
+    "https://www.wat-chalong-phuket.com/faq.html"
+   ]
+  ],
+  "text": {
+   "ru": {
+    "nav": "Ярмарка Ват Чалонг",
+    "title": "Ярмарка Ват Чалонг 2027: 6–12 февраля, программа и артисты",
+    "h1": "Ярмарка<br>Ват Чалонг 2027",
+    "desc": "Ярмарка у храма Ват Чалонг на Пхукете: 6–12 февраля 2027, вход бесплатный. Кто выступает каждый вечер, что там делать и как добраться.",
+    "lead": "Главная храмовая ярмарка Пхукета идёт семь вечеров, с 6 по 12 февраля 2027 года. Вход бесплатный, каждый вечер на сцене тайские артисты.",
+    "facts": [
+     [
+      "Даты",
+      "суббота, 6 февраля – пятница, 12 февраля 2027"
+     ],
+     [
+      "Вход",
+      "бесплатный все дни"
+     ],
+     [
+      "Где",
+      "храм Ват Чалонг, район Чалонг"
+     ],
+     [
+      "Часы",
+      "пока не объявлены, оживлённее всего вечером"
+     ]
+    ],
+    "list": "В афише",
+    "blocks": [
+     [
+      "Кто выступает",
+      [
+       "<b>6 февраля, суббота:</b> Kob Taxi, Guitar Niphaphon",
+       "<b>7 февраля, воскресенье:</b> Meentra Inthira, Laolom, Nene Royal × Ozone Band",
+       "<b>8 февраля, понедельник:</b> Pu Jan и Ken Noi, Arm Chutima",
+       "<b>9 февраля, вторник:</b> Paradox, Kangkeng",
+       "<b>10 февраля, среда:</b> Kantong Thungngoen, Wongklom",
+       "<b>11 февраля, четверг:</b> Lamyai Haithongkham, Phatthalung Band",
+       "<b>12 февраля, пятница:</b> Ying Lee Srijumphol, Saran"
+      ],
+      "Артистов взяли с официального баннера ярмарки. Во сколько кто выходит, пока не объявили. Кроме концертов, 6 февраля показывают театр теней, а с 7 по 12 февраля манору, старинный танцевальный театр юга Таиланда."
+     ],
+     [
+      "Что там делать",
+      "Есть, гулять и слушать музыку. В прошлом году у храма стояли сотни прилавков с едой, аттракционы и игры, шли бои муай-тай. Возьми наличные: карты принимают не везде."
+     ],
+     [
+      "Как добраться",
+      "Храм стоит на дороге Chao Fah West в Чалонге. В прошлом году на территории храма в дни ярмарки не парковались, поэтому удобнее такси или мотобайк-такси. К вечеру дорога забивается, закладывай время."
+     ],
+     [
+      "Если хочешь зайти в сам храм",
+      "Приходи днём: здания открыты примерно с 7:00 до 17:00, вход бесплатный. Плечи и колени нужно закрыть, обувь снять у входа."
+     ]
+    ],
+    "ask": [
+     [
+      "Нужны ли билеты на концерты?",
+      "Нет, на всю ярмарку вход свободный."
+     ],
+     [
+      "Можно ли прийти с детьми?",
+      "Да. С детьми лучше прийти пораньше: ближе к концертам становится тесно и громко."
+     ],
+     [
+      "Чем эта ярмарка отличается от других?",
+      "Ват Чалонг самый известный храм Пхукета. Раз в год, около Китайского Нового года, вокруг него собирается весь остров."
+     ]
+    ]
+   },
+   "en": {
+    "nav": "Wat Chalong Fair",
+    "title": "Wat Chalong Fair 2027: 6–12 February, line-up and tips",
+    "h1": "Wat Chalong Fair<br>2027",
+    "desc": "Wat Chalong Fair in Phuket: 6–12 February 2027, free entry. Who plays each night, what to do there and how to get there.",
+    "lead": "Phuket’s biggest temple fair runs for seven evenings, from 6 to 12 February 2027. Entry is free and Thai artists play every night.",
+    "facts": [
+     [
+      "Dates",
+      "Saturday 6 – Friday 12 February 2027"
+     ],
+     [
+      "Entry",
+      "free every day"
+     ],
+     [
+      "Where",
+      "Wat Chalong temple, Chalong"
+     ],
+     [
+      "Hours",
+      "not announced yet, liveliest in the evening"
+     ]
+    ],
+    "list": "In our listings",
+    "blocks": [
+     [
+      "Line-up by day",
+      [
+       "<b>Saturday 6 February:</b> Kob Taxi, Guitar Niphaphon",
+       "<b>Sunday 7 February:</b> Meentra Inthira, Laolom, Nene Royal × Ozone Band",
+       "<b>Monday 8 February:</b> Pu Jan and Ken Noi, Arm Chutima",
+       "<b>Tuesday 9 February:</b> Paradox, Kangkeng",
+       "<b>Wednesday 10 February:</b> Kantong Thungngoen, Wongklom",
+       "<b>Thursday 11 February:</b> Lamyai Haithongkham, Phatthalung Band",
+       "<b>Friday 12 February:</b> Ying Lee Srijumphol, Saran"
+      ],
+      "The line-up comes from the fair’s official banner. Stage times have not been announced. Besides the concerts there is shadow puppetry on 6 February and Manora, the old dance theatre of southern Thailand, from 7 to 12 February."
+     ],
+     [
+      "What to do there",
+      "Eat, wander and listen to music. Last year there were hundreds of food stalls, rides and games, plus Muay Thai bouts. Bring cash: many stalls do not take cards."
+     ],
+     [
+      "How to get there",
+      "The temple is on Chao Fah West Road in Chalong. Last year there was no parking on the temple grounds during the fair, so a taxi or motorbike taxi is easier. The road gets busy towards evening, so allow extra time."
+     ],
+     [
+      "If you want to see the temple itself",
+      "Come in the daytime: the buildings are open from about 7:00 to 17:00 and entry is free. Cover your shoulders and knees and take your shoes off at the door."
+     ]
+    ],
+    "ask": [
+     [
+      "Do I need tickets for the concerts?",
+      "No, the whole fair is free."
+     ],
+     [
+      "Is it good for kids?",
+      "Yes. With kids, come early: it gets crowded and loud closer to the concerts."
+     ],
+     [
+      "What makes this fair special?",
+      "Wat Chalong is Phuket’s best-known temple. Once a year, around Chinese New Year, the whole island gathers around it."
+     ]
+    ]
+   },
+   "de": {
+    "nav": "Tempelfest Wat Chalong",
+    "title": "Tempelfest Wat Chalong Phuket 2027: Programm 6.–12. Februar",
+    "h1": "Tempelfest<br>Wat Chalong 2027",
+    "desc": "Tempelfest Wat Chalong auf Phuket: 6.–12. Februar 2027, Eintritt frei. Wer an welchem Abend auftritt, was dich erwartet und wie du hinkommst.",
+    "lead": "Das größte Tempelfest auf Phuket dauert sieben Abende, vom 6. bis 12. Februar 2027. Der Eintritt ist frei, und jeden Abend stehen thailändische Künstler auf der Bühne.",
+    "facts": [
+     [
+      "Termin",
+      "Samstag, 6. Februar – Freitag, 12. Februar 2027"
+     ],
+     [
+      "Eintritt",
+      "an allen Tagen frei"
+     ],
+     [
+      "Wo",
+      "Tempel Wat Chalong, Chalong"
+     ],
+     [
+      "Öffnungszeiten",
+      "noch nicht bekannt, am meisten los ist abends"
+     ]
+    ],
+    "list": "In unserem Eventkalender",
+    "blocks": [
+     [
+      "Line-up nach Tagen",
+      [
+       "<b>Samstag, 6. Februar:</b> Kob Taxi, Guitar Niphaphon",
+       "<b>Sonntag, 7. Februar:</b> Meentra Inthira, Laolom, Nene Royal × Ozone Band",
+       "<b>Montag, 8. Februar:</b> Pu Jan und Ken Noi, Arm Chutima",
+       "<b>Dienstag, 9. Februar:</b> Paradox, Kangkeng",
+       "<b>Mittwoch, 10. Februar:</b> Kantong Thungngoen, Wongklom",
+       "<b>Donnerstag, 11. Februar:</b> Lamyai Haithongkham, Phatthalung Band",
+       "<b>Freitag, 12. Februar:</b> Ying Lee Srijumphol, Saran"
+      ],
+      "Das Line-up stammt vom offiziellen Banner des Festes. Die genauen Auftrittszeiten sind noch nicht bekannt. Neben den Konzerten gibt es am 6. Februar Schattentheater und vom 7. bis 12. Februar Manora, das alte Tanztheater aus Südthailand."
+     ],
+     [
+      "Was du dort machen kannst",
+      "Essen, bummeln und Musik hören. Letztes Jahr gab es am Tempel Hunderte Essensstände, Fahrgeschäfte und Spiele, dazu Muay-Thai-Kämpfe. Nimm Bargeld mit: Viele Stände nehmen keine Karten."
+     ],
+     [
+      "So kommst du hin",
+      "Der Tempel liegt an der Chao Fah West Road in Chalong. Letztes Jahr konnte man während des Festes nicht auf dem Tempelgelände parken, deshalb ist ein Taxi oder Motorradtaxi einfacher. Gegen Abend wird der Verkehr dicht, plane also mehr Zeit ein."
+     ],
+     [
+      "Wenn du den Tempel selbst sehen willst",
+      "Komm tagsüber: Die Gebäude sind etwa von 7:00 bis 17:00 Uhr geöffnet, der Eintritt ist frei. Bedecke Schultern und Knie und zieh am Eingang die Schuhe aus."
+     ]
+    ],
+    "ask": [
+     [
+      "Brauche ich Tickets für die Konzerte?",
+      "Nein, das ganze Fest kostet keinen Eintritt."
+     ],
+     [
+      "Kann ich mit Kindern kommen?",
+      "Ja. Komm mit Kindern am besten früh: Kurz vor den Konzerten wird es voll und laut."
+     ],
+     [
+      "Was ist an diesem Tempelfest besonders?",
+      "Wat Chalong ist der bekannteste Tempel auf Phuket. Einmal im Jahr, rund um das Chinesische Neujahr, trifft sich hier die ganze Insel."
+     ]
+    ]
+   },
+   "zh": {
+    "nav": "查龙寺庙会",
+    "title": "普吉岛查龙寺庙会 2027：2月6日至12日，演出阵容",
+    "h1": "查龙寺庙会<br>2027",
+    "desc": "普吉岛查龙寺（Wat Chalong）庙会：2027年2月6日至12日，免费入场。每晚谁来演出、有什么好玩的、怎么去。",
+    "lead": "普吉岛最大的寺庙庙会连办七晚，从2027年2月6日到12日。免费入场，每晚都有泰国艺人登台。",
+    "facts": [
+     [
+      "日期",
+      "2027年2月6日（周六）至12日（周五）"
+     ],
+     [
+      "入场",
+      "每天免费"
+     ],
+     [
+      "地点",
+      "查龙寺（Wat Chalong），查龙"
+     ],
+     [
+      "开放时间",
+      "还没公布，晚上最热闹"
+     ]
+    ],
+    "list": "相关活动",
+    "blocks": [
+     [
+      "每日演出阵容",
+      [
+       "<b>2月6日，周六：</b>Kob Taxi、Guitar Niphaphon",
+       "<b>2月7日，周日：</b>Meentra Inthira、Laolom、Nene Royal × Ozone Band",
+       "<b>2月8日，周一：</b>Pu Jan 和 Ken Noi、Arm Chutima",
+       "<b>2月9日，周二：</b>Paradox、Kangkeng",
+       "<b>2月10日，周三：</b>Kantong Thungngoen、Wongklom",
+       "<b>2月11日，周四：</b>Lamyai Haithongkham、Phatthalung Band",
+       "<b>2月12日，周五：</b>Ying Lee Srijumphol、Saran"
+      ],
+      "阵容来自庙会的官方海报，各位艺人的出场时间还没公布。除了演唱会，2月6日有皮影戏，2月7日至12日有玛诺拉（Manora），这是泰国南部的古老舞剧。"
+     ],
+     [
+      "有什么好玩的",
+      "吃东西、逛摊位、听音乐。去年寺庙周围有几百个小吃摊，还有游乐设施、游戏和泰拳比赛。记得带现金，很多摊位不能刷卡。"
+     ],
+     [
+      "怎么去",
+      "寺庙在查龙的 Chao Fah West Road。去年庙会期间寺内不能停车，所以打车或坐摩的更方便。傍晚路上会堵，多留点时间。"
+     ],
+     [
+      "想参观寺庙本身",
+      "白天去：殿堂大约 7:00–17:00 开放，免费参观。衣服要遮住肩膀和膝盖，进门前脱鞋。"
+     ]
+    ],
+    "ask": [
+     [
+      "看演唱会要买票吗？",
+      "不用，整个庙会都免费。"
+     ],
+     [
+      "适合带孩子去吗？",
+      "适合。带孩子最好早点去，临近演出时人多，声音也大。"
+     ],
+     [
+      "这个庙会有什么特别？",
+      "查龙寺是普吉岛最有名的寺庙。每年春节前后，全岛的人都会来这里赶庙会。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "lantern-festival",
+  "checked": "2027-01-03",
+  "until": "2027-02-20",
+  "from": "2027-01-30",
+  "main": "phuket-lantern-festival-jan30",
+  "events": [
+   "phuket-lantern-festival-jan30",
+   "lard-yai"
+  ],
+  "sources": [
+   [
+    "TAT Phuket",
+    "https://www.facebook.com/TourismAuthorityOfThailandPhuket/posts/pfbid0C6VQ1qxUkt6eUR9U8fLh12wzHFPgmUP5U8ZLAWjk1nQd6gQ6uhRP9TKuHpZGHuG3l"
+   ],
+   [
+    "Phuket 101",
+    "https://www.phuket101.net/phuket-walking-street/"
+   ]
+  ],
+  "text": {
+   "ru": {
+    "nav": "Фестиваль фонарей",
+    "title": "Фестиваль фонарей на Пхукете 2027: 30 января – 20 февраля",
+    "h1": "Фестиваль<br>фонарей 2027",
+    "desc": "Фестиваль фонарей на Пхукете 2027: с 30 января по 20 февраля в Старом городе и у Limelight, бесплатно. Когда идти, где гулять и где оставить байк.",
+    "lead": "К Лунному Новому году Старый город Пхукета украшают китайскими фонарями. В 2027 году фестиваль идёт с 30 января по 20 февраля, смотреть можно бесплатно.",
+    "facts": [
+     [
+      "Даты",
+      "30 января – 20 февраля 2027"
+     ],
+     [
+      "Где",
+      "Старый город Пхукета и площадка перед Limelight Phuket"
+     ],
+     [
+      "Вход",
+      "бесплатный"
+     ],
+     [
+      "Когда идти",
+      "после заката, в феврале он около 18:35"
+     ]
+    ],
+    "list": "В афише",
+    "blocks": [
+     [
+      "Куда идти",
+      "Начни с улицы Thalang Road и переулка Soi Romanee: это самые красивые старые улицы города, с цветными сино-португальскими домами. Какие улицы украсят в этом году, подробно ещё не объявили."
+     ],
+     [
+      "В какой день лучше",
+      "По воскресеньям на Thalang Road ещё и <a href=\"/events/lard-yai\">рынок Lard Yai</a>: улица без машин, еда и музыканты, но и людей больше всего. Хочешь спокойных фотографий, приходи в будни."
+     ],
+     [
+      "Где оставить байк или машину",
+      "По воскресеньям на Thalang Road и Soi Romanee ставить нельзя. Парковка есть у храма Ват Монгкол Нимит на Dibuk Road, до центра три минуты пешком, она недорогая. Приезжай до 17:00, потом мест нет."
+     ]
+    ],
+    "ask": [
+     [
+      "Здесь запускают фонарики в небо?",
+      "Нет. Небесные фонарики запускают осенью на севере Таиланда, на праздник Йи Пенг в Чиангмае. На Пхукете фонари висят над улицами."
+     ],
+     [
+      "Почему до 20 февраля?",
+      "Это пятнадцатый день нового года по лунному календарю. В Китае в этот день отмечают праздник фонарей."
+     ],
+     [
+      "Что ещё в эти дни?",
+      "6 февраля <a href=\"/chinese-new-year\">Китайский Новый год</a>, с 6 по 12 февраля <a href=\"/wat-chalong-fair\">ярмарка Ват Чалонг</a>."
+     ]
+    ]
+   },
+   "en": {
+    "nav": "Lantern Festival",
+    "title": "Phuket Lantern Festival 2027: 30 January – 20 February",
+    "h1": "Phuket Lantern<br>Festival 2027",
+    "desc": "Phuket Lantern Festival 2027: 30 January to 20 February in the Old Town and at Limelight, free. When to go, where to walk and where to park.",
+    "lead": "For Lunar New Year, Phuket Old Town is decorated with Chinese lanterns. In 2027 the festival runs from 30 January to 20 February and is free to see.",
+    "facts": [
+     [
+      "Dates",
+      "30 January – 20 February 2027"
+     ],
+     [
+      "Where",
+      "Phuket Old Town and in front of Limelight Phuket"
+     ],
+     [
+      "Entry",
+      "free"
+     ],
+     [
+      "When to go",
+      "after sunset, around 18:35 in February"
+     ]
+    ],
+    "list": "In our listings",
+    "blocks": [
+     [
+      "Where to walk",
+      "Start with Thalang Road and Soi Romanee, the prettiest old streets in town, lined with colourful Sino-Portuguese houses. The full list of decorated streets has not been published yet."
+     ],
+     [
+      "Which day is best",
+      "On Sundays Thalang Road also hosts the <a href=\"/events/lard-yai\">Lard Yai market</a>: no cars, street food and musicians, but also the biggest crowds. For calm photos, come on a weekday."
+     ],
+     [
+      "Where to park",
+      "You cannot park on Thalang Road or Soi Romanee on Sundays. There is an inexpensive car park at Wat Mongkol Nimit on Dibuk Road, three minutes’ walk away. Arrive before 17:00, after that it fills up."
+     ]
+    ],
+    "ask": [
+     [
+      "Do people release sky lanterns here?",
+      "No. Sky lanterns are released in autumn in northern Thailand, during Yi Peng in Chiang Mai. In Phuket the lanterns hang over the streets."
+     ],
+     [
+      "Why until 20 February?",
+      "It is the fifteenth day of the lunar new year, when China celebrates the Lantern Festival."
+     ],
+     [
+      "What else is on?",
+      "<a href=\"/chinese-new-year\">Chinese New Year</a> on 6 February and the <a href=\"/wat-chalong-fair\">Wat Chalong Fair</a> from 6 to 12 February."
+     ]
+    ]
+   },
+   "de": {
+    "nav": "Laternenfest",
+    "title": "Laternenfest Phuket 2027: 30. Januar bis 20. Februar",
+    "h1": "Laternenfest<br>Phuket 2027",
+    "desc": "Laternenfest Phuket 2027: 30. Januar bis 20. Februar in der Old Town und am Limelight, kostenlos. Beste Zeit, schönste Straßen und Parken.",
+    "lead": "Zum Mondneujahr wird die Phuket Old Town mit chinesischen Laternen geschmückt. 2027 läuft das Fest vom 30. Januar bis 20. Februar und kostet keinen Eintritt.",
+    "facts": [
+     [
+      "Termin",
+      "30. Januar – 20. Februar 2027"
+     ],
+     [
+      "Wo",
+      "Phuket Old Town und der Platz vor Limelight Phuket"
+     ],
+     [
+      "Eintritt",
+      "frei"
+     ],
+     [
+      "Beste Zeit",
+      "nach Sonnenuntergang, im Februar gegen 18:35 Uhr"
+     ]
+    ],
+    "list": "In unserem Eventkalender",
+    "blocks": [
+     [
+      "Wo du spazieren gehen kannst",
+      "Fang mit der Thalang Road und der Soi Romanee an. Das sind die schönsten alten Straßen der Stadt, mit bunten sino-portugiesischen Häusern. Welche Straßen dieses Jahr geschmückt werden, ist noch nicht im Detail bekannt."
+     ],
+     [
+      "Welcher Tag am besten ist",
+      "Sonntags ist auf der Thalang Road auch der <a href=\"/events/lard-yai\">Markt Lard Yai</a>: keine Autos, Streetfood und Musiker, aber auch die meisten Besucher. Für ruhige Fotos komm lieber unter der Woche."
+     ],
+     [
+      "Wo du parken kannst",
+      "Sonntags darfst du auf der Thalang Road und der Soi Romanee nicht parken. Einen günstigen Parkplatz gibt es am Tempel Wat Mongkol Nimit an der Dibuk Road, drei Minuten zu Fuß vom Zentrum. Komm vor 17:00 Uhr, danach ist alles voll."
+     ]
+    ],
+    "ask": [
+     [
+      "Lässt man hier Himmelslaternen steigen?",
+      "Nein. Himmelslaternen steigen im Herbst in Nordthailand, beim Fest Yi Peng in Chiang Mai. Auf Phuket hängen die Laternen über den Straßen."
+     ],
+     [
+      "Warum bis zum 20. Februar?",
+      "Das ist der fünfzehnte Tag des neuen Mondjahres. In China feiert man an diesem Tag das Laternenfest."
+     ],
+     [
+      "Was ist in diesen Tagen noch los?",
+      "Am 6. Februar ist <a href=\"/chinese-new-year\">Chinesisches Neujahr</a>, vom 6. bis 12. Februar läuft das <a href=\"/wat-chalong-fair\">Tempelfest Wat Chalong</a>."
+     ]
+    ]
+   },
+   "zh": {
+    "nav": "灯会",
+    "title": "普吉岛灯会 2027：1月30日至2月20日，普吉老城",
+    "h1": "普吉岛<br>灯会 2027",
+    "desc": "普吉岛灯会 2027：1月30日至2月20日，在普吉老城和 Limelight 商场，免费。什么时候去、逛哪几条街、车停哪里。",
+    "lead": "为迎接春节，普吉老城会挂上中式灯笼。2027 年的灯会从1月30日办到2月20日，免费观看。",
+    "facts": [
+     [
+      "日期",
+      "2027年1月30日至2月20日"
+     ],
+     [
+      "地点",
+      "普吉老城和 Limelight Phuket 商场门前"
+     ],
+     [
+      "入场",
+      "免费"
+     ],
+     [
+      "什么时候去",
+      "日落后，2月的日落时间约 18:35"
+     ]
+    ],
+    "list": "相关活动",
+    "blocks": [
+     [
+      "去哪儿逛",
+      "先逛 Thalang Road 和 Soi Romanee，这是老城最漂亮的两条老街，两边是彩色的中葡式老房子。今年具体装饰哪些街道，还没有全部公布。"
+     ],
+     [
+      "哪天去最好",
+      "周日 Thalang Road 还有 <a href=\"/events/lard-yai\">Lard Yai 夜市</a>：街上不通车，有小吃和音乐表演，但人也最多。想安静拍照，就工作日去。"
+     ],
+     [
+      "车停哪里",
+      "周日 Thalang Road 和 Soi Romanee 不能停车。Dibuk Road 上的 Wat Mongkol Nimit 寺有停车场，收费不贵，走三分钟就到。17:00 前到，再晚就没车位了。"
+     ]
+    ],
+    "ask": [
+     [
+      "这里会放天灯（孔明灯）吗？",
+      "不会。放天灯是泰国北部秋天的活动，在清迈的 Yi Peng 天灯节。普吉岛的灯笼都挂在街道上方。"
+     ],
+     [
+      "为什么办到2月20日？",
+      "这天是正月十五，元宵节。"
+     ],
+     [
+      "这几天还有什么活动？",
+      "2月6日是<a href=\"/chinese-new-year\">大年初一</a>，2月6日至12日有<a href=\"/wat-chalong-fair\">查龙寺庙会</a>。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "valentines-day",
+  "checked": "2027-01-03",
+  "until": "2027-02-14",
+  "from": "2027-02-14",
+  "events": [
+   "melia-valentines-feb14",
+   "phuket-lantern-festival-jan30",
+   "lard-yai",
+   "summore-day-live",
+   "grove-live",
+   "moonshine-live",
+   "trisara-brunch"
+  ],
+  "near": [
+   "2027-02-12",
+   "2027-02-14"
+  ],
+  "sources": [
+   [
+    "Oazis",
+    "https://oazis.app/en/event/valentine-s-day-romantic-dinner"
+   ],
+   [
+    "TAT Phuket",
+    "https://www.facebook.com/TourismAuthorityOfThailandPhuket/posts/pfbid0C6VQ1qxUkt6eUR9U8fLh12wzHFPgmUP5U8ZLAWjk1nQd6gQ6uhRP9TKuHpZGHuG3l"
+   ]
+  ],
+  "text": {
+   "ru": {
+    "nav": "14 февраля",
+    "title": "14 февраля 2027 на Пхукете: куда пойти вдвоём",
+    "h1": "14 февраля<br>на Пхукете",
+    "desc": "День влюблённых 2027 на Пхукете, воскресенье: ужин на пляже, живая музыка на закате, фонари в Старом городе и вечеринки этих выходных.",
+    "lead": "В 2027 году 14 февраля выпадает на воскресенье. Вот что точно работает в этот день: ужин на пляже, музыка на закате и прогулка под фонарями в Старом городе.",
+    "facts": [
+     [
+      "День",
+      "воскресенье, 14 февраля 2027"
+     ],
+     [
+      "Закат",
+      "около 18:37"
+     ],
+     [
+      "Бронь",
+      "столик у моря лучше взять заранее: выходной, высокий сезон"
+     ]
+    ],
+    "list": "Идеи на 14 февраля",
+    "blocks": [
+     [
+      "Три готовых плана",
+      [
+       "<b>Ужин на песке.</b> Meliá Phuket Mai Khao, 18:30–21:30, ฿3 990++ на двоих: сет, просекко, роза и живая музыка. К цене добавят 10 % за обслуживание и 7 % налога.",
+       "<b>Фонари и уличная еда.</b> Вечером в воскресенье в Старом городе работает рынок Lard Yai, а над улицами висят <a href=\"/lantern-festival\">китайские фонари</a>. Вход бесплатный.",
+       "<b>Закат с музыкой.</b> Summore Day у мыса Промтеп играет с 14:30 до 19:00, Grove на Панве с 17:30 до 20:30. Вход свободный, платишь за еду и напитки."
+      ]
+     ],
+     [
+      "Когда объявят остальные ужины",
+      "Отели обычно выкладывают меню на 14 февраля в январе и начале февраля. Мы будем добавлять их сюда с ценами."
+     ]
+    ],
+    "ask": [
+     [
+      "14 февраля в Таиланде выходной?",
+      "Нет, но в 2027 году это воскресенье."
+     ],
+     [
+      "Что значит ++ в цене?",
+      "К цене добавят плату за обслуживание и налог, обычно 10 % и 7 %."
+     ]
+    ]
+   },
+   "en": {
+    "nav": "Valentine’s Day",
+    "title": "Valentine’s Day 2027 in Phuket: where to go for two",
+    "h1": "Valentine’s Day<br>in Phuket",
+    "desc": "Valentine’s Day 2027 in Phuket is a Sunday: dinner on the beach, live music at sunset, lanterns in the Old Town and that weekend’s parties.",
+    "lead": "In 2027 Valentine’s Day falls on a Sunday. Here is what is definitely on: dinner on the beach, music at sunset and a walk under the lanterns in the Old Town.",
+    "facts": [
+     [
+      "Day",
+      "Sunday 14 February 2027"
+     ],
+     [
+      "Sunset",
+      "around 18:37"
+     ],
+     [
+      "Booking",
+      "book a table by the sea early: it is a weekend in high season"
+     ]
+    ],
+    "list": "Ideas for 14 February",
+    "blocks": [
+     [
+      "Three ready-made plans",
+      [
+       "<b>Dinner on the sand.</b> Meliá Phuket Mai Khao, 18:30–21:30, ฿3,990++ per couple: set menu, prosecco, a rose and live music. A 10% service charge and 7% tax are added.",
+       "<b>Lanterns and street food.</b> On Sunday evening the Lard Yai market fills the Old Town while <a href=\"/lantern-festival\">Chinese lanterns</a> hang over the streets. Free entry.",
+       "<b>Sunset with music.</b> Summore Day near Promthep Cape plays from 14:30 to 19:00, Grove in Panwa from 17:30 to 20:30. Free entry, you pay for food and drinks."
+      ]
+     ],
+     [
+      "When other dinners will be announced",
+      "Hotels usually publish their Valentine’s menus in January and early February. We will add them here with prices."
+     ]
+    ],
+    "ask": [
+     [
+      "Is 14 February a holiday in Thailand?",
+      "No, but in 2027 it is a Sunday."
+     ],
+     [
+      "What does ++ mean in a price?",
+      "A service charge and tax are added, usually 10% and 7%."
+     ]
+    ]
+   },
+   "de": {
+    "nav": "Valentinstag",
+    "title": "Valentinstag 2027 auf Phuket: Ideen für zwei",
+    "h1": "Valentinstag<br>auf Phuket",
+    "desc": "Der Valentinstag 2027 auf Phuket ist ein Sonntag: Dinner am Strand, Livemusik zum Sonnenuntergang, Laternen in der Old Town und Partys am Wochenende.",
+    "lead": "2027 fällt der Valentinstag auf einen Sonntag. Das ist an diesem Tag sicher los: Dinner am Strand, Musik zum Sonnenuntergang und ein Spaziergang unter den Laternen in der Old Town.",
+    "facts": [
+     [
+      "Tag",
+      "Sonntag, 14. Februar 2027"
+     ],
+     [
+      "Sonnenuntergang",
+      "gegen 18:37 Uhr"
+     ],
+     [
+      "Reservierung",
+      "reserviere deinen Tisch am Meer früh: Es ist Wochenende und Hochsaison"
+     ]
+    ],
+    "list": "Ideen für den 14. Februar",
+    "blocks": [
+     [
+      "Drei fertige Pläne",
+      [
+       "<b>Dinner im Sand.</b> Meliá Phuket Mai Khao, 18:30–21:30 Uhr, ฿3.990++ pro Paar: Menü, Prosecco, eine Rose und Livemusik. Dazu kommen 10 % Servicegebühr und 7 % Steuer.",
+       "<b>Laternen und Streetfood.</b> Am Sonntagabend ist in der Old Town der Markt Lard Yai, und über den Straßen hängen <a href=\"/lantern-festival\">chinesische Laternen</a>. Der Eintritt ist frei.",
+       "<b>Sonnenuntergang mit Musik.</b> Im Summore Day nahe dem Promthep Cape gibt es Livemusik von 14:30 bis 19:00 Uhr, im Grove in Panwa von 17:30 bis 20:30 Uhr. Der Eintritt ist frei, du zahlst nur Essen und Getränke."
+      ]
+     ],
+     [
+      "Wann weitere Dinner angekündigt werden",
+      "Hotels veröffentlichen ihre Menüs zum Valentinstag meist im Januar und Anfang Februar. Wir ergänzen sie hier mit Preisen."
+     ]
+    ],
+    "ask": [
+     [
+      "Ist der 14. Februar in Thailand ein Feiertag?",
+      "Nein, aber 2027 ist es ein Sonntag."
+     ],
+     [
+      "Was bedeutet ++ beim Preis?",
+      "Zum Preis kommen Servicegebühr und Steuer dazu, meist 10 % und 7 %."
+     ]
+    ]
+   },
+   "zh": {
+    "nav": "情人节",
+    "title": "普吉岛情人节 2027：2月14日两个人去哪儿",
+    "h1": "普吉岛<br>情人节",
+    "desc": "2027 年普吉岛情人节是周日：海滩晚餐、日落现场音乐、普吉老城的灯笼，还有这个周末的派对。",
+    "lead": "2027 年情人节是周日。这天确定有的安排：海滩晚餐、日落音乐，还可以在普吉老城的灯笼下散步。",
+    "facts": [
+     [
+      "日期",
+      "2027年2月14日，周日"
+     ],
+     [
+      "日落",
+      "约 18:37"
+     ],
+     [
+      "预订",
+      "海边的桌位要早订：正好是周末，又是旺季"
+     ]
+    ],
+    "list": "2月14日好去处",
+    "blocks": [
+     [
+      "三个现成的方案",
+      [
+       "<b>沙滩晚餐。</b>Meliá Phuket Mai Khao，18:30–21:30，双人 ฿3,990++：套餐、普罗塞克起泡酒、一支玫瑰和现场音乐。价格另加 10% 服务费和 7% 税。",
+       "<b>灯笼和街头小吃。</b>周日晚上普吉老城有 Lard Yai 夜市，街道上方还挂着<a href=\"/lantern-festival\">中式灯笼</a>。免费入场。",
+       "<b>日落配音乐。</b>神仙半岛附近的 Summore Day 14:30–19:00 有音乐，攀瓦的 Grove 是 17:30–20:30。免费入场，餐饮自付。"
+      ]
+     ],
+     [
+      "其他晚餐什么时候公布",
+      "酒店一般在1月和2月初公布情人节菜单。我们会连同价格更新在这里。"
+     ]
+    ],
+    "ask": [
+     [
+      "2月14日泰国放假吗？",
+      "不放假，不过 2027 年这天正好是周日。"
+     ],
+     [
+      "价格后面的 ++ 是什么意思？",
+      "表示另加服务费和税，一般是 10% 和 7%。"
+     ]
+    ]
+   }
+  }
+ }
+]

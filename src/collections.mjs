@@ -39,21 +39,21 @@ const MONTH_TEXT = {
 
 const LISTS = [
   { path: '/concerts', nav: () => t('Концерты', 'Concerts'), pick: e => e.category === 'Live music',
-    title: () => t('Концерты на Пхукете 2027: даты, площадки и цены билетов', 'Concerts in Phuket 2027: dates, venues and ticket prices'), h1: () => t('Концерты<br>на Пхукете', 'Concerts<br>in Phuket'),
+    title: () => t('Концерты на Пхукете {y}: даты, площадки и цены билетов', 'Concerts in Phuket {y}: dates, venues and ticket prices'), h1: () => t('Концерты<br>на Пхукете', 'Concerts<br>in Phuket'),
     desc: () => t('Ближайшие концерты на Пхукете по датам: кто выступает, где, во сколько и почём билеты. Плюс живая музыка в барах и ресторанах.', 'Upcoming concerts in Phuket by date: who is playing, where, when and ticket prices. Plus live music in bars and restaurants.'),
     parts: l => [[t('Концерты', 'Concerts'), l.filter(show)], [t('Живая музыка в барах и ресторанах', 'Live music in bars and restaurants'), l.filter(e => !show(e))]],
     ask: l => [[t('Где проходят концерты на Пхукете?', 'Where are concerts held in Phuket?'), venues(l.filter(show))],
       [t('Где купить билеты?', 'Where can I buy tickets?'), t('Открой страницу концерта: кнопка «Источник и билеты» ведёт к организатору или продавцу билетов.', 'Open the concert page: the “Source and tickets” button leads to the organiser or ticket seller.')]] },
   { path: '/parties', nav: () => t('Вечеринки', 'Parties'), pick: e => e.category === 'Вечеринки',
-    title: () => t('Вечеринки на Пхукете: диджеи, пляжные клубы и даты', 'Phuket parties: DJs, beach clubs and dates'), h1: () => t('Вечеринки<br>на Пхукете', 'Parties<br>in Phuket'),
+    title: () => t('Вечеринки на Пхукете {y}: диджеи, пляжные клубы и даты', 'Phuket parties {y}: DJs, beach clubs and dates'), h1: () => t('Вечеринки<br>на Пхукете', 'Parties<br>in Phuket'),
     desc: () => t('Ближайшие вечеринки на Пхукете: диджеи, пляжные клубы, крыши и вечеринки на яхтах. Даты, площадки и цена входа.', 'Upcoming parties in Phuket: DJ sets, beach clubs, rooftops and boat parties. Dates, venues and entry prices.'),
     ask: l => [[t('Где проходят вечеринки на Пхукете?', 'Where are the parties in Phuket?'), venues(l)]] },
   { path: '/free', nav: () => t('Бесплатно', 'Free'), pick: e => priceValue(orig(e).price) === 0, parts: l => byCategory(l, { 'Live music': t('Живая музыка', 'Live music') }),
-    title: () => t('Бесплатные события на Пхукете: рынки, музыка, спорт, выставки', 'Free events in Phuket: markets, music, sport and exhibitions'), h1: () => t('Бесплатно<br>на Пхукете', 'Free things<br>to do in Phuket'),
+    title: () => t('Бесплатные события на Пхукете {y}: рынки, музыка, спорт', 'Free events in Phuket {y}: markets, music, sport'), h1: () => t('Бесплатно<br>на Пхукете', 'Free things<br>to do in Phuket'),
     desc: () => t('Куда сходить на Пхукете бесплатно: рынки и ярмарки, живая музыка, пробежки, йога, выставки и праздники со свободным входом.', 'Free things to do in Phuket: markets and fairs, live music, runs, yoga, exhibitions and festivals with free entry.'),
     ask: () => [[t('За что всё-таки придётся платить?', 'Is anything charged?'), t('Вход свободный, а еда, напитки и покупки за свой счёт. Иногда условия меняются, поэтому перед выходом открой страницу события и проверь источник.', 'Entry is free; food, drinks and shopping are not. Terms sometimes change, so open the event page and check the source before you go.')]] },
   { path: '/markets', week: true, nav: () => t('Рынки', 'Markets'), pick: e => e.tags?.includes('market'),
-    title: () => t('Ночные рынки Пхукета: дни и часы работы', 'Phuket night markets: opening days and hours'), h1: () => t('Рынки<br>Пхукета', 'Phuket<br>markets'),
+    title: () => t('Ночные рынки Пхукета {y}: дни и часы работы', 'Phuket night markets {y}: opening days and hours'), h1: () => t('Рынки<br>Пхукета', 'Phuket<br>markets'),
     desc: () => t('Какой рынок на Пхукете работает сегодня: вечерние и ночные рынки по дням недели, часы работы и районы. Вход везде бесплатный.', 'Which Phuket market is open today: evening and night markets by day of the week, with opening hours and areas. Entry is free.'),
     ask: l => [[t('Какой рынок открыт каждый день?', 'Which markets are open every day?'), l.filter(e => e.days?.length === 7).map(e => `<a href="/events/${esc(e.id)}">${esc(e.title)}</a> (${esc(tr(e.area))})`).join(', ')],
       [t('Когда лучше приходить?', 'What is the best time to go?'), t('К 17:00–18:00: открыты почти все ряды, уже не жарко. После 20:00 людей заметно больше.', 'Around 5–6 pm: most stalls are open and it is cooler. After 8 pm it gets noticeably busier.')]] },
@@ -80,7 +80,7 @@ function row(list, today, dated) {
   const info = [esc(place(e)), esc(tr(e.area)), week ? every(e) : '', long && e.date >= today ? `${t('до', 'until')} ${dayMonth(last(e))}` : ''].filter(Boolean).join(' · ');
   return `<li${dated ? ' class="dated"' : ''}>${date}<div><a href="/events/${esc(e.id)}">${esc(e.title)}</a><p>${info}</p>${more.length ? `<p class="cl-also">${t('Ещё', 'Also')}: ${more.map(x => `<a href="/events/${esc(x.id)}">${fmt(x.date, { day: 'numeric', month: 'short' }).replace('.', '')}</a>`).join(', ')}</p>` : ''}</div><span>${start(e)}</span><span${p === tr('Бесплатно') ? ' class="free"' : ''}>${p}</span></li>`;
 }
-function rows(l, today, dated) {
+export function rows(l, today, dated) {
   const by = new Map(); for (const e of l) { const k = dated ? e.title + '|' + e.venue : e.id; by.set(k, [...by.get(k) || [], e]); }
   return `<ul class="cl-list">${[...by.values()].map(x => row(x, today, dated)).join('')}</ul>`;
 }
@@ -109,14 +109,14 @@ export function changed(c, events, today, updatedAt) {
   return day > edit ? day : edit;
 }
 const chip = c => `<a class="chip" href="${c.path}">${esc(c.nav.replace(/^./, x => x.toUpperCase()))}</a>`;
-export const nav = (cols, skip = '') => `<nav class="cl-nav" aria-label="${t('Подборки', 'Collections')}">${cols.filter(c => !c.thin && c.path !== skip).map(chip).join('')}</nav>`;
+export const nav = (cols, skip = '') => `<nav class="cl-nav" aria-label="${t('Подборки', 'Collections')}">${cols.filter(c => !c.thin && !c.over && c.path !== skip).map(chip).join('')}</nav>`;
 // Подборки, куда входит событие: ссылки внизу его страницы.
-export const navFor = (cols, e, today) => { const fit = cols.filter(c => !c.thin && (c.month ? e.date >= today ? e.date.startsWith(c.month) : c === cols[0] : c.pick(e))); return fit.length ? `<section class="cl-fit"><h2>${t('Ещё по теме', 'More like this')}</h2><nav class="cl-nav">${fit.map(chip).join('')}</nav></section>` : ''; };
+export const navFor = (cols, e, today) => { const fit = cols.filter(c => !c.thin && !c.over && (c.month ? e.date >= today ? e.date.startsWith(c.month) : c === cols[0] : c.pick(e))); return fit.length ? `<section class="cl-fit"><h2>${t('Ещё по теме', 'More like this')}</h2><nav class="cl-nav">${fit.map(chip).join('')}</nav></section>` : ''; };
 
 export function collectionPage(c, { cols, today, top, o, tg, plane, checked }) {
   const l = c.list, picks = top.filter(x => l.includes(x)), from = c.month && c.month + '-01' > today ? c.month + '-01' : today, n = x => l.filter(x).length;
   const names = picks.slice(0, 6).sort((a, b) => a.date.localeCompare(b.date)).map(e => `<a href="/events/${esc(e.id)}">${esc(e.title.split(/ [—–] |——|：/)[0])}</a> ${dayMonth(e.date < from ? from : e.date)}`).join(comma());
-  let title = c.title?.(), desc = c.desc?.(), h1 = c.h1?.(), body, lead = `${esc(desc || '')} ${t('Сейчас в списке', 'Currently listed:')} ${l.length} ${plural(l.length)}${dot()}`;
+  let title = c.title?.().replace('{y}', today.slice(0, 4)), desc = c.desc?.(), h1 = c.h1?.(), body, lead = `${esc(desc || '')} ${t('Сейчас в списке', 'Currently listed:')} ${l.length} ${plural(l.length)}${dot()}`;
   if (c.month) {
     const i = +c.month.slice(5) - 1, y = c.month.slice(0, 4), end = addDays(next(c.month) + '-01', -1), name = nameOf(c.month), text = MONTH_TEXT[lang];
     title = text.title(name);

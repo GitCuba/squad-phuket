@@ -1,0 +1,1828 @@
+[
+ {
+  "id": "lotus-arena",
+  "name": "Lotus Arena Phuket",
+  "match": "Lotus Arena",
+  "area": "Банг Тао",
+  "address": "2/1 Soi Cherng Talay 1, Choeng Thale, Phuket 83110",
+  "site": "https://lotusarena.life/en/phuket/",
+  "type": "EventVenue",
+  "sources": [
+   [
+    "Lotus Arena",
+    "https://lotusarena.life/en/phuket/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Lotus Arena Phuket: афиша концертов 2027, билеты, адрес",
+    "desc": "Все концерты в Lotus Arena на Пхукете с датами и ценами. Арена на 8 000 гостей в Банг Тао: адрес, парковка, билеты и вход.",
+    "short": "Самая большая концертная арена Пхукета, до 8 000 гостей. Есть бары, фуд-корт и парковка на 400 машин, от аэропорта ехать около 20 минут.",
+    "lead": "Самая большая концертная арена острова, до 8 000 гостей. Чаще всего здесь выступают русскоязычные артисты, бывают мировые звёзды и бойцовские турниры.",
+    "facts": [
+     [
+      "Размер",
+      "до 8 000 гостей, есть VIP-ложи"
+     ],
+     [
+      "Как добраться",
+      "парковка на 400 машин; от аэропорта около 20 минут"
+     ],
+     [
+      "Билеты",
+      "на сайте арены, дешёвые категории уходят первыми"
+     ],
+     [
+      "Вход",
+      "двери обычно открывают за 1–3 часа до начала"
+     ]
+    ],
+    "ask": [
+     [
+      "Со скольки лет пускают?",
+      "У каждого концерта своё правило, от «можно с детьми» до 18+. Смотри на странице события."
+     ],
+     [
+      "Чем отличаются танцпол и фан-зона?",
+      "Фан-зона ближе к сцене и дороже. На танцполе стоят, сидячие места есть в секторах и за столиками."
+     ],
+     [
+      "Где поесть?",
+      "На территории есть фуд-корт и бары."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Lotus Arena Phuket: concerts 2027, tickets and address",
+    "desc": "Every concert at Lotus Arena Phuket with dates and prices. An 8,000-capacity arena in Bang Tao: address, parking, tickets and doors.",
+    "short": "Phuket’s largest concert arena, for up to 8,000 people. It has bars, a food court and parking for 400 cars, about 20 minutes from the airport.",
+    "lead": "The island’s largest concert arena, for up to 8,000 people. Most acts are Russian-speaking artists, with some international stars and fight nights.",
+    "facts": [
+     [
+      "Size",
+      "up to 8,000 people, with VIP boxes"
+     ],
+     [
+      "Getting there",
+      "parking for 400 cars; about 20 minutes from the airport"
+     ],
+     [
+      "Tickets",
+      "on the arena’s website; the cheapest tiers go first"
+     ],
+     [
+      "Entry",
+      "doors usually open 1–3 hours before the show"
+     ]
+    ],
+    "ask": [
+     [
+      "Is there an age limit?",
+      "It depends on the show, from family-friendly to 18+. Check the event page."
+     ],
+     [
+      "What is the difference between dance floor and fan zone?",
+      "The fan zone is closer to the stage and costs more. The dance floor is standing; seats are in the sectors and at tables."
+     ],
+     [
+      "Where can I eat?",
+      "There is a food court and bars on site."
+     ]
+    ]
+   },
+   "de": {
+    "title": "Lotus Arena Phuket: Konzerte 2027, Tickets und Adresse",
+    "desc": "Alle Konzerte in der Lotus Arena auf Phuket mit Terminen und Preisen. Arena für 8.000 Gäste in Bang Tao: Adresse, Parken, Tickets und Einlass.",
+    "short": "Die größte Konzertarena auf Phuket, für bis zu 8.000 Gäste. Es gibt Bars, einen Foodcourt und Parkplätze für 400 Autos. Vom Flughafen sind es etwa 20 Minuten.",
+    "lead": "Die größte Konzertarena der Insel, für bis zu 8.000 Gäste. Meist treten hier russischsprachige Künstler auf, dazu kommen einige internationale Stars und Kampfsportabende.",
+    "facts": [
+     [
+      "Größe",
+      "bis zu 8.000 Gäste, mit VIP-Logen"
+     ],
+     [
+      "Anfahrt",
+      "Parkplätze für 400 Autos; etwa 20 Minuten vom Flughafen"
+     ],
+     [
+      "Tickets",
+      "auf der Website der Arena; die günstigsten Kategorien sind zuerst weg"
+     ],
+     [
+      "Eintritt",
+      "Einlass meist 1–3 Stunden vor Beginn"
+     ]
+    ],
+    "ask": [
+     [
+      "Gibt es ein Mindestalter?",
+      "Das hängt vom Konzert ab, von „mit Kindern möglich“ bis 18+. Schau auf die Seite des Events."
+     ],
+     [
+      "Was ist der Unterschied zwischen Tanzfläche und Fanzone?",
+      "Die Fanzone ist näher an der Bühne und teurer. Auf der Tanzfläche stehst du, Sitzplätze gibt es in den Sektoren und an den Tischen."
+     ],
+     [
+      "Wo kann ich etwas essen?",
+      "Auf dem Gelände gibt es einen Foodcourt und Bars."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "Lotus Arena 普吉岛：2027 演唱会、门票和地址",
+    "desc": "Lotus Arena 普吉岛的所有演唱会，附日期和价格。场馆在邦涛，可容纳 8,000 人：地址、停车、门票和开门时间。",
+    "short": "普吉岛最大的演唱会场馆，最多容纳 8,000 人。有酒吧、美食广场和 400 个车位，距机场约 20 分钟车程。",
+    "lead": "岛上最大的演唱会场馆，最多容纳 8,000 人。演出以俄语艺人为主，也有国际明星和格斗赛事。",
+    "facts": [
+     [
+      "规模",
+      "最多 8,000 人，有 VIP 包厢"
+     ],
+     [
+      "交通",
+      "400 个车位；距机场约 20 分钟"
+     ],
+     [
+      "门票",
+      "在场馆官网购买，低价票先卖完"
+     ],
+     [
+      "入场",
+      "一般在开演前 1–3 小时开门"
+     ]
+    ],
+    "ask": [
+     [
+      "有年龄限制吗？",
+      "每场规定不同，有的可以带孩子，有的要求 18+。请看活动页面。"
+     ],
+     [
+      "舞池和粉丝区有什么区别？",
+      "粉丝区离舞台更近，也更贵。舞池是站席，看台分区和桌位有座位。"
+     ],
+     [
+      "在哪里吃东西？",
+      "场内有美食广场和酒吧。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "cafe-del-mar",
+  "name": "Café del Mar Phuket",
+  "match": "Café del Mar",
+  "area": "Камала",
+  "address": "Kamala Beach, Phuket",
+  "map": "Café del Mar Phuket, Kamala",
+  "site": "https://phuket.cafedelmar.com/",
+  "instagram": "https://instagram.com/cafedelmarphuket/",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Café del Mar Phuket",
+    "https://phuket.cafedelmar.com/terms-conditions"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Café del Mar Phuket: афиша вечеринок 2027, вход, часы",
+    "desc": "Кто играет в Café del Mar на Пхукете: даты, цены и время входа. Чем отличаются Pyramid Stage, Temple Stage и Clubroom, возраст и дресс-код.",
+    "short": "Пляжный клуб в Камале с тремя площадками. Если билет «при входе до 16:00 или 18:00», приходи вовремя: за опоздание попросят доплату ฿500–1 000.",
+    "lead": "Пляжный клуб у моря в Камале, куда привозят больших диджеев с Ибицы и из Берлина. Днём здесь бассейн и ресторан, вечером танцы под открытым небом, ночью закрытый клуб.",
+    "facts": [
+     [
+      "Часы",
+      "пляжный клуб каждый день 11:00–00:00; Clubroom со среды по воскресенье с 22:00"
+     ],
+     [
+      "Возраст",
+      "20+ на Pyramid Stage и в Clubroom; на Temple Stage танцпол 20+; бассейн 18+"
+     ],
+     [
+      "Как одеться",
+      "пляжный шик, без спортивных маек и больших сумок"
+     ],
+     [
+      "Билеты",
+      "ссылки на Megatix с сайта клуба; столы бронируют там же"
+     ],
+     [
+      "Если дождь",
+      "если концерт отменят из-за погоды, билет могут превратить в депозит на еду и напитки"
+     ]
+    ],
+    "more": [
+     [
+      "Три площадки, не перепутай",
+      "<b>Pyramid Stage</b> это большая сцена под открытым небом, двери обычно с 14:00. <b>Temple Stage</b> днём под пальмами, двери с 11:00. <b>Clubroom</b> закрытый ночной клуб с 22:00, последний вход по онлайн-билету в 00:30."
+     ]
+    ],
+    "ask": [
+     [
+      "Что будет, если опоздать?",
+      "По билету «до 18:00» после этого времени попросят доплатить, обычно ฿500, на больших артистах ฿1 000. Не успеваешь, бери билет «в любое время»."
+     ],
+     [
+      "Нужен ли паспорт?",
+      "Возьми его: на входе могут попросить документ с фото."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Café del Mar Phuket: events 2027, entry and hours",
+    "desc": "Who is playing at Café del Mar Phuket: dates, prices and entry times. How Pyramid Stage, Temple Stage and Clubroom differ, age limit and dress code.",
+    "short": "Beach club in Kamala with three stages. If your ticket says entry before 16:00 or 18:00, be on time: latecomers pay an extra ฿500–1,000.",
+    "lead": "A beachfront club in Kamala that books big DJs from Ibiza and Berlin. Pool and restaurant by day, open-air dancing in the evening, an indoor club at night.",
+    "facts": [
+     [
+      "Hours",
+      "beach club daily 11:00–00:00; Clubroom Wednesday to Sunday from 22:00"
+     ],
+     [
+      "Age",
+      "20+ at Pyramid Stage and in the Clubroom; 20+ on the Temple Stage dance floor; pool 18+"
+     ],
+     [
+      "Dress code",
+      "beach chic, no sports jerseys or large bags"
+     ],
+     [
+      "Tickets",
+      "Megatix links on the club’s website; tables are booked there too"
+     ],
+     [
+      "If it rains",
+      "if a show is cancelled because of weather, the ticket may become food and drink credit"
+     ]
+    ],
+    "more": [
+     [
+      "Three stages, don’t mix them up",
+      "<b>Pyramid Stage</b> is the big open-air stage, doors usually at 14:00. <b>Temple Stage</b> is the daytime one under the palms, doors at 11:00. <b>Clubroom</b> is the indoor night club from 22:00, with last entry on online tickets at 00:30."
+     ]
+    ],
+    "ask": [
+     [
+      "What if I am late?",
+      "With a “before 18:00” ticket you pay extra after that time, usually ฿500 and ฿1,000 for the biggest names. If you might be late, buy the “any time” ticket."
+     ],
+     [
+      "Do I need my passport?",
+      "Bring it: photo ID may be checked at the door."
+     ]
+    ]
+   },
+   "de": {
+    "title": "Café del Mar Phuket: Events 2027, Eintritt, Öffnungszeiten",
+    "desc": "Wer im Café del Mar auf Phuket auflegt: Termine, Preise, Einlasszeiten. Dazu Pyramid Stage, Temple Stage und Clubroom im Vergleich, Alter und Dresscode.",
+    "short": "Beach Club in Kamala mit drei Bühnen. Gilt dein Ticket nur für Einlass bis 16:00 oder 18:00 Uhr, sei pünktlich: Wer zu spät kommt, zahlt ฿500–1.000 extra.",
+    "lead": "Beach Club am Meer in Kamala, der große DJs aus Ibiza und Berlin holt. Tagsüber Pool und Restaurant, abends Tanzen unter freiem Himmel, nachts ein Club drinnen.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "Beach Club täglich 11:00–00:00 Uhr; Clubroom Mittwoch bis Sonntag ab 22:00 Uhr"
+     ],
+     [
+      "Alter",
+      "20+ an der Pyramid Stage und im Clubroom; 20+ auf der Tanzfläche der Temple Stage; Pool 18+"
+     ],
+     [
+      "Dresscode",
+      "schicker Strandlook, keine Sporttrikots und keine großen Taschen"
+     ],
+     [
+      "Tickets",
+      "Megatix-Links auf der Website des Clubs; dort reservierst du auch Tische"
+     ],
+     [
+      "Bei Regen",
+      "fällt eine Show wegen des Wetters aus, kann dein Ticket zum Guthaben für Essen und Getränke werden"
+     ]
+    ],
+    "more": [
+     [
+      "Drei Bühnen, nicht verwechseln",
+      "<b>Pyramid Stage</b> ist die große Open-Air-Bühne, Einlass meist ab 14:00 Uhr. <b>Temple Stage</b> ist die Bühne für tagsüber unter Palmen, Einlass ab 11:00 Uhr. <b>Clubroom</b> ist der Nachtclub drinnen ab 22:00 Uhr, letzter Einlass mit Online-Ticket um 00:30 Uhr."
+     ]
+    ],
+    "ask": [
+     [
+      "Was passiert, wenn ich zu spät komme?",
+      "Mit einem Ticket für Einlass „bis 18:00 Uhr“ zahlst du danach einen Aufpreis, meist ฿500, bei den größten Namen ฿1.000. Wenn es knapp werden könnte, nimm das Ticket „jederzeit“."
+     ],
+     [
+      "Brauche ich meinen Reisepass?",
+      "Nimm ihn mit: Am Einlass kann ein Lichtbildausweis verlangt werden."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "Café del Mar 普吉岛：2027 派对、入场和时间",
+    "desc": "Café del Mar 普吉岛有谁来演：日期、价格和入场时间。Pyramid Stage、Temple Stage 和 Clubroom 有什么不同，年龄和着装要求。",
+    "short": "卡马拉的海滩俱乐部，有三个舞台。如果票上写着 16:00 或 18:00 前入场，一定要准时，迟到要补 ฿500–1,000。",
+    "lead": "卡马拉海边的海滩俱乐部，常请来自 Ibiza 和柏林的大牌 DJ。白天有泳池和餐厅，傍晚可以露天跳舞，深夜有室内夜店。",
+    "facts": [
+     [
+      "开放时间",
+      "海滩俱乐部每天 11:00–00:00；Clubroom 周三至周日 22:00 开始"
+     ],
+     [
+      "年龄",
+      "Pyramid Stage 和 Clubroom 20+；Temple Stage 舞池 20+；泳池 18+"
+     ],
+     [
+      "着装",
+      "海滩时尚风，不能穿运动球衣，不能带大包"
+     ],
+     [
+      "门票",
+      "从俱乐部官网跳转到 Megatix 购买，桌位也在官网预订"
+     ],
+     [
+      "下雨怎么办",
+      "演出如因天气取消，门票可能转为餐饮消费额度"
+     ]
+    ],
+    "more": [
+     [
+      "三个舞台，别走错",
+      "<b>Pyramid Stage</b> 是露天大舞台，一般 14:00 开门。<b>Temple Stage</b> 是棕榈树下的日场舞台，11:00 开门。<b>Clubroom</b> 是室内夜店，22:00 开始，网上买的票最晚 00:30 入场。"
+     ]
+    ],
+    "ask": [
+     [
+      "迟到了怎么办？",
+      "持“18:00 前入场”的票，过了时间要补钱，一般 ฿500，大牌艺人 ฿1,000。怕赶不上，就买“任意时间”的票。"
+     ],
+     [
+      "要带护照吗？",
+      "带上，入口可能会查带照片的证件。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "illuzion",
+  "name": "Illuzion Phuket",
+  "match": "Illuzion Phuket",
+  "area": "Патонг",
+  "address": "31 Bangla Road, Patong, Phuket 83150",
+  "site": "https://www.illuzionphuket.com/",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Illuzion",
+    "https://www.illuzionphuket.com/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Illuzion Phuket: афиша клуба 2027, вход и дресс-код",
+    "desc": "Кто играет в Illuzion на Bangla Road: даты, цены, возраст и как одеться. Один из самых больших клубов Таиланда, до 5 000 гостей.",
+    "short": "Большой ночной клуб на Bangla Road, до 5 000 гостей. 20+, возьми паспорт. В шлёпанцах и пляжной одежде не пустят.",
+    "lead": "Самый большой клуб на Bangla Road: 6 500 квадратных метров, до 5 000 гостей и огромный экран. Сюда приезжают диджеи и хип-хоп артисты мирового уровня.",
+    "facts": [
+     [
+      "Часы",
+      "вечера из афиши с 21:00 до 04:00"
+     ],
+     [
+      "Возраст",
+      "20+, нужен паспорт или другой документ с фото"
+     ],
+     [
+      "Как одеться",
+      "без шлёпанцев, шорт и пляжной одежды"
+     ],
+     [
+      "Вход",
+      "обычно от ฿500, на больших артистов дороже"
+     ],
+     [
+      "Билеты",
+      "на сайте клуба, там же бронь столов"
+     ],
+     [
+      "Телефон",
+      "+66 64 454 4985"
+     ]
+    ],
+    "ask": [
+     [
+      "Где это?",
+      "На пешеходной Bangla Road в центре Патонга. Вечером улица закрыта для машин, дойти нужно пешком."
+     ],
+     [
+      "Во сколько приходить?",
+      "Двери открывают в 21:00. Дешёвые билеты часто действуют только до 23:00, проверь свой."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Illuzion Phuket: events 2027, entry and dress code",
+    "desc": "Who is playing at Illuzion on Bangla Road: dates, prices, age limit and dress code. One of Thailand’s biggest clubs, for up to 5,000 people.",
+    "short": "Huge night club on Bangla Road, for up to 5,000 people. 20+, bring your passport. No flip-flops or beachwear.",
+    "lead": "The biggest club on Bangla Road: 6,500 square metres, up to 5,000 people and a giant LED wall. World-class DJs and hip-hop acts play here.",
+    "facts": [
+     [
+      "Hours",
+      "listed nights run 21:00–04:00"
+     ],
+     [
+      "Age",
+      "20+, bring a passport or other photo ID"
+     ],
+     [
+      "Dress code",
+      "no flip-flops, shorts or beachwear"
+     ],
+     [
+      "Entry",
+      "usually from ฿500, more for big names"
+     ],
+     [
+      "Tickets",
+      "on the club’s website, tables too"
+     ],
+     [
+      "Phone",
+      "+66 64 454 4985"
+     ]
+    ],
+    "ask": [
+     [
+      "Where is it?",
+      "On the pedestrian Bangla Road in central Patong. The street is closed to cars in the evening, so walk the last bit."
+     ],
+     [
+      "What time should I come?",
+      "Doors open at 21:00. Cheaper tickets are often valid only until 23:00, so check yours."
+     ]
+    ]
+   },
+   "de": {
+    "title": "Illuzion Phuket: Events 2027, Eintritt und Dresscode",
+    "desc": "Wer im Illuzion an der Bangla Road auftritt: Termine, Preise, Mindestalter und Dresscode. Einer der größten Clubs Thailands, für bis zu 5.000 Gäste.",
+    "short": "Großer Nachtclub an der Bangla Road, für bis zu 5.000 Gäste. 20+, nimm deinen Reisepass mit. Mit Flip-Flops oder Strandkleidung kommst du nicht rein.",
+    "lead": "Der größte Club an der Bangla Road: 6.500 Quadratmeter, bis zu 5.000 Gäste und eine riesige LED-Wand. Hier treten DJs und Hip-Hop-Acts von Weltrang auf.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "an Eventabenden 21:00–04:00 Uhr"
+     ],
+     [
+      "Alter",
+      "20+, nimm deinen Reisepass oder einen anderen Lichtbildausweis mit"
+     ],
+     [
+      "Dresscode",
+      "keine Flip-Flops, Shorts oder Strandkleidung"
+     ],
+     [
+      "Eintritt",
+      "meist ab ฿500, bei großen Namen teurer"
+     ],
+     [
+      "Tickets",
+      "auf der Website des Clubs, dort auch Tischreservierung"
+     ],
+     [
+      "Telefon",
+      "+66 64 454 4985"
+     ]
+    ],
+    "ask": [
+     [
+      "Wo ist das?",
+      "An der Bangla Road, der Fußgängerzone im Zentrum von Patong. Abends ist die Straße für Autos gesperrt, das letzte Stück gehst du zu Fuß."
+     ],
+     [
+      "Wann soll ich kommen?",
+      "Einlass ist ab 21:00 Uhr. Günstige Tickets gelten oft nur bis 23:00 Uhr, prüf also deins."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "Illuzion 普吉岛：2027 夜店活动、入场和着装",
+    "desc": "Bangla Road 的 Illuzion 有谁来演：日期、价格、年龄限制和着装要求。泰国最大的夜店之一，最多容纳 5,000 人。",
+    "short": "Bangla Road 上的大型夜店，最多容纳 5,000 人。20+，带上护照。穿拖鞋或沙滩装不能进。",
+    "lead": "Bangla Road 上最大的夜店：6,500 平方米，最多容纳 5,000 人，还有巨型 LED 屏。世界级 DJ 和嘻哈艺人会来这里演出。",
+    "facts": [
+     [
+      "开放时间",
+      "有活动的晚上 21:00–04:00"
+     ],
+     [
+      "年龄",
+      "20+，带护照或其他带照片的证件"
+     ],
+     [
+      "着装",
+      "不能穿拖鞋、短裤和沙滩装"
+     ],
+     [
+      "入场",
+      "一般 ฿500 起，大牌艺人更贵"
+     ],
+     [
+      "门票",
+      "在夜店官网购买，桌位也在官网预订"
+     ],
+     [
+      "电话",
+      "+66 64 454 4985"
+     ]
+    ],
+    "ask": [
+     [
+      "在哪里？",
+      "在芭东中心的步行街 Bangla Road。晚上街道不让车进，最后一段要走路。"
+     ],
+     [
+      "几点去合适？",
+      "21:00 开门。便宜的票一般只限 23:00 前入场，先看清自己的票。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "boa-club",
+  "name": "BOA Club Phuket",
+  "match": "BOA Club",
+  "area": "Патонг",
+  "address": "9/1 Bangla Road, Patong, Phuket 83150",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Phuket Insider",
+    "https://phuket-insider.com/en/places/boa-nightclub-phuket/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "BOA Club Phuket: афиша вечеринок 2027, адрес и вход",
+    "desc": "Вечеринки в BOA Club на Bangla Road: даты, диджеи и цены. Адрес, часы и что нужно знать перед походом.",
+    "short": "Ночной клуб на Bangla Road с хаусом и техно. Сюда часто переезжают after-party пляжных вечеринок YONA.",
+    "lead": "Ночной клуб на Bangla Road: хаус, техно и приезжие диджеи почти каждую неделю. Здесь же проходят after-party плавучего клуба YONA.",
+    "facts": [
+     [
+      "Часы",
+      "по местным гидам каждый день 21:00–04:00"
+     ],
+     [
+      "Вход",
+      "цена зависит от вечера, её ставят под каждое событие"
+     ],
+     [
+      "Билеты",
+      "чаще всего на Megatix"
+     ],
+     [
+      "Телефон",
+      "063 109 2999"
+     ]
+    ],
+    "ask": [
+     [
+      "Со скольки лет пускают?",
+      "Клуб правило не публикует. В ночные клубы Таиланда обычно пускают с 20 лет, возьми паспорт."
+     ]
+    ]
+   },
+   "en": {
+    "title": "BOA Club Phuket: events 2027, address and entry",
+    "desc": "Parties at BOA Club on Bangla Road: dates, DJs and prices. Address, hours and what to know before you go.",
+    "short": "House and techno club on Bangla Road. It often hosts the after-parties of YONA’s floating events.",
+    "lead": "A night club on Bangla Road with house, techno and visiting DJs almost every week. It also hosts after-parties for the floating club YONA.",
+    "facts": [
+     [
+      "Hours",
+      "daily 21:00–04:00 according to local guides"
+     ],
+     [
+      "Entry",
+      "the price is set for each night"
+     ],
+     [
+      "Tickets",
+      "mostly on Megatix"
+     ],
+     [
+      "Phone",
+      "063 109 2999"
+     ]
+    ],
+    "ask": [
+     [
+      "Is there an age limit?",
+      "The club does not publish one. Thai night clubs usually admit from 20, so bring your passport."
+     ]
+    ]
+   },
+   "de": {
+    "title": "BOA Club Phuket: Events 2027, Adresse und Eintritt",
+    "desc": "Partys im BOA Club an der Bangla Road: Termine, DJs und Preise. Adresse, Öffnungszeiten und was du vorher wissen solltest.",
+    "short": "Nachtclub an der Bangla Road mit House und Techno. Oft laufen hier die After-Partys von YONA, dem schwimmenden Beach Club.",
+    "lead": "Nachtclub an der Bangla Road: House, Techno und fast jede Woche Gast-DJs. Hier steigen auch die After-Partys des schwimmenden Clubs YONA.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "laut lokalen Guides täglich 21:00–04:00 Uhr"
+     ],
+     [
+      "Eintritt",
+      "der Preis hängt vom Abend ab"
+     ],
+     [
+      "Tickets",
+      "meist über Megatix"
+     ],
+     [
+      "Telefon",
+      "063 109 2999"
+     ]
+    ],
+    "ask": [
+     [
+      "Gibt es ein Mindestalter?",
+      "Der Club nennt keins. In thailändische Nachtclubs kommst du meist ab 20, nimm also deinen Reisepass mit."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "BOA Club 普吉岛：2027 派对、地址和入场",
+    "desc": "Bangla Road 上 BOA Club 的派对：日期、DJ 和价格。地址、营业时间和去之前要知道的事。",
+    "short": "Bangla Road 上的 House 和 Techno 夜店。YONA 海上派对的 After Party 常在这里办。",
+    "lead": "Bangla Road 上的夜店，主打 House 和 Techno，几乎每周都有客座 DJ。漂浮俱乐部 YONA 的 After Party 也在这里办。",
+    "facts": [
+     [
+      "开放时间",
+      "据当地指南，每天 21:00–04:00"
+     ],
+     [
+      "入场",
+      "每晚价格不同，按活动定价"
+     ],
+     [
+      "门票",
+      "大多在 Megatix 购买"
+     ],
+     [
+      "电话",
+      "063 109 2999"
+     ]
+    ],
+    "ask": [
+     [
+      "有年龄限制吗？",
+      "夜店没有公布规定。泰国夜店一般满 20 岁才能进，带上护照。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "banana-beach-club",
+  "name": "BANANA Beach Club by Sollis 2.0",
+  "match": "BANANA Beach Club",
+  "area": "Лаян",
+  "address": "Banana Beach, Layan, Thalang, Phuket",
+  "map": "Banana Beach Club by Sollis, Layan, Phuket",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Phuket Insider",
+    "https://phuket-insider.com/en/places/banana-beach-club-by-sollis-2-0/"
+   ],
+   [
+    "Time Out Phuket",
+    "https://www.timeout.com/phuket/things-to-do/enjoy-a-big-community-sunset-at-banana-beach-c"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "BANANA Beach Club Phuket: афиша 2027, где это и вход",
+    "desc": "Вечеринки в BANANA Beach Club by Sollis на пляже Банана: даты, артисты и цены. Где находится клуб и чем это место отличается от других.",
+    "short": "Клуб с рестораном в маленькой бухте Банана, севернее Банг Тао. Не перепутай на карте с Banana Beach на острове Коралл (Koh Hey).",
+    "lead": "Пляжный клуб и ресторан в маленькой бухте Банана между Лаяном и Най Тоном. Днём лежаки и море, к закату диджеи, по выходным фестивали на песке.",
+    "facts": [
+     [
+      "Часы",
+      "по местным гидам 09:00–23:30, на больших вечеринках дольше"
+     ],
+     [
+      "Вход",
+      "цена зависит от события"
+     ],
+     [
+      "Еда",
+      "морепродукты, пицца, закуски; цены выше среднего"
+     ],
+     [
+      "Билеты",
+      "ссылка на билеты есть на странице каждого события"
+     ]
+    ],
+    "ask": [
+     [
+      "Это тот самый Banana Beach?",
+      "Это бухта на самом Пхукете, рядом с Лаяном. Есть ещё Banana Beach на острове Koh Hey, туда плывут на лодке. Ставь метку по названию клуба."
+     ]
+    ]
+   },
+   "en": {
+    "title": "BANANA Beach Club Phuket: events 2027, location, entry",
+    "desc": "Parties at BANANA Beach Club by Sollis on Banana Beach: dates, artists and prices. Where the club is and what to expect.",
+    "short": "Club and restaurant in the small Banana Beach bay, north of Bang Tao. Don’t confuse it with Banana Beach on Koh Hey (Coral Island).",
+    "lead": "A beach club and restaurant in the small Banana Beach bay between Layan and Nai Thon. Sunbeds and sea by day, DJs at sunset, festivals on the sand at weekends.",
+    "facts": [
+     [
+      "Hours",
+      "09:00–23:30 according to local guides, later for big parties"
+     ],
+     [
+      "Entry",
+      "depends on the event"
+     ],
+     [
+      "Food",
+      "seafood, pizza and snacks; prices above average"
+     ],
+     [
+      "Tickets",
+      "ticket link on each event page"
+     ]
+    ],
+    "ask": [
+     [
+      "Is this the Banana Beach I know?",
+      "This bay is on Phuket itself, near Layan. There is another Banana Beach on Koh Hey, reached by boat. Search the map by the club’s name."
+     ]
+    ]
+   },
+   "de": {
+    "title": "BANANA Beach Club Phuket: Events 2027, Lage und Eintritt",
+    "desc": "Partys im BANANA Beach Club by Sollis am Banana Beach: Termine, Künstler und Preise. Wo der Club liegt und was dich erwartet.",
+    "short": "Club mit Restaurant in der kleinen Bucht Banana Beach, nördlich von Bang Tao. Nicht verwechseln mit dem Banana Beach auf Koh Hey (Coral Island).",
+    "lead": "Beach Club und Restaurant in der kleinen Bucht Banana Beach zwischen Layan und Nai Thon. Tagsüber Liegen und Meer, zum Sonnenuntergang DJs, am Wochenende Festivals im Sand.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "laut lokalen Guides 09:00–23:30 Uhr, bei großen Partys länger"
+     ],
+     [
+      "Eintritt",
+      "je nach Event"
+     ],
+     [
+      "Essen",
+      "Meeresfrüchte, Pizza und Snacks; Preise über dem Durchschnitt"
+     ],
+     [
+      "Tickets",
+      "Ticketlink auf der Seite jedes Events"
+     ]
+    ],
+    "ask": [
+     [
+      "Ist das der bekannte Banana Beach?",
+      "Diese Bucht liegt auf Phuket selbst, nahe Layan. Es gibt noch einen Banana Beach auf Koh Hey, dorthin fährst du mit dem Boot. Such auf der Karte nach dem Namen des Clubs."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "BANANA Beach Club 普吉岛：2027 活动、位置、入场",
+    "desc": "香蕉海滩上 BANANA Beach Club by Sollis 的派对：日期、艺人和价格。俱乐部在哪里，和别处有什么不同。",
+    "short": "香蕉海滩（Banana Beach）小海湾里的俱乐部兼餐厅，在邦涛以北。看地图时别和珊瑚岛（Koh Hey）的 Banana Beach 搞混。",
+    "lead": "香蕉海滩小海湾里的海滩俱乐部和餐厅，在拉扬（Layan）和奈通（Nai Thon）之间。白天有躺椅和大海，日落时有 DJ，周末有沙滩音乐节。",
+    "facts": [
+     [
+      "开放时间",
+      "据当地指南 09:00–23:30，大型派对时更晚"
+     ],
+     [
+      "入场",
+      "视活动而定"
+     ],
+     [
+      "餐饮",
+      "海鲜、披萨和小吃；价格偏高"
+     ],
+     [
+      "门票",
+      "每个活动页面都有购票链接"
+     ]
+    ],
+    "ask": [
+     [
+      "这就是我知道的那个 Banana Beach 吗？",
+      "这个海湾就在普吉岛上，靠近拉扬（Layan）。珊瑚岛（Koh Hey）上也有一个 Banana Beach，要坐船去。在地图上请搜俱乐部的名字。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "barra-cuda",
+  "name": "Barra Cuda Beach Club",
+  "match": "Barra Cuda",
+  "area": "Патонг",
+  "address": "43 Thaweewong Road, Patong, Phuket 83150",
+  "site": "https://www.barracudaphuket.com/",
+  "instagram": "https://www.instagram.com/barracudaphuket/",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Barra Cuda",
+    "https://www.barracudaphuket.com/faqs/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Barra Cuda Beach Club Phuket: афиша 2027, вход, дресс-код",
+    "desc": "Вечеринки в Barra Cuda на пляже Патонг: даты и артисты. Часы, возраст 20+, дресс-код, парковка и правила брони.",
+    "short": "Клуб с двумя бассейнами на пляже Патонг, каждый день 12:00–00:00. Только 20+, нужен настоящий паспорт или карта, не фото.",
+    "lead": "Пляжный клуб на набережной Патонга: два бассейна, один с танцполом, диджеи, танцоры и огненное шоу.",
+    "facts": [
+     [
+      "Часы",
+      "каждый день 12:00–00:00, по сезону меняются"
+     ],
+     [
+      "Возраст",
+      "только 20+, с настоящим документом с фото"
+     ],
+     [
+      "Как одеться",
+      "пляжный casual; после 19:30 без купальников, спортивные майки нельзя"
+     ],
+     [
+      "Вход",
+      "платный; на часть мест нужен депозит на еду и напитки"
+     ],
+     [
+      "Как добраться",
+      "своей парковки нет: бери такси или ставь на городской"
+     ],
+     [
+      "Если дождь",
+      "деньги не возвращают, бронь стола могут превратить в депозит"
+     ]
+    ],
+    "ask": [
+     [
+      "Можно выйти и вернуться?",
+      "Нет, повторного входа нет."
+     ],
+     [
+      "Можно со своей едой?",
+      "Нет, свою еду и напитки приносить нельзя."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Barra Cuda Beach Club Phuket: events 2027, dress code",
+    "desc": "Parties at Barra Cuda on Patong Beach: dates and artists. Hours, 20+ rule, dress code, parking and booking terms.",
+    "short": "Club with two pools on Patong Beach, daily 12:00–00:00. 20+ only, bring your physical ID, not a photo of it.",
+    "lead": "A beachfront club in Patong: two pools, one with a dance floor, DJs, dancers and fire shows.",
+    "facts": [
+     [
+      "Hours",
+      "daily 12:00–00:00, may change by season"
+     ],
+     [
+      "Age",
+      "20+ only, with a physical photo ID"
+     ],
+     [
+      "Dress code",
+      "smart-casual beachwear; no swimwear after 19:30, no sports jerseys"
+     ],
+     [
+      "Entry",
+      "there is an entrance fee; some seats need a food and drink credit"
+     ],
+     [
+      "Getting there",
+      "no parking on site: take a taxi or use public parking"
+     ],
+     [
+      "If it rains",
+      "no refunds; a table booking may become food and drink credit"
+     ]
+    ],
+    "ask": [
+     [
+      "Can I leave and come back?",
+      "No, there is no re-entry."
+     ],
+     [
+      "Can I bring food?",
+      "No, outside food and drinks are not allowed."
+     ]
+    ]
+   },
+   "de": {
+    "title": "Barra Cuda Beach Club Phuket: Events 2027, Dresscode",
+    "desc": "Partys im Barra Cuda am Patong Beach: Termine und Künstler. Öffnungszeiten, Einlass 20+, Dresscode, Parken und Regeln zur Reservierung.",
+    "short": "Club mit zwei Pools am Patong Beach, täglich 12:00–00:00 Uhr. Nur 20+, nimm deinen echten Ausweis mit, kein Foto davon.",
+    "lead": "Beach Club an der Strandpromenade von Patong: zwei Pools, einer mit Tanzfläche, dazu DJs, Tänzer und Feuershows.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "täglich 12:00–00:00 Uhr, je nach Saison anders"
+     ],
+     [
+      "Alter",
+      "nur 20+, mit Lichtbildausweis im Original"
+     ],
+     [
+      "Dresscode",
+      "lockerer Strandlook; nach 19:30 Uhr keine Badekleidung, keine Sporttrikots"
+     ],
+     [
+      "Eintritt",
+      "kostenpflichtig; für manche Plätze gilt ein Mindestverzehr"
+     ],
+     [
+      "Anfahrt",
+      "keine eigenen Parkplätze: Nimm ein Taxi oder park auf einem öffentlichen Parkplatz"
+     ],
+     [
+      "Bei Regen",
+      "keine Rückerstattung; eine Tischreservierung kann zum Guthaben für Essen und Getränke werden"
+     ]
+    ],
+    "ask": [
+     [
+      "Kann ich rausgehen und wiederkommen?",
+      "Nein, ein Wiedereinlass ist nicht möglich."
+     ],
+     [
+      "Darf ich eigenes Essen mitbringen?",
+      "Nein, eigenes Essen und eigene Getränke sind nicht erlaubt."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "Barra Cuda Beach Club 普吉岛：2027 活动、入场、着装",
+    "desc": "芭东海滩 Barra Cuda 的派对：日期和艺人。营业时间、20+ 规定、着装、停车和预订规则。",
+    "short": "芭东海滩的俱乐部，有两个泳池，每天 12:00–00:00。仅限 20+，要带证件原件，手机照片不行。",
+    "lead": "芭东海边的海滩俱乐部：两个泳池，其中一个带舞池，有 DJ、舞者和火舞表演。",
+    "facts": [
+     [
+      "开放时间",
+      "每天 12:00–00:00，随季节调整"
+     ],
+     [
+      "年龄",
+      "仅限 20+，要带有照片的证件原件"
+     ],
+     [
+      "着装",
+      "休闲海滩装；19:30 后不能穿泳装，不能穿运动球衣"
+     ],
+     [
+      "入场",
+      "收费入场；部分座位要预付餐饮消费额度"
+     ],
+     [
+      "交通",
+      "没有自己的停车场：打车去，或停公共停车场"
+     ],
+     [
+      "下雨怎么办",
+      "不退款；桌位预订款可能转为餐饮消费额度"
+     ]
+    ],
+    "ask": [
+     [
+      "中途出去还能再进吗？",
+      "不能，出去后不能再次入场。"
+     ],
+     [
+      "可以自带食物吗？",
+      "不可以，外带食物和饮料都不能带进去。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "yona-beach-club",
+  "name": "YONA Beach Club",
+  "match": "YONA",
+  "area": "Патонг",
+  "address": "Shuttle boat from Patong Pier",
+  "map": "Patong Pier, Phuket",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Trazy",
+    "https://www.trazy.com/experience/detail/yona-beach-club-phuket"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "YONA Beach Club Phuket: афиша 2027, откуда шаттл, билеты",
+    "desc": "Вечеринки на плавучем клубе YONA у Пхукета: даты и артисты. Откуда идёт шаттл, что входит в билет, возраст и погода.",
+    "short": "Плавучий клуб в море. В высокий сезон шаттл уходит с пирса Патонг, летом с Royal Phuket Marina. Время лодки проверь в билете.",
+    "lead": "Клуб на большом плавучем понтоне с бассейном, который стоит в море у Пхукета. Добираются на лодке, она входит в билет.",
+    "facts": [
+     [
+      "Как добраться",
+      "в высокий сезон шаттл с пирса Патонг, в низкий с Royal Phuket Marina"
+     ],
+     [
+      "Возраст",
+      "на утренний пропуск пускают с детьми, на вечеринки обычно 20+"
+     ],
+     [
+      "Как одеться",
+      "smart casual, без маек с рекламой и спортивной одежды"
+     ],
+     [
+      "Вход",
+      "по пропускам: лодка, бассейн, полотенце и приветственный напиток"
+     ],
+     [
+      "Если дождь",
+      "в лёгкий дождь работает, в шторм рейс переносят"
+     ]
+    ],
+    "ask": [
+     [
+      "Можно приехать самому, без шаттла?",
+      "Клуб стоит в море, поэтому все добираются на его лодке."
+     ],
+     [
+      "Где продолжение?",
+      "Часто в <a href=\"/venues/boa-club\">BOA Club</a> на Bangla Road, это рядом с пирсом Патонг."
+     ]
+    ]
+   },
+   "en": {
+    "title": "YONA Beach Club Phuket: events 2027, shuttle and tickets",
+    "desc": "Parties on YONA, Phuket’s floating beach club: dates and artists. Where the shuttle leaves, what the ticket includes, age limit and weather.",
+    "short": "A floating club at sea. In high season the shuttle leaves from Patong Pier, in low season from Royal Phuket Marina. Check your boat time on the ticket.",
+    "lead": "A club on a large floating platform with a pool, anchored off Phuket. You get there by shuttle boat, which is included in the ticket.",
+    "facts": [
+     [
+      "Getting there",
+      "shuttle from Patong Pier in high season, Royal Phuket Marina in low season"
+     ],
+     [
+      "Age",
+      "children are allowed on the morning pass, parties are usually 20+"
+     ],
+     [
+      "Dress code",
+      "smart casual, no branded singlets or sportswear"
+     ],
+     [
+      "Entry",
+      "by pass: boat, pool, towel and a welcome drink"
+     ],
+     [
+      "If it rains",
+      "runs in light rain; trips are moved in a storm"
+     ]
+    ],
+    "ask": [
+     [
+      "Can I get there without the shuttle?",
+      "The club is out at sea, so everyone takes its boat."
+     ],
+     [
+      "Where is the after-party?",
+      "Often at <a href=\"/venues/boa-club\">BOA Club</a> on Bangla Road, not far from Patong Pier."
+     ]
+    ]
+   },
+   "de": {
+    "title": "YONA Beach Club Phuket: Events 2027, Shuttle und Tickets",
+    "desc": "Partys auf YONA, dem schwimmenden Beach Club vor Phuket: Termine und Künstler. Wo der Shuttle abfährt, was im Ticket steckt, Mindestalter und Wetter.",
+    "short": "Schwimmender Club auf dem Meer. In der Hochsaison fährt der Shuttle ab Patong Pier, in der Nebensaison ab Royal Phuket Marina. Deine Bootszeit steht auf dem Ticket.",
+    "lead": "Club auf einer großen schwimmenden Plattform mit Pool, die vor Phuket im Meer liegt. Du kommst mit dem Shuttleboot hin, es ist im Ticket enthalten.",
+    "facts": [
+     [
+      "Anfahrt",
+      "Shuttle in der Hochsaison ab Patong Pier, in der Nebensaison ab Royal Phuket Marina"
+     ],
+     [
+      "Alter",
+      "mit dem Vormittagsticket sind Kinder erlaubt, Partys sind meist 20+"
+     ],
+     [
+      "Dresscode",
+      "smart casual, keine Tanktops mit Werbung und keine Sportkleidung"
+     ],
+     [
+      "Eintritt",
+      "mit Ticket: Boot, Pool, Handtuch und Begrüßungsgetränk inklusive"
+     ],
+     [
+      "Bei Regen",
+      "bei leichtem Regen geöffnet, bei Sturm wird die Fahrt verschoben"
+     ]
+    ],
+    "ask": [
+     [
+      "Kann ich ohne Shuttle hinkommen?",
+      "Der Club liegt draußen auf dem Meer, deshalb kommen alle mit seinem Boot."
+     ],
+     [
+      "Wo ist die After-Party?",
+      "Oft im <a href=\"/venues/boa-club\">BOA Club</a> an der Bangla Road, nicht weit vom Patong Pier."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "YONA Beach Club 普吉岛：2027 活动、接驳船、门票",
+    "desc": "普吉岛漂浮俱乐部 YONA 的派对：日期和艺人。接驳船在哪里上、票里含什么、年龄限制和天气。",
+    "short": "海上的漂浮俱乐部。旺季接驳船从芭东码头出发，淡季从 Royal Phuket Marina 出发。开船时间请看门票。",
+    "lead": "建在大型漂浮平台上的俱乐部，带泳池，停在普吉岛附近的海上。坐接驳船过去，船费含在票里。",
+    "facts": [
+     [
+      "交通",
+      "旺季从芭东码头（Patong Pier）坐接驳船，淡季从 Royal Phuket Marina 出发"
+     ],
+     [
+      "年龄",
+      "上午票可以带孩子，派对一般 20+"
+     ],
+     [
+      "着装",
+      "休闲得体，不能穿印广告的背心和运动装"
+     ],
+     [
+      "入场",
+      "看票种：接驳船、泳池、毛巾和一杯迎宾饮料"
+     ],
+     [
+      "下雨怎么办",
+      "小雨照常，遇到风暴则改期"
+     ]
+    ],
+    "ask": [
+     [
+      "可以不坐接驳船自己去吗？",
+      "俱乐部在海上，所有人都坐它的船过去。"
+     ],
+     [
+      "After Party 在哪里？",
+      "常在 Bangla Road 的 <a href=\"/venues/boa-club\">BOA Club</a>，离芭东码头不远。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "lava",
+  "name": "LAVA Restobar & More",
+  "match": "LAVA",
+  "area": "Банг Тао",
+  "address": "277/1 Srisoonthorn Road, Choeng Thale, Phuket 83110",
+  "site": "https://lava-phuket.com/en",
+  "type": "MusicVenue",
+  "sources": [
+   [
+    "LAVA",
+    "https://lava-phuket.com/en"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "LAVA Restobar Phuket: афиша концертов 2027, адрес",
+    "desc": "Концерты в LAVA Restobar & More в Банг Тао: даты, артисты и цены. Часы, адрес и что здесь есть, кроме сцены.",
+    "short": "Ресторан-бар с садом и сценой в Банг Тао, открыт 17:00–00:00. Концерты здесь камерные: до артиста рукой подать.",
+    "lead": "Ресторан-бар с садом, открытым кинотеатром и сценой. Зимой здесь играют русскоязычные рэперы и поп-артисты.",
+    "facts": [
+     [
+      "Часы",
+      "17:00–00:00"
+     ],
+     [
+      "Еда",
+      "блюда на огне, морепродукты, стейки; есть детское меню"
+     ],
+     [
+      "Билеты",
+      "на концерты отдельные билеты, столы бронируют на сайте"
+     ],
+     [
+      "Телефон",
+      "+66 98 062 4000"
+     ]
+    ],
+    "ask": [
+     [
+      "Можно прийти просто поужинать?",
+      "Да, в обычные дни это ресторан. В день концерта лучше позвонить заранее."
+     ],
+     [
+      "Можно с детьми?",
+      "В ресторане есть детское меню и аниматор. У концертов свой возраст, смотри страницу события."
+     ]
+    ]
+   },
+   "en": {
+    "title": "LAVA Restobar Phuket: concerts 2027 and address",
+    "desc": "Concerts at LAVA Restobar & More in Bang Tao: dates, artists and prices. Hours, address and what else is there.",
+    "short": "Restobar with a garden and a stage in Bang Tao, open 17:00–00:00. Concerts here are small, so you are close to the artist.",
+    "lead": "A restobar with a garden, open-air cinema and a stage. In winter it hosts Russian-speaking rap and pop artists.",
+    "facts": [
+     [
+      "Hours",
+      "17:00–00:00"
+     ],
+     [
+      "Food",
+      "open-fire dishes, seafood and steaks; kids’ menu available"
+     ],
+     [
+      "Tickets",
+      "concerts are ticketed separately, tables are booked on the website"
+     ],
+     [
+      "Phone",
+      "+66 98 062 4000"
+     ]
+    ],
+    "ask": [
+     [
+      "Can I just come for dinner?",
+      "Yes, on regular days it is a restaurant. On concert days call ahead."
+     ],
+     [
+      "Is it good for kids?",
+      "The restaurant has a kids’ menu and an animator. Concerts have their own age limits, see the event page."
+     ]
+    ]
+   },
+   "de": {
+    "title": "LAVA Restobar Phuket: Konzerte 2027 und Adresse",
+    "desc": "Konzerte im LAVA Restobar & More in Bang Tao: Termine, Künstler und Preise. Öffnungszeiten, Adresse und was es sonst noch gibt.",
+    "short": "Restaurant und Bar mit Garten und Bühne in Bang Tao, geöffnet 17:00–00:00 Uhr. Die Konzerte sind klein, du bist ganz nah am Künstler.",
+    "lead": "Restaurant und Bar mit Garten, Open-Air-Kino und Bühne. Im Winter treten hier russischsprachige Rapper und Popkünstler auf.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "17:00–00:00"
+     ],
+     [
+      "Essen",
+      "Gerichte vom offenen Feuer, Meeresfrüchte und Steaks; Kindermenü vorhanden"
+     ],
+     [
+      "Tickets",
+      "für Konzerte brauchst du ein extra Ticket, Tische reservierst du auf der Website"
+     ],
+     [
+      "Telefon",
+      "+66 98 062 4000"
+     ]
+    ],
+    "ask": [
+     [
+      "Kann ich einfach zum Abendessen kommen?",
+      "Ja, an normalen Tagen ist es ein Restaurant. An Konzerttagen ruf besser vorher an."
+     ],
+     [
+      "Kann ich mit Kindern kommen?",
+      "Das Restaurant hat ein Kindermenü und Kinderanimation. Für Konzerte gilt ein eigenes Mindestalter, schau auf die Seite des Events."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "LAVA Restobar 普吉岛：2027 演唱会和地址",
+    "desc": "邦涛 LAVA Restobar & More 的演唱会：日期、艺人和价格。营业时间、地址，以及除了舞台还有什么。",
+    "short": "邦涛的餐吧，有花园和舞台，营业时间 17:00–00:00。演唱会规模小，离艺人很近。",
+    "lead": "带花园、露天影院和舞台的餐吧。冬天有俄语说唱歌手和流行歌手来演出。",
+    "facts": [
+     [
+      "开放时间",
+      "17:00–00:00"
+     ],
+     [
+      "餐饮",
+      "明火烹制的菜、海鲜和牛排；有儿童菜单"
+     ],
+     [
+      "门票",
+      "演唱会单独售票，桌位在官网预订"
+     ],
+     [
+      "电话",
+      "+66 98 062 4000"
+     ]
+    ],
+    "ask": [
+     [
+      "可以只去吃晚饭吗？",
+      "可以，平时就是餐厅。有演唱会的日子最好先打电话。"
+     ],
+     [
+      "适合带孩子去吗？",
+      "餐厅有儿童菜单，还有专人带孩子玩。演唱会各有年龄规定，请看活动页面。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "flyo",
+  "name": "FLYO Rooftop Beach Club",
+  "match": "FLYO",
+  "area": "Патонг",
+  "address": "Beyond Patong, 8 Sawatdirak Road, Patong, Phuket 83150",
+  "site": "https://flyophuket.com/",
+  "instagram": "https://www.instagram.com/flyophuket",
+  "type": "NightClub",
+  "sources": [
+   [
+    "FLYO",
+    "https://flyophuket.com/contact-us/"
+   ],
+   [
+    "Phuket 101",
+    "https://www.phuket101.net/flyo-rooftop-beach-club-phuket/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "FLYO Rooftop Beach Club Phuket: афиша 2027, вход, часы",
+    "desc": "Вечеринки на крыше FLYO в Патонге: даты и цены. Как найти вход, часы работы, депозит и возраст.",
+    "short": "Пляжный клуб с бассейнами на крыше, 7 этаж отеля Beyond Patong. Лифт ищи у входа Black Out Patong.",
+    "lead": "Клуб с бассейнами и диджеями на крыше отеля Beyond Patong: белые стены в духе Санторини, вид на город и огненное шоу.",
+    "facts": [
+     [
+      "Часы",
+      "по гидам каждый день 12:00–04:00"
+     ],
+     [
+      "Как добраться",
+      "7 этаж, лифт у входа Black Out Patong"
+     ],
+     [
+      "Вход",
+      "в обычные дни бесплатный, за лежаки и кабаны у бассейна депозит от ฿5 800; вечеринки по билетам"
+     ],
+     [
+      "Возраст",
+      "после 20:00 младше 16 только со взрослым, алкоголь с 20"
+     ],
+     [
+      "Телефон",
+      "+66 85 879 8510"
+     ]
+    ],
+    "ask": [
+     [
+      "Нужен ли дресс-код?",
+      "Строгого нет. Вечером лучше прийти в чём-то чуть наряднее пляжного."
+     ]
+    ]
+   },
+   "en": {
+    "title": "FLYO Rooftop Beach Club Phuket: events 2027 and entry",
+    "desc": "Parties at the FLYO rooftop in Patong: dates and prices. How to find the entrance, hours, minimum spend and age limit.",
+    "short": "Beach club with pools on the 7th-floor roof of Beyond Patong. Take the lift by the Black Out Patong entrance.",
+    "lead": "A rooftop club with pools and DJs on top of the Beyond Patong hotel: white Santorini-style walls, city views and fire shows.",
+    "facts": [
+     [
+      "Hours",
+      "daily 12:00–04:00 according to guides"
+     ],
+     [
+      "Getting there",
+      "7th floor, lift by the Black Out Patong entrance"
+     ],
+     [
+      "Entry",
+      "free on regular days; poolside loungers and cabanas need a minimum spend from ฿5,800; parties are ticketed"
+     ],
+     [
+      "Age",
+      "under-16s only with a guardian after 20:00, alcohol from 20"
+     ],
+     [
+      "Phone",
+      "+66 85 879 8510"
+     ]
+    ],
+    "ask": [
+     [
+      "Is there a dress code?",
+      "No strict one. In the evening wear something a bit smarter than beachwear."
+     ]
+    ]
+   },
+   "de": {
+    "title": "FLYO Rooftop Beach Club Phuket: Events 2027 und Eintritt",
+    "desc": "Partys auf dem Rooftop FLYO in Patong: Termine und Preise. Wo der Eingang ist, Öffnungszeiten, Mindestverzehr und Mindestalter.",
+    "short": "Beach Club mit Pools auf dem Dach des Hotels Beyond Patong, 7. Etage. Nimm den Aufzug am Eingang von Black Out Patong.",
+    "lead": "Rooftop-Club mit Pools und DJs auf dem Hotel Beyond Patong: weiße Wände im Santorini-Stil, Blick auf die Stadt und Feuershows.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "laut Guides täglich 12:00–04:00 Uhr"
+     ],
+     [
+      "Anfahrt",
+      "7. Etage, Aufzug am Eingang von Black Out Patong"
+     ],
+     [
+      "Eintritt",
+      "an normalen Tagen frei; Liegen und Cabanas am Pool mit Mindestverzehr ab ฿5.800; Partys mit Ticket"
+     ],
+     [
+      "Alter",
+      "nach 20:00 Uhr unter 16 nur mit Erwachsenen, Alkohol ab 20"
+     ],
+     [
+      "Telefon",
+      "+66 85 879 8510"
+     ]
+    ],
+    "ask": [
+     [
+      "Gibt es einen Dresscode?",
+      "Keinen strengen. Zieh abends besser etwas Schickeres als Strandkleidung an."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "FLYO Rooftop Beach Club 普吉岛：2027 派对、入场",
+    "desc": "芭东 FLYO 屋顶的派对：日期和价格。入口怎么找、营业时间、最低消费和年龄限制。",
+    "short": "Beyond Patong 酒店 7 楼屋顶的海滩俱乐部，有泳池。电梯在 Black Out Patong 入口旁。",
+    "lead": "Beyond Patong 酒店屋顶的俱乐部，有泳池和 DJ：圣托里尼风格的白墙、城市景观和火舞表演。",
+    "facts": [
+     [
+      "开放时间",
+      "据指南，每天 12:00–04:00"
+     ],
+     [
+      "交通",
+      "7 楼，电梯在 Black Out Patong 入口旁"
+     ],
+     [
+      "入场",
+      "平时免费，泳池边的躺椅和凉亭最低消费 ฿5,800 起；派对凭票入场"
+     ],
+     [
+      "年龄",
+      "20:00 后，16 岁以下要有成人陪同；满 20 岁才能喝酒"
+     ],
+     [
+      "电话",
+      "+66 85 879 8510"
+     ]
+    ],
+    "ask": [
+     [
+      "有着装要求吗？",
+      "没有严格要求。晚上穿得比沙滩装稍正式一点就好。"
+     ]
+    ]
+   }
+  }
+ },
+ {
+  "id": "tann-beach-club",
+  "name": "Tann Beach Club",
+  "match": "Tann Beach Club",
+  "area": "Карон",
+  "address": "53 Karon Road, Karon, Phuket 83100",
+  "type": "NightClub",
+  "sources": [
+   [
+    "Phuket Insider",
+    "https://phuket-insider.com/en/places/tann-terrace-phuket-beach-club"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Tann Beach Club Phuket: вечеринки 2027, адрес на Кароне",
+    "desc": "Вечеринки «Все наши» и другие события в Tann Beach Club на Кароне: даты и цены. Адрес, вход и что здесь есть.",
+    "short": "Пляжный клуб с панорамным бассейном на Кароне, его ещё называют Tann Terrace. По четвергам здесь вечеринки «Все наши».",
+    "lead": "Пляжный клуб и ресторан на Кароне с панорамным бассейном, лежаками и диджеями. Зимой по четвергам тут собирается русскоязычная вечеринка «Все наши».",
+    "facts": [
+     [
+      "Часы",
+      "гиды пишут разное, чаще 11:00–23:00; проверь перед поездкой"
+     ],
+     [
+      "Вход",
+      "можно без брони, в часы пик бывает депозит; вечеринки по билетам"
+     ],
+     [
+      "Еда",
+      "средиземноморская кухня, есть вегетарианское"
+     ]
+    ],
+    "ask": []
+   },
+   "en": {
+    "title": "Tann Beach Club Phuket: parties 2027, Karon address",
+    "desc": "“Vse Nashi” parties and other events at Tann Beach Club in Karon: dates and prices. Address, entry and what to expect.",
+    "short": "Beach club with an infinity pool in Karon, also known as Tann Terrace. The Russian-speaking “Vse Nashi” parties are here on Thursdays.",
+    "lead": "A beach club and restaurant in Karon with an infinity pool, daybeds and DJs. On winter Thursdays it hosts the Russian-speaking party “Vse Nashi”.",
+    "facts": [
+     [
+      "Hours",
+      "guides disagree, mostly 11:00–23:00; check before you go"
+     ],
+     [
+      "Entry",
+      "walk-ins welcome, a minimum spend may apply at busy times; parties are ticketed"
+     ],
+     [
+      "Food",
+      "Mediterranean menu with vegetarian options"
+     ]
+    ],
+    "ask": []
+   },
+   "de": {
+    "title": "Tann Beach Club Phuket: Partys 2027, Adresse in Karon",
+    "desc": "„Vse Nashi“-Partys und andere Events im Tann Beach Club in Karon: Termine und Preise. Adresse, Eintritt und was dich erwartet.",
+    "short": "Beach Club mit Infinity-Pool in Karon, auch Tann Terrace genannt. Donnerstags laufen hier die russischsprachigen Partys „Vse Nashi“.",
+    "lead": "Beach Club und Restaurant in Karon mit Infinity-Pool, Liegen und DJs. Im Winter steigt hier donnerstags die russischsprachige Party „Vse Nashi“.",
+    "facts": [
+     [
+      "Öffnungszeiten",
+      "die Angaben der Guides gehen auseinander, meist 11:00–23:00 Uhr; prüf sie vor der Fahrt"
+     ],
+     [
+      "Eintritt",
+      "auch ohne Reservierung, zu Stoßzeiten manchmal Mindestverzehr; Partys mit Ticket"
+     ],
+     [
+      "Essen",
+      "mediterrane Küche, auch vegetarische Gerichte"
+     ]
+    ],
+    "ask": []
+   },
+   "zh": {
+    "title": "Tann Beach Club 普吉岛：2027 派对和卡伦地址",
+    "desc": "卡伦 Tann Beach Club 的“Vse Nashi”派对和其他活动：日期和价格。地址、入场和场地介绍。",
+    "short": "卡伦的海滩俱乐部，有无边泳池，也叫 Tann Terrace。每周四有俄语派对“Vse Nashi”。",
+    "lead": "卡伦的海滩俱乐部和餐厅，有无边泳池、躺椅和 DJ。冬季每周四举办俄语派对“Vse Nashi”。",
+    "facts": [
+     [
+      "开放时间",
+      "各家指南说法不一，多为 11:00–23:00；去之前先确认"
+     ],
+     [
+      "入场",
+      "不预订也能去，高峰时段可能有最低消费；派对凭票入场"
+     ],
+     [
+      "餐饮",
+      "地中海菜，有素食可选"
+     ]
+    ],
+    "ask": []
+   }
+  }
+ },
+ {
+  "id": "selina-rawai",
+  "name": "Selina Serenity Rawai",
+  "match": "Selina",
+  "area": "Раваи",
+  "address": "14/15 Moo 5, Viset Road, Rawai, Phuket 83130",
+  "site": "https://www.selinahotels.com/phuket/",
+  "type": "EventVenue",
+  "sources": [
+   [
+    "Selina",
+    "https://www.selinahotels.com/phuket/events/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Selina Serenity Rawai: события на пляже Раваи, расписание",
+    "desc": "Что проходит в Selina на Раваи: кино на пляже, крафт-маркет, акройога, диджеи у бассейна. Расписание по дням, адрес и вход.",
+    "short": "Отель у моря в Раваи, где каждую неделю открытые события: кино на пляже, крафт-маркет, акройога и диджеи у бассейна.",
+    "lead": "Отель на берегу в Раваи с бассейном и рестораном. Почти каждый день тут что-то происходит, и приходить можно, даже если ты живёшь в другом месте.",
+    "facts": [
+     [
+      "Вход",
+      "большинство событий бесплатные, тренировки и мастер-классы платные"
+     ],
+     [
+      "Телефон",
+      "+66 99 701 7033"
+     ]
+    ],
+    "ask": []
+   },
+   "en": {
+    "title": "Selina Serenity Rawai: beach events and weekly schedule",
+    "desc": "What’s on at Selina in Rawai: beach movie nights, craft market, acro yoga, poolside DJs. Weekly schedule, address and entry.",
+    "short": "Seafront hotel in Rawai with open events every week: beach movie nights, a craft market, acro yoga and poolside DJs.",
+    "lead": "A seafront hotel in Rawai with a pool and restaurant. Something is on almost every day, and most events are open even if you are not staying there.",
+    "facts": [
+     [
+      "Entry",
+      "most events are free; classes and workshops are paid"
+     ],
+     [
+      "Phone",
+      "+66 99 701 7033"
+     ]
+    ],
+    "ask": []
+   },
+   "de": {
+    "title": "Selina Serenity Rawai: Strand-Events und Wochenprogramm",
+    "desc": "Was im Selina in Rawai läuft: Kino am Strand, Kunsthandwerksmarkt, Acro-Yoga, DJs am Pool. Wochenprogramm, Adresse und Eintritt.",
+    "short": "Hotel am Meer in Rawai mit offenen Events jede Woche: Kino am Strand, Kunsthandwerksmarkt, Acro-Yoga und DJs am Pool.",
+    "lead": "Hotel am Meer in Rawai mit Pool und Restaurant. Fast jeden Tag ist etwas los, und die meisten Events sind auch für dich offen, wenn du woanders wohnst.",
+    "facts": [
+     [
+      "Eintritt",
+      "die meisten Events sind kostenlos, Kurse und Workshops kosten etwas"
+     ],
+     [
+      "Telefon",
+      "+66 99 701 7033"
+     ]
+    ],
+    "ask": []
+   },
+   "zh": {
+    "title": "Selina Serenity Rawai：拉威海滩活动和每周安排",
+    "desc": "拉威 Selina 有什么活动：海滩电影、手工市集、双人杂技瑜伽、泳池边 DJ。每周安排、地址和入场。",
+    "short": "拉威的海边酒店，每周都有对外开放的活动：海滩电影、手工市集、双人杂技瑜伽（AcroYoga）和泳池边 DJ。",
+    "lead": "拉威海边的酒店，有泳池和餐厅。几乎每天都有活动，大多数不住店也能参加。",
+    "facts": [
+     [
+      "入场",
+      "大多数活动免费，健身课和工作坊收费"
+     ],
+     [
+      "电话",
+      "+66 99 701 7033"
+     ]
+    ],
+    "ask": []
+   }
+  }
+ },
+ {
+  "id": "royal-phuket-city",
+  "name": "Royal Phuket City Hotel",
+  "match": "Royal Phuket City Hotel",
+  "area": "Пхукет-таун",
+  "address": "154 Phang-Nga Road, Talat Yai, Phuket 83000",
+  "site": "https://www.royalphuketcity.com/",
+  "type": "EventVenue",
+  "sources": [
+   [
+    "Royal Phuket City",
+    "https://www.royalphuketcity.com/"
+   ]
+  ],
+  "checked": "2027-01-03",
+  "text": {
+   "ru": {
+    "title": "Royal Phuket City Hotel: стендап и концерты 2027",
+    "desc": "Стендап и концерты на русском в Royal Phuket City Hotel: даты, артисты и цены. Адрес в Пхукет-тауне, парковка и где поужинать.",
+    "short": "Отель в Пхукет-тауне с большим залом, здесь проходит русский стендап. Парковка на 350 мест, до Старого города несколько минут.",
+    "lead": "Городской отель с большим залом. Сюда привозят русский стендап и семейные концерты.",
+    "facts": [
+     [
+      "Размер",
+      "большой зал вмещает до 2 300 человек, на концертах мест меньше"
+     ],
+     [
+      "Как добраться",
+      "парковка на 350 машин, крытая и открытая"
+     ],
+     [
+      "Еда",
+      "китайский ресторан Yan Long 11:00–22:00 и бар TWIST на 19 этаже 17:00–00:00"
+     ],
+     [
+      "Билеты",
+      "продают организаторы, ссылка есть на странице события"
+     ]
+    ],
+    "ask": [
+     [
+      "Куда сходить до или после шоу?",
+      "До Старого города несколько минут на машине. По воскресеньям там рынок <a href=\"/events/lard-yai\">Lard Yai</a>."
+     ]
+    ]
+   },
+   "en": {
+    "title": "Royal Phuket City Hotel: stand-up and concerts 2027",
+    "desc": "Russian-language stand-up and concerts at Royal Phuket City Hotel: dates, artists and prices. Address in Phuket Town, parking and dinner.",
+    "short": "Phuket Town hotel with a large ballroom that hosts Russian stand-up. 350 parking spaces, a few minutes from the Old Town.",
+    "lead": "A city hotel with a large ballroom. It hosts Russian stand-up and family concerts.",
+    "facts": [
+     [
+      "Size",
+      "the grand ballroom holds up to 2,300, shows use fewer seats"
+     ],
+     [
+      "Getting there",
+      "350 parking spaces, indoor and outdoor"
+     ],
+     [
+      "Food",
+      "Yan Long Chinese restaurant 11:00–22:00 and the 19th-floor TWIST bar 17:00–00:00"
+     ],
+     [
+      "Tickets",
+      "sold by the organisers, link on the event page"
+     ]
+    ],
+    "ask": [
+     [
+      "Where to go before or after the show?",
+      "The Old Town is a few minutes away by car. On Sundays it hosts the <a href=\"/events/lard-yai\">Lard Yai market</a>."
+     ]
+    ]
+   },
+   "de": {
+    "title": "Royal Phuket City Hotel: Stand-up und Konzerte 2027",
+    "desc": "Stand-up und Konzerte auf Russisch im Royal Phuket City Hotel: Termine, Künstler und Preise. Adresse in Phuket Town, Parken und Abendessen.",
+    "short": "Hotel in Phuket Town mit großem Saal, hier läuft russisches Stand-up. 350 Parkplätze, wenige Minuten bis zur Old Town.",
+    "lead": "Stadthotel mit großem Saal. Hier gibt es russisches Stand-up und Familienkonzerte.",
+    "facts": [
+     [
+      "Größe",
+      "der große Saal fasst bis zu 2.300 Personen, bei Shows gibt es weniger Plätze"
+     ],
+     [
+      "Anfahrt",
+      "350 Parkplätze, überdacht und im Freien"
+     ],
+     [
+      "Essen",
+      "chinesisches Restaurant Yan Long 11:00–22:00 Uhr und Bar TWIST in der 19. Etage 17:00–00:00 Uhr"
+     ],
+     [
+      "Tickets",
+      "Verkauf durch die Veranstalter, Link auf der Seite des Events"
+     ]
+    ],
+    "ask": [
+     [
+      "Wohin vor oder nach der Show?",
+      "Mit dem Auto sind es nur wenige Minuten bis zur Old Town. Sonntags ist dort der <a href=\"/events/lard-yai\">Markt Lard Yai</a>."
+     ]
+    ]
+   },
+   "zh": {
+    "title": "Royal Phuket City Hotel：2027 脱口秀和演唱会",
+    "desc": "Royal Phuket City Hotel 的俄语脱口秀和演唱会：日期、艺人和价格。普吉镇的地址、停车和用餐。",
+    "short": "普吉镇的酒店，有大型宴会厅，举办俄语脱口秀。有 350 个车位，离普吉老城几分钟路程。",
+    "lead": "市区酒店，有大型宴会厅，举办俄语脱口秀和亲子演唱会。",
+    "facts": [
+     [
+      "规模",
+      "大宴会厅最多容纳 2,300 人，演出时座位会少一些"
+     ],
+     [
+      "交通",
+      "350 个车位，室内和露天都有"
+     ],
+     [
+      "餐饮",
+      "中餐厅 Yan Long 11:00–22:00，19 楼的 TWIST 酒吧 17:00–00:00"
+     ],
+     [
+      "门票",
+      "由主办方售票，活动页面有链接"
+     ]
+    ],
+    "ask": [
+     [
+      "演出前后可以去哪儿？",
+      "开车到普吉老城只要几分钟。周日那里有 <a href=\"/events/lard-yai\">Lard Yai 夜市</a>。"
+     ]
+    ]
+   }
+  }
+ }
+]

@@ -193,7 +193,7 @@ const source = (b, ua) => {
 };
 async function hit(req, body, env) {
   const ua = req.headers.get('user-agent') || '', ip = req.headers.get('cf-connecting-ip') || '', done = new Response(null, { status: 204 });
-  if (!sites(env).includes(req.headers.get('origin')) || !ua || BOTS.test(ua) || !/^\/(?:[a-z0-9-]{1,20}|events\/[a-z0-9-]{1,90})?$/.test(body.p)) return done;
+  if (!sites(env).includes(req.headers.get('origin')) || !ua || BOTS.test(ua) || !/^\/(?:[a-z0-9-]{1,20}|events\/[a-z0-9-]{1,90}|venues\/[a-z0-9-]{1,40})?$/.test(body.p)) return done;
   if (env.HITS && !(await env.HITS.limit({ key: ip })).success) return done;
   const day = today(), id = (await mac(env, `visit.${day}.${ip.includes(':') ? ip.split(':').slice(0, 4).join(':') : ip}.${ua}`)).slice(0, 16);
   const v = await env.DB.prepare('INSERT INTO visitors (day, id, n) VALUES (?, ?, 1) ON CONFLICT (day, id) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n').bind(day, id, HITS_A_DAY).first();

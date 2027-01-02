@@ -1,0 +1,974 @@
+{
+ "lard-yai": {
+  "ru": [
+   "Пешеходной становится Thalang Road, около 360 метров, и часть Phang Nga Road. Попробуй местное: а-понг (хрустящие кокосовые блинчики), о-эу (лёд с желе) и лоба (жареные потрошки). Лучше прийти к закату, потом становится тесно.",
+   "На Thalang Road и Soi Romanee парковаться нельзя. Удобная парковка у храма Ват Монгкол Нимит на Dibuk Road: до рынка три минуты пешком, но места заканчиваются к 17:00."
+  ],
+  "en": [
+   "Thalang Road, about 360 metres of it, and part of Phang Nga Road become pedestrian. Try the local specialities: a-pong (crisp coconut pancakes), o-eaw (shaved ice with jelly) and loba (fried offal). Come around sunset, later it gets packed.",
+   "You cannot park on Thalang Road or Soi Romanee. The handy car park is at Wat Mongkol Nimit on Dibuk Road: three minutes’ walk, but it fills up by 17:00."
+  ],
+  "de": [
+   "Zur Fußgängerzone werden etwa 360 Meter der Thalang Road und ein Teil der Phang Nga Road. Probier die lokalen Spezialitäten: A-pong (knusprige Kokospfannkuchen), O-eaw (geraspeltes Eis mit Gelee) und Loba (frittierte Innereien). Komm am besten zum Sonnenuntergang, später wird es voll.",
+   "Auf der Thalang Road und der Soi Romanee darfst du nicht parken. Praktisch ist der Parkplatz am Tempel Wat Mongkol Nimit an der Dibuk Road: drei Minuten zu Fuß bis zum Markt, aber gegen 17:00 Uhr ist er voll."
+  ],
+  "zh": [
+   "Thalang Road（约 360 米）和 Phang Nga Road 的一段会变成步行街。尝尝当地小吃：a-pong（椰香脆饼）、o-eaw（果冻刨冰）和 loba（炸卤内脏）。最好日落前后到，再晚就很挤。",
+   "Thalang Road 和 Soi Romanee 不能停车。Dibuk Road 上的 Wat Mongkol Nimit 寺有停车场，很方便：走到夜市三分钟，但到 17:00 就停满了。"
+  ]
+ },
+ "naka-market": {
+  "ru": [
+   "Здесь едят за общими столами: морепродукты на гриле, супы, десерты. На нескольких сценах играют живую музыку, с этого рынка начинала гитаристка Nene Royal. Одежды много, но это часто реплики брендов.",
+   "Рынок стоит на Wirat Hong Yok Road, чуть в стороне от Пхукет-тауна. Бери наличные мелкими купюрами. Часть рядов под крышей, так что небольшой дождь не помеха."
+  ],
+  "en": [
+   "People eat at shared tables: grilled seafood, soups, desserts. There is live music on several stages, and guitarist Nene Royal started out here. There are lots of clothes, though many are brand replicas.",
+   "The market is on Wirat Hong Yok Road, just outside Phuket Town. Bring cash in small notes. Some rows are covered, so light rain is not a problem."
+  ],
+  "de": [
+   "Gegessen wird an gemeinsamen Tischen: gegrillte Meeresfrüchte, Suppen, Desserts. Auf mehreren Bühnen gibt es Livemusik, auf diesem Markt hat die Gitarristin Nene Royal angefangen. Es gibt viel Kleidung, aber oft sind es Markenkopien.",
+   "Der Markt liegt an der Wirat Hong Yok Road, etwas außerhalb von Phuket Town. Nimm Bargeld in kleinen Scheinen mit. Ein Teil der Stände ist überdacht, leichter Regen ist also kein Problem."
+  ],
+  "zh": [
+   "大家坐在公共长桌旁吃：烤海鲜、汤、甜品。几个舞台有现场音乐，吉他手 Nene Royal 就是从这里起步的。卖衣服的很多，但不少是仿牌货。",
+   "夜市在 Wirat Hong Yok Road，就在普吉镇边上。带些小面额现金。部分摊位有顶棚，下小雨也没关系。"
+  ]
+ },
+ "indy-market": {
+  "ru": [
+   "Это первый ночной рынок Пхукета, сейчас он небольшой и спокойный. Продают в основном своё: украшения, футболки, рисунки. Рядом торговый центр Limelight с фуд-кортом, там можно переждать дождь.",
+   "В феврале перед Limelight ставят <a href=\"/lantern-festival\">китайские фонари</a>, их удобно посмотреть заодно."
+  ],
+  "en": [
+   "This was Phuket’s first night market; today it is small and relaxed. Most sellers bring their own work: jewellery, T-shirts, prints. The Limelight mall with a food court is next door, handy if it rains.",
+   "In February <a href=\"/lantern-festival\">Chinese lanterns</a> go up in front of Limelight, so you can see both at once."
+  ],
+  "de": [
+   "Das war der erste Nachtmarkt auf Phuket, heute ist er klein und entspannt. Die meisten verkaufen Selbstgemachtes: Schmuck, T-Shirts, Bilder. Nebenan ist das Einkaufszentrum Limelight mit Foodcourt, praktisch bei Regen.",
+   "Im Februar stehen vor dem Limelight <a href=\"/lantern-festival\">chinesische Laternen</a>, so kannst du dir beides zusammen ansehen."
+  ],
+  "zh": [
+   "这是普吉岛第一个夜市，现在规模不大，逛起来很轻松。摊主多卖自己的作品：首饰、T 恤、画。旁边的 Limelight 商场有美食广场，下雨可以进去躲一躲。",
+   "2月 Limelight 门前会摆出<a href=\"/lantern-festival\">中式灯笼</a>，可以顺便看看。"
+  ]
+ },
+ "chillva-market": {
+  "ru": [
+   "Что съесть: морепродукты на гриле, жареную курицу, шашлычки сате по ฿20–40, пад-тай за ฿60–80, манго с клейким рисом. Бары на крышах контейнеров в пятницу заполняются быстро. Тише всего в дальнем углу, в «ретро-зоне» со столиками.",
+   "Перекрёсток у входа вечером стоит в пробке, на байке проще."
+  ],
+  "en": [
+   "What to eat: grilled seafood, fried chicken, satay at ฿20–40 a stick, pad thai for ฿60–80, mango sticky rice. The container rooftop bars fill up fast on Fridays. The quietest spot is the “retro area” with tables at the back.",
+   "The junction by the entrance jams up in the evening, so a scooter is easier."
+  ],
+  "de": [
+   "Was du essen kannst: gegrillte Meeresfrüchte, frittiertes Hähnchen, Satay-Spieße für ฿20–40, Pad Thai für ฿60–80, Mango mit Klebreis. Die Bars auf den Containerdächern sind freitags schnell voll. Am ruhigsten ist es ganz hinten in der „Retro-Zone“ mit Tischen.",
+   "An der Kreuzung am Eingang ist abends Stau, mit dem Roller geht es leichter."
+  ],
+  "zh": [
+   "吃什么：烤海鲜、炸鸡、沙爹串（一串 ฿20–40）、泰式炒河粉（฿60–80）、芒果糯米饭。集装箱屋顶酒吧周五很快坐满。最安静的是最里面的“复古区”，有桌子可坐。",
+   "入口旁的路口晚上会堵车，骑摩托车更方便。"
+  ]
+ },
+ "boat-avenue-friday-market": {
+  "ru": [
+   "Местные зовут его Fun Friday: на один вечер парковка превращается в рынок с общими столами. Вокруг десятки ресторанов, через дорогу Porto de Phuket. Приезжай к 17:00 или ставь машину у Porto de Phuket: рядом с рынком мест не хватает."
+  ],
+  "en": [
+   "Locals call it Fun Friday: for one evening the car park turns into a market with shared tables. Dozens of restaurants surround it and Porto de Phuket is across the road. Arrive by 17:00 or park at Porto de Phuket, because spaces near the market run out."
+  ],
+  "de": [
+   "Die Einheimischen nennen ihn Fun Friday: Für einen Abend wird der Parkplatz zum Markt mit gemeinsamen Tischen. Ringsum gibt es Dutzende Restaurants, gegenüber liegt Porto de Phuket. Komm bis 17:00 Uhr oder park bei Porto de Phuket, denn direkt am Markt reichen die Plätze nicht."
+  ],
+  "zh": [
+   "当地人叫它 Fun Friday：停车场在这一晚变成夜市，大家拼桌吃饭。周围有几十家餐厅，马路对面是 Porto de Phuket。17:00 前到，或者把车停在 Porto de Phuket，夜市旁边的车位不够用。"
+  ]
+ },
+ "mars-market-chalong": {
+  "ru": [
+   "По-тайски рынок называется Talad Dao Angkhan, и главный вечер у него вторник. В понедельник часть прилавков закрыта. Еда в основном тайская: морепродукты, хрустящая свинина, сладости. Парковка есть, в том же комплексе супермаркет Villa Market."
+  ],
+  "en": [
+   "In Thai the market is called Talad Dao Angkhan and Tuesday is its main night. On Mondays some stalls stay closed. The food is mostly Thai: seafood, crispy pork, sweets. There is parking, and a Villa Market supermarket in the same complex."
+  ],
+  "de": [
+   "Auf Thai heißt der Markt Talad Dao Angkhan, und sein Hauptabend ist der Dienstag. Montags bleibt ein Teil der Stände geschlossen. Das Essen ist vor allem thailändisch: Meeresfrüchte, knuspriges Schweinefleisch, Süßes. Es gibt Parkplätze und im selben Komplex den Supermarkt Villa Market."
+  ],
+  "zh": [
+   "夜市的泰语名是 Talad Dao Angkhan，周二晚上最热闹。周一有些摊位不开。吃的以泰国菜为主：海鲜、脆皮猪肉、甜品。有停车场，同一商区里还有 Villa Market 超市。"
+  ]
+ },
+ "kata-walking-street": {
+  "ru": [
+   "Обойти всё можно минут за пятнадцать. В центре стоят большие общие столы, есть пара рядов с сувенирами. Больше всего людей с 18:00 до 20:00, дешевле, чем в ресторанах у пляжа. Платят в основном наличными."
+  ],
+  "en": [
+   "You can walk the whole place in about fifteen minutes. There are big shared tables in the middle and a couple of souvenir rows. It is busiest from 18:00 to 20:00 and cheaper than the beach road restaurants. Payment is mostly cash."
+  ],
+  "de": [
+   "In etwa fünfzehn Minuten bist du einmal durch. In der Mitte stehen große gemeinsame Tische, dazu gibt es ein paar Reihen mit Souvenirs. Am vollsten ist es von 18:00 bis 20:00 Uhr, und es ist günstiger als in den Restaurants am Strand. Bezahlt wird meist bar."
+  ],
+  "zh": [
+   "十五分钟左右就能逛完。中间是几张大长桌，还有两三排纪念品摊。18:00–20:00 人最多，价格比海滩边的餐厅便宜。付款以现金为主。"
+  ]
+ },
+ "otop-market-patong": {
+  "ru": [
+   "Рынок на Rat-U-Thit Road, напротив Hard Rock Cafe. Фуд-корт спрятан за рядами с сувенирами: тайская уличная еда и немного европейской. Позже вечером оживают маленькие бары внутри, в некоторых есть бильярд."
+  ],
+  "en": [
+   "The market is on Rat-U-Thit Road, opposite the Hard Rock Cafe. The food court hides behind the souvenir rows: Thai street food plus some Western dishes. Later in the evening the small bars inside come alive, and some have pool tables."
+  ],
+  "de": [
+   "Der Markt liegt an der Rat-U-Thit Road, gegenüber vom Hard Rock Cafe. Der Foodcourt versteckt sich hinter den Souvenirständen: thailändisches Streetfood und ein paar westliche Gerichte. Später am Abend füllen sich die kleinen Bars im Inneren, einige haben Billardtische."
+  ],
+  "zh": [
+   "夜市在 Rat-U-Thit Road，Hard Rock Cafe 对面。美食区藏在纪念品摊后面：泰国街头小吃，也有一些西餐。晚一点，里面的小酒吧会热闹起来，有的还有台球桌。"
+  ]
+ },
+ "phuket-circus": {
+  "ru": [
+   "Шоу идёт час без антракта, арена круглая, видно со всех сторон. Приезжай за 20–30 минут. На сайте билеты перестают продавать за 3 часа до начала.",
+   "Дети ростом до 90 см проходят бесплатно без места, от 90 до 130 см нужен детский билет. В программе огонь, громкие моторы и яркие вспышки, с малышами это стоит учесть. Бронь: +66 62 661 5661."
+  ],
+  "en": [
+   "The show runs for an hour without a break in a round arena, so you can see from every side. Arrive 20–30 minutes early. Online sales close 3 hours before the show.",
+   "Children under 90 cm get in free without a seat, and those 90–130 cm need a child ticket. Expect fire, loud engines and flashing lights, worth knowing if you bring little ones. Bookings: +66 62 661 5661."
+  ],
+  "de": [
+   "Die Show dauert eine Stunde ohne Pause. Die Arena ist rund, du siehst von überall gut. Sei 20–30 Minuten vorher da. Online endet der Verkauf 3 Stunden vor Beginn.",
+   "Kinder unter 90 cm kommen ohne eigenen Sitzplatz kostenlos rein, von 90 bis 130 cm brauchen sie ein Kinderticket. Es gibt Feuer, laute Motoren und grelle Lichtblitze, das solltest du mit kleinen Kindern bedenken. Reservierung: +66 62 661 5661."
+  ],
+  "zh": [
+   "演出一小时，没有中场休息。场馆是圆形的，从哪个方向都看得清。提前 20–30 分钟到。官网在开演前 3 小时停止售票。",
+   "身高 90 厘米以下的孩子免费，不占座；90–130 厘米要买儿童票。演出有火焰、很响的引擎声和强烈闪光，带小孩要考虑这一点。预订：+66 62 661 5661。"
+  ]
+ },
+ "fantasea": {
+  "ru": [
+   "Билет на шоу включает вход в парк. До представления можно поужинать в большом зале со шведским столом или погулять по торговой улице. Есть трансфер из отелей, его заказывают вместе с билетом. Телефон: +66 76 385 111."
+  ],
+  "en": [
+   "The show ticket includes park entry. Before the show you can have dinner in the huge buffet hall or walk along the shopping street. Hotel transfers are available when you book. Phone: +66 76 385 111."
+  ],
+  "de": [
+   "Im Ticket für die Show ist der Parkeintritt enthalten. Vorher kannst du im großen Buffetsaal zu Abend essen oder durch die Einkaufsstraße bummeln. Es gibt einen Hoteltransfer, den du zusammen mit dem Ticket buchst. Telefon: +66 76 385 111."
+  ],
+  "zh": [
+   "演出票包含入园。开演前可以在超大的自助餐厅吃晚饭，或逛逛商业街。有酒店接送，订票时一起预订。电话：+66 76 385 111。"
+  ]
+ },
+ "carnival-magic": {
+  "ru": [
+   "Любой билет включает вход в парк и «Королевство огней». Парад и ужин-буфет зависят от типа билета, проверь при покупке: вернуть или обменять билет нельзя. Внутри аттракционы, игры и детская зона. Телефон: +66 76 385 555."
+  ],
+  "en": [
+   "Every ticket includes the park and the Kingdom of Lights. The parade and buffet dinner depend on the ticket type, so check before buying: tickets cannot be refunded or changed. Inside there are rides, games and a kids’ area. Phone: +66 76 385 555."
+  ],
+  "de": [
+   "Jedes Ticket enthält den Parkeintritt und das Kingdom of Lights. Parade und Abendbuffet hängen vom Tickettyp ab, prüf das vor dem Kauf: Tickets kannst du nicht zurückgeben oder umtauschen. Drinnen gibt es Fahrgeschäfte, Spiele und einen Kinderbereich. Telefon: +66 76 385 555."
+  ],
+  "zh": [
+   "所有门票都包含乐园和“光之王国”（Kingdom of Lights）。巡游和自助晚餐看票种，买之前先确认：门票不退不换。园内有游乐设施、游戏和儿童区。电话：+66 76 385 555。"
+  ]
+ },
+ "bangla-muay-thai": {
+  "ru": [
+   "Стадион позади Jungceylon, напротив рынка Banzaan. За вечер бывает от 6 до 12 боёв, сильнейшие выходят в конце. Зал крытый, но без кондиционера. На сайте билет примерно на 5 % дешевле, чем на входе."
+  ],
+  "en": [
+   "The stadium is behind Jungceylon, opposite Banzaan market. A night has between 6 and 12 bouts, with the strongest fighters last. The hall is covered but not air-conditioned. Online tickets are about 5% cheaper than at the door."
+  ],
+  "de": [
+   "Das Stadion liegt hinter dem Jungceylon, gegenüber vom Markt Banzaan. Pro Abend gibt es 6 bis 12 Kämpfe, die stärksten Kämpfer kommen zum Schluss. Die Halle ist überdacht, aber nicht klimatisiert. Online ist das Ticket etwa 5 % günstiger als am Eingang."
+  ],
+  "zh": [
+   "拳馆在 Jungceylon 商场后面，Banzaan 市场对面。一晚有 6–12 场比赛，最强的选手最后出场。有屋顶，但没有空调。网上买票比现场便宜约 5%。"
+  ]
+ },
+ "patong-muay-thai": {
+  "ru": [
+   "Здесь есть кондиционер и большие экраны, у ринга кожаные кресла, футболку дарят к каждому билету. Двери открывают за час. Сначала дерутся юниоры, к концу вечера главные пары. Самая сильная программа обычно в понедельник."
+  ],
+  "en": [
+   "It is air-conditioned, with big screens and leather recliners at ringside, and every ticket comes with a T-shirt. Doors open an hour before. Juniors fight first, the main bouts come last. Monday usually has the strongest card."
+  ],
+  "de": [
+   "Die Halle ist klimatisiert und hat große Bildschirme, am Ring stehen Ledersessel, und zu jedem Ticket gibt es ein T-Shirt. Einlass ist eine Stunde vor Beginn. Zuerst kämpfen die Junioren, am Ende kommen die Hauptkämpfe. Das stärkste Programm läuft meist montags."
+  ],
+  "zh": [
+   "有空调和大屏幕，拳台边是皮质躺椅，每张票都送一件 T 恤。提前一小时开门。先是青少年选手，最后是主赛。周一的对阵一般最强。"
+  ]
+ },
+ "sinbi-muay-thai": {
+  "ru": [
+   "Один из самых новых стадионов острова: кондиционер, экраны, на VIP местах кресла как в кинотеатре. Адрес: 86/108 Soi Saiyuan 9, Раваи."
+  ],
+  "en": [
+   "One of the island’s newest stadiums: air-conditioned, with screens and cinema-style armchairs in VIP. Address: 86/108 Soi Saiyuan 9, Rawai."
+  ],
+  "de": [
+   "Eines der neuesten Stadien der Insel: klimatisiert, mit Bildschirmen und Kinosesseln im VIP-Bereich. Adresse: 86/108 Soi Saiyuan 9, Rawai."
+  ],
+  "zh": [
+   "岛上最新的拳馆之一：有空调和屏幕，VIP 区是影院式座椅。地址：86/108 Soi Saiyuan 9，拉威。"
+  ]
+ },
+ "rawai-muay-thai": {
+  "ru": [
+   "Вечер начинается с ритуального танца Вай Кру и длится почти до полуночи. Арена простая, с трибунами по кругу, поэтому видно с любого места. Еды и напитков хватает."
+  ],
+  "en": [
+   "The evening opens with the Wai Khru ritual dance and lasts almost until midnight. It is a simple tiered arena, so the view is good from any seat. There is plenty of food and drink."
+  ],
+  "de": [
+   "Der Abend beginnt mit dem rituellen Tanz Wai Khru und dauert fast bis Mitternacht. Die Arena ist einfach, mit Tribünen rundum, du siehst also von jedem Platz gut. Essen und Getränke gibt es genug."
+  ],
+  "zh": [
+   "开场是拜师舞 Wai Khru，比赛一直打到接近午夜。场馆简单，四周是阶梯看台，坐哪儿都看得清。吃的喝的都很多。"
+  ]
+ },
+ "meladze-lotus-jan5": {
+  "ru": [
+   "Двери открывают в 19:00, концерт начинается в 20:00. Есть фан-зона у сцены, танцпол и сидячие места на трибуне, в зонах A, B и C."
+  ],
+  "en": [
+   "Doors open at 19:00 and the show starts at 20:00. There is a fan zone by the stage, a dance floor and stand seats in zones A, B and C."
+  ],
+  "de": [
+   "Einlass ist ab 19:00 Uhr, das Konzert beginnt um 20:00 Uhr. Es gibt eine Fanzone an der Bühne, eine Tanzfläche und Sitzplätze auf der Tribüne in den Zonen A, B und C."
+  ],
+  "zh": [
+   "19:00 开门，20:00 开演。舞台前有粉丝区，还有舞池，以及 A、B、C 区的看台座位。"
+  ]
+ },
+ "vanya-dmitrienko-lotus-jan6": {
+  "ru": [
+   "Двери в 18:00, начало в 19:00, закончат около 22:00. Ваня самый молодой артист, который собрал сольный концерт на большой арене «Лужников», это записано в Книге рекордов России."
+  ],
+  "en": [
+   "Doors at 18:00, start at 19:00, ends around 22:00. Vanya is the youngest artist to headline the main arena at Luzhniki in Moscow, a record listed in the Russian Book of Records."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 19:00 Uhr, Ende gegen 22:00 Uhr. Vanya ist der jüngste Künstler mit einem Solokonzert in der großen Arena des Luzhniki in Moskau. Der Rekord steht im russischen Buch der Rekorde."
+  ],
+  "zh": [
+   "18:00 开门，19:00 开演，约 22:00 结束。Vanya 是在莫斯科 Luzhniki 主场馆开个人演唱会的最年轻艺人，这项纪录已收入《俄罗斯纪录大全》。"
+  ]
+ },
+ "guf-lotus-jan7": {
+  "ru": [
+   "Двери в 18:00, концерт в 20:00. Гуф начинал в московской группе «Центр». Через два дня на этой же сцене выступает <a href=\"/events/basta-lotus-jan9\">Баста</a>, с которым у него общий альбом."
+  ],
+  "en": [
+   "Doors at 18:00, show at 20:00. Guf started out in the Moscow group Centr. Two days later <a href=\"/events/basta-lotus-jan9\">Basta</a>, with whom he has a joint album, plays the same stage."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Konzert um 20:00 Uhr. Guf begann in der Moskauer Gruppe Centr. Zwei Tage später steht <a href=\"/events/basta-lotus-jan9\">Basta</a> auf derselben Bühne, die beiden haben ein gemeinsames Album."
+  ],
+  "zh": [
+   "18:00 开门，20:00 开演。Guf 早年是莫斯科组合 Centr 的成员。两天后 <a href=\"/events/basta-lotus-jan9\">Basta</a> 在同一舞台演出，两人出过一张合作专辑。"
+  ]
+ },
+ "macan-lotus-jan8": {
+  "ru": [
+   "Начало в 19:00, закончат около 22:00. Билеты: танцпол, фан-зона, супер фан-зона и VIP столы. Цена растёт, как только заканчивается очередная партия."
+  ],
+  "en": [
+   "Starts at 19:00 and ends around 22:00. Tickets: dance floor, fan zone, super fan zone and VIP tables. The price goes up as each batch sells out."
+  ],
+  "de": [
+   "Beginn um 19:00 Uhr, Ende gegen 22:00 Uhr. Tickets: Tanzfläche, Fanzone, Super-Fanzone und VIP-Tische. Der Preis steigt, sobald ein Kontingent ausverkauft ist."
+  ],
+  "zh": [
+   "19:00 开演，约 22:00 结束。票种：舞池、粉丝区、超级粉丝区和 VIP 桌位。每批票卖完后就涨价。"
+  ]
+ },
+ "basta-lotus-jan9": {
+  "ru": [
+   "Начало в 20:00, закончат около 22:00. Сюда везут полную программу для больших залов: декорации, свет и пиротехнику. Двумя днями раньше здесь же играет <a href=\"/events/guf-lotus-jan7\">Гуф</a>, в 2026 году у них вышел общий альбом."
+  ],
+  "en": [
+   "Starts at 20:00 and ends around 22:00. This is the full arena production with stage sets, lights and pyrotechnics. <a href=\"/events/guf-lotus-jan7\">Guf</a> plays here two days earlier; the two released a joint album in 2026."
+  ],
+  "de": [
+   "Beginn um 20:00 Uhr, Ende gegen 22:00 Uhr. Du siehst die komplette Show für große Hallen mit Bühnenbild, Licht und Pyrotechnik. Zwei Tage vorher spielt hier <a href=\"/events/guf-lotus-jan7\">Guf</a>, 2026 haben die beiden ein gemeinsames Album veröffentlicht."
+  ],
+  "zh": [
+   "20:00 开演，约 22:00 结束。这次是大场馆的完整制作：布景、灯光和烟火。两天前 <a href=\"/events/guf-lotus-jan7\">Guf</a> 也在这里演出，2026 年两人出了合作专辑。"
+  ]
+ },
+ "niletto-lotus-jan10": {
+  "ru": [
+   "Двери в 18:00, начало в 19:00, закончат около 22:00. «Любимка» поднималась на первое место в Apple Music, а «Худи» стала песней года на премии «Жара» 2025 года."
+  ],
+  "en": [
+   "Doors at 18:00, start at 19:00, ends around 22:00. “Lyubimka” reached number one on Apple Music, and “Khudi” was song of the year at the 2025 Zhara awards."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 19:00 Uhr, Ende gegen 22:00 Uhr. „Lyubimka“ war auf Platz eins bei Apple Music, und „Khudi“ wurde bei den Zhara Awards 2025 Song des Jahres."
+  ],
+  "zh": [
+   "18:00 开门，19:00 开演，约 22:00 结束。《Lyubimka》拿过 Apple Music 榜首，《Khudi》是 2025 年 Zhara 颁奖礼的年度歌曲。"
+  ]
+ },
+ "skryptonite-lotus-jan11": {
+  "ru": [
+   "Двери в 18:00, начало в 20:00. Это первый концерт Скриптонита в 2027 году. Из самого известного: «Стиль», «Танцуй сама», «Притон» и «Космос»."
+  ],
+  "en": [
+   "Doors at 18:00, start at 20:00. It is Skryptonite’s first show of 2027. His best-known tracks include “Stil”, “Tantsuy sama”, “Priton” and “Kosmos”."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 20:00 Uhr. Es ist das erste Konzert von Skryptonite im Jahr 2027. Zu seinen bekanntesten Songs gehören „Stil“, „Tantsuy sama“, „Priton“ und „Kosmos“."
+  ],
+  "zh": [
+   "18:00 开门，20:00 开演。这是 Skryptonite 2027 年的第一场演唱会。代表作有《Stil》《Tantsuy sama》《Priton》和《Kosmos》。"
+  ]
+ },
+ "fight-nights-146-lotus-jan12": {
+  "ru": [
+   "Двери в 17:00, бои с 19:00. Места в партере стоят ฿3 000–10 000, отдельно продают премиум у ринга."
+  ],
+  "en": [
+   "Doors at 17:00, fights from 19:00. Floor seats cost ฿3,000–10,000, with premium ringside seats sold separately."
+  ],
+  "de": [
+   "Einlass ab 17:00 Uhr, Kämpfe ab 19:00 Uhr. Plätze im Parkett kosten ฿3.000–10.000, Premiumplätze direkt am Ring gibt es separat."
+  ],
+  "zh": [
+   "17:00 开门，19:00 开赛。内场座位 ฿3,000–10,000，拳台边的高级座位单独出售。"
+  ]
+ },
+ "ddt-lotus-jan13": {
+  "ru": [
+   "Двери в 18:00, начало в 19:00, закончат около 22:00. Можно стоять на танцполе или взять сидячее место в секторах A, B и C. Не получается в этот день? 16 января группа играет в Паттайе."
+  ],
+  "en": [
+   "Doors at 18:00, start at 19:00, ends around 22:00. Stand on the dance floor or take a seat in sectors A, B or C. Can’t make it? The band plays Pattaya on 16 January."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 19:00 Uhr, Ende gegen 22:00 Uhr. Du kannst auf der Tanzfläche stehen oder einen Sitzplatz in den Sektoren A, B und C nehmen. Passt dir der Tag nicht? Am 16. Januar spielt die Band in Pattaya."
+  ],
+  "zh": [
+   "18:00 开门，19:00 开演，约 22:00 结束。可以站舞池，也可以选 A、B、C 区的座位。这天来不了？乐队1月16日在芭提雅演出。"
+  ]
+ },
+ "poshlaya-molly-lotus-jan14": {
+  "ru": [
+   "Группу собрал в 2016 году Кирилл Бледный, играют синти-панк. Из хитов: «Любимая песня твоей сестры», «Типичная вечеринка с бассейном», «Мишка», «Контракт». Закончат около 22:00."
+  ],
+  "en": [
+   "Kirill Bledny formed the band in 2016; they play synth-punk. Hits include “Lyubimaya pesnya tvoyey sestry”, “Tipichnaya vecherinka s basseynom”, “Mishka” and “Kontrakt”. Ends around 22:00."
+  ],
+  "de": [
+   "Kirill Bledny hat die Band 2016 gegründet, sie spielt Synthie-Punk. Hits: „Lyubimaya pesnya tvoyey sestry“, „Tipichnaya vecherinka s basseynom“, „Mishka“ und „Kontrakt“. Ende gegen 22:00 Uhr."
+  ],
+  "zh": [
+   "乐队由 Kirill Bledny 在 2016 年组建，玩合成器朋克。热门歌曲有《Lyubimaya pesnya tvoyey sestry》《Tipichnaya vecherinka s basseynom》《Mishka》和《Kontrakt》。约 22:00 结束。"
+  ]
+ },
+ "komnata-kultury-lotus-jan16": {
+  "ru": [
+   "Группа из Барнаула. После песни «Поезда» её узнала вся страна, а в 2025 году она получила премию МУЗ-ТВ как прорыв года. Закончат около 23:00."
+  ],
+  "en": [
+   "The band comes from Barnaul. The song “Poezda” made them famous, and in 2025 they won the MUZ-TV award for breakthrough of the year. Ends around 23:00."
+  ],
+  "de": [
+   "Die Band kommt aus Barnaul. Der Song „Poezda“ machte sie in ganz Russland bekannt, und 2025 gewann sie den MUZ-TV Award für den Durchbruch des Jahres. Ende gegen 23:00 Uhr."
+  ],
+  "zh": [
+   "乐队来自俄罗斯的巴尔瑙尔。一首《Poezda》让他们红遍全国，2025 年获得 MUZ-TV 年度突破奖。约 23:00 结束。"
+  ]
+ },
+ "navai-lotus-jan17": {
+  "ru": [
+   "Двери в 18:00, начало в 20:00. До 2025 года Navai был половиной дуэта HammAli & Navai, теперь выступает один. Билеты: входной от €20, фан-зона €35, столы от €132."
+  ],
+  "en": [
+   "Doors at 18:00, start at 20:00. Until 2025 Navai was half of the duo HammAli & Navai; now he performs solo. Tickets: general admission from €20, fan zone €35, tables from €132."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 20:00 Uhr. Bis 2025 war Navai eine Hälfte des Duos HammAli & Navai, jetzt tritt er solo auf. Tickets: Eintritt ab 20 €, Fanzone 35 €, Tische ab 132 €."
+  ],
+  "zh": [
+   "18:00 开门，20:00 开演。2025 年之前 Navai 是二人组 HammAli & Navai 的一员，现在单飞。门票：普通票 €20 起，粉丝区 €35，桌位 €132 起。"
+  ]
+ },
+ "mr-credo-lotus-jan18": {
+  "ru": [
+   "За именем Mr. Credo стоит Александр Махонин из Екатеринбурга, он на сцене с 1993 года. Закончат около 22:00."
+  ],
+  "en": [
+   "Mr. Credo is Alexander Makhonin from Yekaterinburg, on stage since 1993. Ends around 22:00."
+  ],
+  "de": [
+   "Hinter dem Namen Mr. Credo steckt Alexander Makhonin aus Jekaterinburg. Er steht seit 1993 auf der Bühne. Ende gegen 22:00 Uhr."
+  ],
+  "zh": [
+   "Mr. Credo 本名 Alexander Makhonin，来自叶卡捷琳堡，1993 年开始登台。约 22:00 结束。"
+  ]
+ },
+ "nicole-scherzinger-lotus-jan20": {
+  "ru": [
+   "Двери в 17:00, начало в 20:00, закончат около 22:00. Вход с 16 лет. В афише обещают и песни The Pussycat Dolls: Don’t Cha, Buttons, Stickwitu и When I Grow Up."
+  ],
+  "en": [
+   "Doors at 17:00, start at 20:00, ends around 22:00. Age 16+. The billing promises The Pussycat Dolls’ hits too: Don’t Cha, Buttons, Stickwitu and When I Grow Up."
+  ],
+  "de": [
+   "Einlass ab 17:00 Uhr, Beginn um 20:00 Uhr, Ende gegen 22:00 Uhr. Ab 16 Jahren. Angekündigt sind auch Hits von The Pussycat Dolls: Don’t Cha, Buttons, Stickwitu und When I Grow Up."
+  ],
+  "zh": [
+   "17:00 开门，20:00 开演，约 22:00 结束。满 16 岁可入场。海报说还会唱 The Pussycat Dolls 的歌：《Don’t Cha》《Buttons》《Stickwitu》和《When I Grow Up》。"
+  ]
+ },
+ "xolidayboy-lotus-jan23": {
+  "ru": [
+   "Двери в 18:00, начало в 20:00, закончат около 22:00. В 2024 году артист получил премию МУЗ-ТВ как прорыв года. Можно взять столик, билеты на танцпол дорожают волнами."
+  ],
+  "en": [
+   "Doors at 18:00, start at 20:00, ends around 22:00. He won the MUZ-TV breakthrough of the year award in 2024. Tables are available, and dance floor tickets go up in waves."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 20:00 Uhr, Ende gegen 22:00 Uhr. 2024 gewann der Künstler den MUZ-TV Award für den Durchbruch des Jahres. Es gibt Tische, und Tickets für die Tanzfläche werden in Stufen teurer."
+  ],
+  "zh": [
+   "18:00 开门，20:00 开演，约 22:00 结束。2024 年他获得 MUZ-TV 年度突破奖。可以订桌位，舞池票分批涨价。"
+  ]
+ },
+ "akmal-lotus-feb5": {
+  "ru": [
+   "Двери в 18:00, начало в 19:00, закончат около 22:00. Самые известные песни: «Из-за тебя», «По полюшку», «Вдоль дорог», «Мир нам завидовал»."
+  ],
+  "en": [
+   "Doors at 18:00, start at 19:00, ends around 22:00. Best-known songs: “Iz-za tebya”, “Po polyushku”, “Vdol dorog”, “Mir nam zavidoval”."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Beginn um 19:00 Uhr, Ende gegen 22:00 Uhr. Die bekanntesten Songs: „Iz-za tebya“, „Po polyushku“, „Vdol dorog“, „Mir nam zavidoval“."
+  ],
+  "zh": [
+   "18:00 开门，19:00 开演，约 22:00 结束。最有名的歌：《Iz-za tebya》《Po polyushku》《Vdol dorog》《Mir nam zavidoval》。"
+  ]
+ },
+ "gladiators-fest-lotus-feb6": {
+  "ru": [
+   "Организаторы обещают 18 артистов и диджеев из разных стран, еду, VIP-зоны и развлечения. Полный состав пока не объявили."
+  ],
+  "en": [
+   "The organisers promise 18 artists and DJs from different countries, food, VIP areas and activities. The full line-up has not been announced yet."
+  ],
+  "de": [
+   "Die Veranstalter versprechen 18 Künstler und DJs aus verschiedenen Ländern, Essen, VIP-Bereiche und Unterhaltung. Das vollständige Line-up ist noch nicht bekannt."
+  ],
+  "zh": [
+   "主办方说会有 18 位来自不同国家的艺人和 DJ，还有美食、VIP 区和娱乐活动。完整阵容还没公布。"
+  ]
+ },
+ "anna-asti-lotus-mar8": {
+  "ru": [
+   "Двери в 18:00, шоу с 20:00 примерно до 23:00. Это её первый концерт на Пхукете. До 2021 года Анна пела в дуэте Artik & Asti, сольно начала с песни «Феникс». Столы стоят от ฿8 750, при брони вносят 10 %."
+  ],
+  "en": [
+   "Doors at 18:00, show from 20:00 until about 23:00. It is her first Phuket concert. Anna sang in the duo Artik & Asti until 2021 and went solo with “Feniks”. Tables start at ฿8,750 with a 10% deposit."
+  ],
+  "de": [
+   "Einlass ab 18:00 Uhr, Show von 20:00 bis etwa 23:00 Uhr. Es ist ihr erstes Konzert auf Phuket. Bis 2021 sang Anna im Duo Artik & Asti, ihre Solokarriere begann mit dem Song „Feniks“. Tische gibt es ab ฿8.750, bei der Reservierung zahlst du 10 % an."
+  ],
+  "zh": [
+   "18:00 开门，演出从 20:00 到约 23:00。这是她在普吉岛的第一场演唱会。2021 年之前 Anna 在二人组 Artik & Asti 演唱，单飞首曲是《Feniks》。桌位 ฿8,750 起，预订时付 10% 订金。"
+  ]
+ },
+ "viki-show-royal-jan10": {
+  "ru": [
+   "Шоу называется «Мечты для того, чтобы сбываться». Это первый большой концерт Вики на Пхукете. Места делятся на категории A, AA, AB, AC и C."
+  ],
+  "en": [
+   "The show is called “Dreams Are Meant to Come True”. It is Viki’s first big concert in Phuket. Seats are split into categories A, AA, AB, AC and C."
+  ],
+  "de": [
+   "Die Show heißt „Träume sind dazu da, wahr zu werden“. Es ist das erste große Konzert von Viki auf Phuket. Die Plätze sind in die Kategorien A, AA, AB, AC und C eingeteilt."
+  ],
+  "zh": [
+   "演出名为《梦想就该成真》。这是 Viki 在普吉岛的第一场大型演唱会。座位分为 A、AA、AB、AC 和 C 五类。"
+  ]
+ },
+ "akhmedova-royal-jan25": {
+  "ru": [
+   "Зал небольшой, хорошие места разбирают заранее. Идёт около двух часов, с 19:00 до 21:00."
+  ],
+  "en": [
+   "The hall is small and good seats go early. The show runs for about two hours, 19:00–21:00."
+  ],
+  "de": [
+   "Der Saal ist klein, gute Plätze sind früh weg. Die Show dauert etwa zwei Stunden, von 19:00 bis 21:00 Uhr."
+  ],
+  "zh": [
+   "场地不大，好位置要早订。演出约两小时，19:00–21:00。"
+  ]
+ },
+ "saburov-royal-feb7": {
+  "ru": [
+   "Формат такой: Нурлан разговаривает с людьми в зале и импровизирует. Сядешь ближе, можешь стать частью шоу."
+  ],
+  "en": [
+   "The format is improvisation: Nurlan talks to people in the audience. Sit close and you may become part of the show."
+  ],
+  "de": [
+   "Das Format: Nurlan redet mit dem Publikum und improvisiert. Wenn du weiter vorn sitzt, wirst du vielleicht Teil der Show."
+  ],
+  "zh": [
+   "形式是即兴：Nurlan 和现场观众聊天，临场发挥。坐得近，你也可能成为演出的一部分。"
+  ]
+ },
+ "icegergert-lava-jan24": {
+  "ru": [
+   "Билеты продают партиями, каждая следующая дороже. Сидячие места стоят ฿4 400–8 800."
+  ],
+  "en": [
+   "Tickets are sold in batches and each one costs more. Seats are ฿4,400–8,800."
+  ],
+  "de": [
+   "Tickets werden in Kontingenten verkauft, jedes ist teurer als das vorige. Sitzplätze kosten ฿4.400–8.800."
+  ],
+  "zh": [
+   "分批售票，越往后越贵。座位票 ฿4,400–8,800。"
+  ]
+ },
+ "tima-belorusskih-lava-jan26": {
+  "ru": [
+   "Закончат около 22:00. Сидячие места стоят ฿2 200–3 750."
+  ],
+  "en": [
+   "Ends around 22:00. Seats are ฿2,200–3,750."
+  ],
+  "de": [
+   "Ende gegen 22:00 Uhr. Sitzplätze kosten ฿2.200–3.750."
+  ],
+  "zh": [
+   "约 22:00 结束。座位票 ฿2,200–3,750。"
+  ]
+ },
+ "kasta-lava-jan28": {
+  "ru": [
+   "Концерт входит в тур группы по Юго-Восточной Азии. Кроме танцпола есть сидячие места в секторах A, B и C."
+  ],
+  "en": [
+   "The show is part of the band’s Southeast Asia tour. Besides the dance floor there are seats in sectors A, B and C."
+  ],
+  "de": [
+   "Das Konzert gehört zur Südostasien-Tour der Band. Neben der Tanzfläche gibt es Sitzplätze in den Sektoren A, B und C."
+  ],
+  "zh": [
+   "这是乐队东南亚巡演的一站。除了舞池，还有 A、B、C 区的座位。"
+  ]
+ },
+ "francis-mercier-cafe-jan6": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. Название альбома Lakay на креольском значит «дом»."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. The album title Lakay means “home” in Creole."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. Der Albumtitel Lakay bedeutet auf Kreolisch „Zuhause“."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。专辑名《Lakay》在克里奥尔语里是“家”的意思。"
+  ]
+ },
+ "blondish-cafe-jan7": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. На Ибице BLOND:ISH ведёт свою серию Abracadabra в клубе Pacha."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. In Ibiza BLOND:ISH runs her own Abracadabra series at Pacha."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. Auf Ibiza hat BLOND:ISH im Pacha ihre eigene Partyreihe Abracadabra."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。BLOND:ISH 在 Ibiza 的 Pacha 有自己的系列派对 Abracadabra。"
+  ]
+ },
+ "argy-cafe-jan8": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. Argy играл на Tomorrowland. Ночью в Clubroom продолжение с <a href=\"/events/yulia-niko-cafe-jan8\">Yulia Niko</a>."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. Argy has played Tomorrowland. The night continues in the Clubroom with <a href=\"/events/yulia-niko-cafe-jan8\">Yulia Niko</a>."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. Argy hat schon auf dem Tomorrowland gespielt. Nachts geht es im Clubroom mit <a href=\"/events/yulia-niko-cafe-jan8\">Yulia Niko</a> weiter."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。Argy 在 Tomorrowland 演出过。深夜在 Clubroom 继续，由 <a href=\"/events/yulia-niko-cafe-jan8\">Yulia Niko</a> 打碟。"
+  ]
+ },
+ "marco-carola-cafe-jan13": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. За опоздание по билету «до 18:00» здесь берут ฿1 000, это больше, чем на других вечерах клуба."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. Arriving late on a “before 18:00” ticket costs ฿1,000 extra here, more than on the club’s other nights."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. Wer mit einem Ticket für Einlass „bis 18:00 Uhr“ zu spät kommt, zahlt hier ฿1.000 extra, mehr als an anderen Abenden des Clubs."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。持“18:00 前入场”的票，迟到要补 ฿1,000，比这里的其他场次多。"
+  ]
+ },
+ "the-scripture-cafe-jan15": {
+  "ru": [
+   "Дуэт выпустил Permission To Move и Self Control, его треки играют Adriatique, Mind Against и Keinemusik."
+  ],
+  "en": [
+   "The duo released Permission To Move and Self Control, and Adriatique, Mind Against and Keinemusik play their tracks."
+  ],
+  "de": [
+   "Das Duo hat Permission To Move und Self Control veröffentlicht. Seine Tracks spielen auch Adriatique, Mind Against und Keinemusik."
+  ],
+  "zh": [
+   "这对二人组发行过《Permission To Move》和《Self Control》，Adriatique、Mind Against 和 Keinemusik 都放他们的曲子。"
+  ]
+ },
+ "samm-cafe-jan20": {
+  "ru": [
+   "Сцена Temple Stage, двери с 11:00. Ещё у него есть Back To Life с Adriatique и Flexion с Rampa и AN21."
+  ],
+  "en": [
+   "Temple Stage, doors at 11:00. He also made Back To Life with Adriatique and Flexion with Rampa and AN21."
+  ],
+  "de": [
+   "Temple Stage, Einlass ab 11:00 Uhr. Von ihm sind auch Back To Life mit Adriatique und Flexion mit Rampa und AN21."
+  ],
+  "zh": [
+   "Temple Stage，11:00 开门。他还有与 Adriatique 合作的《Back To Life》，以及与 Rampa 和 AN21 合作的《Flexion》。"
+  ]
+ },
+ "odyssey-cafe-jan21": {
+  "ru": [
+   "Сцена Temple Stage. Дневной билет действует и на after-party в Clubroom."
+  ],
+  "en": [
+   "Temple Stage. Day tickets also cover the after-party in the Clubroom."
+  ],
+  "de": [
+   "Temple Stage. Das Tagesticket gilt auch für die After-Party im Clubroom."
+  ],
+  "zh": [
+   "Temple Stage。日场票也可参加 Clubroom 的 After Party。"
+  ]
+ },
+ "adam-ten-cafe-jan27": {
+  "ru": [
+   "Сцена Temple Stage, двери с 11:00. Его треки: 3 Days Later, Spring Girl, Beat Goes On."
+  ],
+  "en": [
+   "Temple Stage, doors at 11:00. His tracks: 3 Days Later, Spring Girl, Beat Goes On."
+  ],
+  "de": [
+   "Temple Stage, Einlass ab 11:00 Uhr. Seine Tracks: 3 Days Later, Spring Girl, Beat Goes On."
+  ],
+  "zh": [
+   "Temple Stage，11:00 开门。他的曲目：《3 Days Later》《Spring Girl》《Beat Goes On》。"
+  ]
+ },
+ "hugel-cafe-jan28": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. HUGEL здесь уже играл и возвращается."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. HUGEL has played here before and is coming back."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. HUGEL hat hier schon gespielt und kommt jetzt wieder."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。HUGEL 以前在这里演出过，这次再度回来。"
+  ]
+ },
+ "juno-cafe-jan29": {
+  "ru": [
+   "Самый известный трек Last Dance. Выпускается на Crosstown Rebels и работает вместе с SAMM."
+  ],
+  "en": [
+   "Best known for Last Dance, with releases on Crosstown Rebels and collaborations with SAMM."
+  ],
+  "de": [
+   "Am bekanntesten ist der Track Last Dance. Dazu kommen Releases auf Crosstown Rebels und gemeinsame Tracks mit SAMM."
+  ],
+  "zh": [
+   "代表作是《Last Dance》。他在 Crosstown Rebels 发行作品，也与 SAMM 合作。"
+  ]
+ },
+ "sven-vath-cafe-feb13": {
+  "ru": [
+   "Сцена Temple Stage, суббота, двери с 11:00. Самый дешёвый билет действует при входе до 16:00."
+  ],
+  "en": [
+   "Temple Stage, Saturday, doors at 11:00. The cheapest ticket is valid for entry before 16:00."
+  ],
+  "de": [
+   "Temple Stage, Samstag, Einlass ab 11:00 Uhr. Das günstigste Ticket gilt für Einlass bis 16:00 Uhr."
+  ],
+  "zh": [
+   "Temple Stage，周六，11:00 开门。最便宜的票限 16:00 前入场。"
+  ]
+ },
+ "franky-rizardo-cafe-feb19": {
+  "ru": [
+   "Сцена Pyramid Stage, двери с 14:00. Он играл на Coachella и собрал полный Ziggo Dome в Амстердаме."
+  ],
+  "en": [
+   "Pyramid Stage, doors at 14:00. He has played Coachella and sold out the Ziggo Dome in Amsterdam."
+  ],
+  "de": [
+   "Pyramid Stage, Einlass ab 14:00 Uhr. Er hat auf dem Coachella gespielt und den Ziggo Dome in Amsterdam ausverkauft."
+  ],
+  "zh": [
+   "Pyramid Stage，14:00 开门。他在 Coachella 演出过，在阿姆斯特丹的 Ziggo Dome 开过满座专场。"
+  ]
+ },
+ "daft-funk-live-banana-jan14": {
+  "ru": [
+   "Это живая группа, не диджей-сет. Пхукет первый из трёх городов Таиланда в этом туре."
+  ],
+  "en": [
+   "This is a live band, not a DJ set. Phuket is the first of three Thai cities on the tour."
+  ],
+  "de": [
+   "Das ist eine Liveband, kein DJ-Set. Phuket ist die erste von drei Städten in Thailand auf dieser Tour."
+  ],
+  "zh": [
+   "这是现场乐队，不是 DJ 演出。普吉岛是这次巡演泰国三站中的第一站。"
+  ]
+ },
+ "circoloco-baba-jan16": {
+  "ru": [
+   "Площадка уже не на острове: Baba Beach Club Natai стоит на материке, в провинции Пхангнга, севернее моста. Это вторая из трёх суббот серии: 9, 16 и 23 января. После основной части есть официальный after-party."
+  ],
+  "en": [
+   "The venue is not on the island: Baba Beach Club Natai is on the mainland in Phang Nga province, north of the bridge. It is the second of three Saturdays, 9, 16 and 23 January. There is an official after-party."
+  ],
+  "de": [
+   "Diese Location liegt nicht auf der Insel: Der Baba Beach Club Natai ist auf dem Festland in der Provinz Phang Nga, nördlich der Brücke. Es ist der zweite von drei Samstagen: 9., 16. und 23. Januar. Danach gibt es eine offizielle After-Party."
+  ],
+  "zh": [
+   "场地不在岛上：Baba Beach Club Natai 在大桥以北的大陆一侧，属于攀牙府。系列派对共三个周六，1月9日、16日和23日，这是第二场。主场结束后有官方 After Party。"
+  ]
+ },
+ "dnb-allstars-festival-jan22": {
+  "ru": [
+   "Парковки у площадки нет, приезжай на такси. Возьми паспорт, сумку не больше листа A4, свою еду и напитки проносить нельзя. Разогрев 20 января в <a href=\"/venues/boa-club\">BOA Club</a>, after-party в Kudo Beach Club по отдельным билетам."
+  ],
+  "en": [
+   "There is no parking at the site, so take a taxi. Bring your passport and a bag no bigger than A4; outside food and drinks are not allowed. The warm-up is on 20 January at <a href=\"/venues/boa-club\">BOA Club</a>, and the after-parties at Kudo Beach Club need separate tickets."
+  ],
+  "de": [
+   "An der Location gibt es keine Parkplätze, komm mit dem Taxi. Nimm deinen Reisepass mit und eine Tasche, die höchstens so groß wie ein A4-Blatt ist. Eigenes Essen und eigene Getränke sind nicht erlaubt. Das Warm-up ist am 20. Januar im <a href=\"/venues/boa-club\">BOA Club</a>, für die After-Partys im Kudo Beach Club brauchst du extra Tickets."
+  ],
+  "zh": [
+   "场地没有停车场，请打车来。带上护照，包不能大于 A4 纸，不能自带食物和饮料。1月20日在 <a href=\"/venues/boa-club\">BOA Club</a> 有热身派对，After Party 在 Kudo Beach Club，要另外买票。"
+  ]
+ },
+ "louie-vega-armania-jan23": {
+  "ru": [
+   "В афише Techno Airlines начало указано в 22:00. Armania стоит на Bangla Road, 11. На другие вечера клуба пускали с 21 года, возьми паспорт."
+  ],
+  "en": [
+   "Techno Airlines lists a 22:00 start. Armania is at 11 Bangla Road. Other nights at the club were 21+, so bring your passport."
+  ],
+  "de": [
+   "Techno Airlines gibt als Beginn 22:00 Uhr an. Adresse des Armania: 11 Bangla Road. An anderen Abenden galt im Club 21+, nimm also deinen Reisepass mit."
+  ],
+  "zh": [
+   "Techno Airlines 的海报写的是 22:00 开始。Armania 在 Bangla Road 11 号。这家店其他场次要求 21+，带上护照。"
+  ]
+ },
+ "marshall-jefferson-armania-jan29": {
+  "ru": [
+   "В афише Techno Airlines начало указано в 22:00. Armania стоит на Bangla Road, 11. На другие вечера клуба пускали с 21 года, возьми паспорт."
+  ],
+  "en": [
+   "Techno Airlines lists a 22:00 start. Armania is at 11 Bangla Road. Other nights at the club were 21+, so bring your passport."
+  ],
+  "de": [
+   "Techno Airlines gibt als Beginn 22:00 Uhr an. Adresse des Armania: 11 Bangla Road. An anderen Abenden galt im Club 21+, nimm also deinen Reisepass mit."
+  ],
+  "zh": [
+   "Techno Airlines 的海报写的是 22:00 开始。Armania 在 Bangla Road 11 号。这家店其他场次要求 21+，带上护照。"
+  ]
+ },
+ "zamna-phuket-jan29": {
+  "ru": [
+   "Ворота 29 января открывают в 16:00. На декабрь один день стоил ฿3 200–4 200, два дня от ฿4 700, VIP от ฿9 500. Билет именной: на входе сверят с документом, вернуть или передать его нельзя."
+  ],
+  "en": [
+   "Gates open at 16:00 on 29 January. In December one day cost ฿3,200–4,200, two days from ฿4,700 and VIP from ฿9,500. Tickets are personal: they are checked against your ID and cannot be refunded or passed on."
+  ],
+  "de": [
+   "Am 29. Januar öffnen die Tore um 16:00 Uhr. Stand Dezember: ein Tag ฿3.200–4.200, zwei Tage ab ฿4.700, VIP ab ฿9.500. Das Ticket ist personalisiert: Am Einlass wird es mit deinem Ausweis abgeglichen, du kannst es nicht zurückgeben oder weitergeben."
+  ],
+  "zh": [
+   "1月29日 16:00 开门。12月时的价格：单日票 ฿3,200–4,200，两日票 ฿4,700 起，VIP ฿9,500 起。门票实名：入场时核对证件，不能退，也不能转让。"
+  ]
+ },
+ "gardens-of-babylon-banana-feb6": {
+  "ru": [
+   "Билеты идут волнами: ฿1 900, ฿2 500, ฿2 900. Если останутся, продадут и на входе. VIP за ฿4 000 с отдельным баром, таких билетов 200. Столы от ฿10 000, входной билет к ним берут отдельно."
+  ],
+  "en": [
+   "Tickets go in waves: ฿1,900, ฿2,500, ฿2,900, with any left sold at the gate. VIP at ฿4,000 has its own bar and is limited to 200. Tables start at ฿10,000, entry tickets not included."
+  ],
+  "de": [
+   "Die Tickets werden in Stufen teurer: ฿1.900, ฿2.500, ฿2.900. Falls welche übrig bleiben, gibt es sie auch am Einlass. VIP für ฿4.000 hat eine eigene Bar und ist auf 200 Tickets begrenzt. Tische gibt es ab ฿10.000, das Eintrittsticket kostet extra."
+  ],
+  "zh": [
+   "门票分批涨价：฿1,900、฿2,500、฿2,900，有剩余的会在现场卖。VIP 票 ฿4,000，有专属酒吧，只有 200 张。桌位 ฿10,000 起，不含入场票。"
+  ]
+ },
+ "rick-ross-illuzion-jan6": {
+  "ru": [
+   "Основатель лейбла Maybach Music Group, его дебютный альбом Port of Miami стартовал с первого места Billboard 200. Кроме Hustlin’ жди B.M.F., Aston Martin Music и Purple Lamborghini."
+  ],
+  "en": [
+   "Founder of Maybach Music Group; his debut Port of Miami opened at number one on the Billboard 200. Besides Hustlin’ his hits include B.M.F., Aston Martin Music and Purple Lamborghini."
+  ],
+  "de": [
+   "Er hat das Label Maybach Music Group gegründet, sein Debütalbum Port of Miami stieg auf Platz eins der Billboard 200 ein. Neben Hustlin’ gehören B.M.F., Aston Martin Music und Purple Lamborghini zu seinen Hits."
+  ],
+  "zh": [
+   "Maybach Music Group 厂牌创始人，首张专辑《Port of Miami》一发行就登上 Billboard 200 榜首。除了《Hustlin’》，还有《B.M.F.》《Aston Martin Music》和《Purple Lamborghini》。"
+  ]
+ },
+ "aj-christou-ollie-bc-illuzion-jan8": {
+  "ru": [
+   "AJ Christou выпускается на Paradise и Crosstown Rebels. Ollie BC из Манчестера, его поддерживают Marco Carola и Jamie Jones."
+  ],
+  "en": [
+   "AJ Christou releases on Paradise and Crosstown Rebels. Ollie BC is from Manchester and supported by Marco Carola and Jamie Jones."
+  ],
+  "de": [
+   "AJ Christou veröffentlicht auf Paradise und Crosstown Rebels. Ollie BC kommt aus Manchester und wird von Marco Carola und Jamie Jones unterstützt."
+  ],
+  "zh": [
+   "AJ Christou 在 Paradise 和 Crosstown Rebels 发行作品。Ollie BC 来自曼彻斯特，受到 Marco Carola 和 Jamie Jones 支持。"
+  ]
+ },
+ "crunch-illuzion-jan14": {
+  "ru": [
+   "CRUNCH уже проходил на Ибице, на фестивале Sónar и в Милане. Кто будет играть на Пхукете, клуб пока не объявил."
+  ],
+  "en": [
+   "CRUNCH has run in Ibiza, at Sónar and in Milan. The club has not announced the Phuket line-up yet."
+  ],
+  "de": [
+   "CRUNCH gab es schon auf Ibiza, beim Sónar und in Mailand. Wer auf Phuket spielt, hat der Club noch nicht bekannt gegeben."
+  ],
+  "zh": [
+   "CRUNCH 在 Ibiza、Sónar 音乐节和米兰办过。普吉岛这场谁来演，夜店还没公布。"
+  ]
+ },
+ "richy-ahmed-illuzion-jan19": {
+  "ru": [
+   "Выпускается на Hot Creations и Crosstown Rebels, делал ремиксы для New Order, Groove Armada и London Grammar."
+  ],
+  "en": [
+   "He releases on Hot Creations and Crosstown Rebels and has remixed New Order, Groove Armada and London Grammar."
+  ],
+  "de": [
+   "Er veröffentlicht auf Hot Creations und Crosstown Rebels und hat Remixe für New Order, Groove Armada und London Grammar gemacht."
+  ],
+  "zh": [
+   "他在 Hot Creations 和 Crosstown Rebels 发行作品，为 New Order、Groove Armada 和 London Grammar 做过混音。"
+  ]
+ },
+ "calussa-nusonido-illuzion-jan20": {
+  "ru": [
+   "NUSONIDO это лейбл самих братьев, Beatport выбирал его лейблом месяца в разделе Hype."
+  ],
+  "en": [
+   "NUSONIDO is the brothers’ own label; Beatport named it Hype label of the month."
+  ],
+  "de": [
+   "NUSONIDO ist das eigene Label der Brüder. Beatport wählte es zum Hype-Label des Monats."
+  ],
+  "zh": [
+   "NUSONIDO 是兄弟自家的厂牌，曾被 Beatport 评为 Hype 月度厂牌。"
+  ]
+ },
+ "defected-illuzion-jan30": {
+  "ru": [
+   "Вся серия идёт по субботам с 21:00: 26 декабря, 30 января, 20 февраля и 20 марта. Билеты не возвращают и не переоформляют. Столы и вопросы: +66 64 454 4985."
+  ],
+  "en": [
+   "The series runs on Saturdays from 21:00: 26 December, 30 January, 20 February and 20 March. Tickets cannot be refunded or transferred. Tables and questions: +66 64 454 4985."
+  ],
+  "de": [
+   "Die Reihe läuft samstags ab 21:00 Uhr: 26. Dezember, 30. Januar, 20. Februar und 20. März. Tickets kannst du nicht zurückgeben oder umschreiben lassen. Tische und Fragen: +66 64 454 4985."
+  ],
+  "zh": [
+   "整个系列都在周六 21:00 开始：12月26日、1月30日、2月20日和3月20日。门票不能退，也不能转让。桌位和咨询：+66 64 454 4985。"
+  ]
+ },
+ "defected-illuzion-feb20": {
+  "ru": [
+   "Это третья ночь из четырёх, последняя пройдёт 20 марта. Вход с 20 лет."
+  ],
+  "en": [
+   "This is the third night of four; the last one is on 20 March. Age 20+."
+  ],
+  "de": [
+   "Das ist die dritte von vier Nächten, die letzte ist am 20. März. Einlass ab 20 Jahren."
+  ],
+  "zh": [
+   "这是四场中的第三场，最后一场在3月20日。满 20 岁可入场。"
+  ]
+ },
+ "wat-chalong-fair-feb6": {
+  "ru": [
+   "Полная программа по вечерам, как добраться и что взять с собой: на странице <a href=\"/wat-chalong-fair\">ярмарки Ват Чалонг</a>."
+  ],
+  "en": [
+   "The full line-up by day, how to get there and what to bring are on the <a href=\"/wat-chalong-fair\">Wat Chalong Fair page</a>."
+  ],
+  "de": [
+   "Das ganze Programm nach Tagen, die Anfahrt und was du mitnehmen solltest: auf der Seite zum <a href=\"/wat-chalong-fair\">Tempelfest Wat Chalong</a>."
+  ],
+  "zh": [
+   "每晚的完整阵容、怎么去、要带什么，请看<a href=\"/wat-chalong-fair\">查龙寺庙会页面</a>。"
+  ]
+ },
+ "phuket-lantern-festival-jan30": {
+  "ru": [
+   "Где гулять, в какой день лучше и где оставить байк: на странице <a href=\"/lantern-festival\">фестиваля фонарей</a>."
+  ],
+  "en": [
+   "Where to walk, which day is best and where to park are on the <a href=\"/lantern-festival\">Lantern Festival page</a>."
+  ],
+  "de": [
+   "Wo du spazieren gehen kannst, welcher Tag am besten ist und wo du parkst: auf der Seite zum <a href=\"/lantern-festival\">Laternenfest</a>."
+  ],
+  "zh": [
+   "去哪儿逛、哪天去最好、车停哪里，请看<a href=\"/lantern-festival\">灯会页面</a>。"
+  ]
+ },
+ "ozo-little-fortune-feb6": {
+  "ru": [
+   "Что ещё происходит в эти дни на острове: <a href=\"/chinese-new-year\">Китайский Новый год на Пхукете</a>."
+  ],
+  "en": [
+   "What else is on across the island: <a href=\"/chinese-new-year\">Chinese New Year in Phuket</a>."
+  ],
+  "de": [
+   "Was in diesen Tagen noch auf der Insel los ist: <a href=\"/chinese-new-year\">Chinesisches Neujahr auf Phuket</a>."
+  ],
+  "zh": [
+   "这几天岛上还有什么活动：<a href=\"/chinese-new-year\">普吉岛春节</a>。"
+  ]
+ }
+}

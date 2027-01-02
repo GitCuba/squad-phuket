@@ -45,6 +45,24 @@ export function every(e) {
   if (d.join() === '6,0') return w.end;
   return d.length === 1 ? w.one(d[0]) : w.many(d);
 }
+// Дата с годом для заголовков: «9 января 2027», «6–12 февраля 2027».
+export const dayYear = (a, b = a) => {
+  const f = d => fmt(d, { day: 'numeric', month: 'long' }), y = a.slice(0, 4), same = a.slice(0, 7) === b.slice(0, 7), n = d => +d.slice(-2);
+  if (lang === 'zh') return `${y}年${f(a)}${a === b ? '' : '–' + (same ? n(b) + '日' : f(b))}`;
+  return (a === b ? f(a) : same ? `${n(a)}${lang === 'de' ? '.' : ''}–${f(b)}` : `${f(a)} – ${f(b)}`) + ' ' + b.slice(0, 4);
+};
+// Заголовок страницы события для поиска: название, Пхукет, дата с годом. Имя сайта добавляем, если помещается.
+const NEAR = { ru: [' на Пхукете', ', Пхукет', /(^|\s)(на|в|у|во)\s/i], en: [' in Phuket', ', Phuket', /\s(in|at|on|by|with)\s/i], de: [' auf Phuket', ', Phuket', /\s(auf|im|in|am|an|bei|mit)\s/i], zh: ['，普吉岛', '，普吉岛', /^$/] };
+export const branded = x => x + (x.length + 15 > 68 ? '' : ' | Squad Phuket');
+export function eventTitle(e) {
+  const [near, comma, busy] = NEAR[lang], where = /Пхукет|Phuket|普吉/i.test(e.title) ? '' : busy.test(e.title) ? comma : near;
+  const hours = (/^(\d{1,2}:\d{2}\s?[–-]\s?\d{1,2}:\d{2})/.exec(orig(e).time) || [])[1];
+  const colon = lang === 'zh' ? '：' : ': ', day = e.days ? colon + every(e) : (lang === 'zh' ? ' ' : ', ') + dayYear(e.date, last(e));
+  // Длинное название: сначала жертвуем часами, потом словом «Пхукет».
+  return branded([e.title + where + day + (e.days && hours ? ', ' + hours : ''), e.title + where + day].find(x => x.length <= 72) || e.title + day);
+}
+// Описание для поиска: короткий текст дополняем местом, датой и ценой, пока не длиннее 165 знаков.
+export const eventDesc = e => [e.venue.split(/[,，]/)[0], e.days ? `${span(e)}, ${e.time.split(/[;；]/)[0]}` : dayYear(e.date, last(e)), e.price.split(/[;；]/)[0]].reduce((s, x) => x && s.length + x.length < 165 ? `${s} ${x.replace(/[.。;]+$/, '')}${lang === 'zh' ? '。' : '.'}` : s, e.description);
 // Дата словами: у регулярных дни недели, у разовых число.
 export const span = e => e.days ? every(e).replace(/^./, c => c.toUpperCase()) : range(e);
 // Короткие дни недели для списков: «Вт, Пт».
