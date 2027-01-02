@@ -15,12 +15,12 @@ export function statsPage(s, title) {
   const first = s.days[0]?.day || s.today, days = []; for (let d = first; d <= s.today; d = shift(d, 1)) days.push(at(d));
   const week = days.slice(-7), sum = (l, k) => l.reduce((a, d) => a + d[k], 0), chart = days.slice(-14), max = Math.max(1, ...chart.map(d => d.people)), peak = chart.find(d => d.people === max);
   const tile = (name, d, note = '') => `<div><dt>${name}</dt><dd>${num(d.people)}<small>${views(d.views)}${note}</small></dd></div>`;
-  const en = s.langs.find(x => x.key === 'en')?.n || 0, all = sum(week, 'people');
+  const all = sum(week, 'people'), other = [['en', 'английский'], ['de', 'немецкий'], ['zh', 'китайский']].map(([k, n]) => [n, s.langs.find(x => x.key === k)?.n || 0]).filter(x => x[1]);
   return `<section class="st"><h2>Посещения</h2><dl class="st-tiles">${tile('Сегодня', now)}${days.length > 1 ? tile('Вчера', at(shift(s.today, -1))) + tile(days.length < 7 ? `За ${days.length} ${form(days.length, 'день', 'дня', 'дней')}` : 'За 7 дней', { people: all, views: sum(week, 'views') }) : ''}</dl>
 ${days.length > 1 ? `<h3>Люди по дням</h3><ul class="st-days" style="--n:${chart.length}">${chart.map(d => `<li tabindex="0" data-tip="${date(d.day)}: ${people(d.people)}, ${views(d.views)}" aria-label="${date(d.day, { day: 'numeric', month: 'long' })}: ${people(d.people)}, ${views(d.views)}"><b>${d === peak || d.day === s.today ? num(d.people) : ''}</b><i style="height:${(d.people / max * 120).toFixed(1)}px"></i><small>${date(d.day, { day: 'numeric' })}</small></li>`).join('')}</ul>
 <details><summary>Таблица по дням</summary><table><tr><th>День</th><th>Люди</th><th>Просмотры</th></tr>${[...days].reverse().map(d => `<tr><td>${date(d.day, { weekday: 'short', day: 'numeric', month: 'long' })}</td><td>${num(d.people)}</td><td>${num(d.views)}</td></tr>`).join('')}</table></details>` : `<p>Счёт идёт с ${date(first, { day: 'numeric', month: 'long' })}. График по дням появится завтра.</p>`}
 ${s.from.length ? `<h3>Откуда пришли, людей за неделю</h3>${rows(s.from, k => FROM[k] || (k.includes('.') ? k : `Ссылка с меткой «${k}»`))}` : ''}
 ${s.pages.length ? `<h3>Что смотрят, просмотров за неделю</h3>${rows(s.pages, k => PAGES[k] || monthly(k) || title(k.replace('/events/', '')))}` : ''}
-<h3>Карточки «Найди компанию»</h3><p>Анкет: ${num(s.cards.n)}, с отмеченными событиями: ${num(s.cards.plans)}.${all ? ` На английской версии за неделю: ${people(en)}.` : ''}</p>
+<h3>Карточки «Найди компанию»</h3><p>Анкет: ${num(s.cards.n)}, с отмеченными событиями: ${num(s.cards.plans)}.${other.length ? ` Другие языки за неделю: ${other.map(([n, x]) => `${n} ${people(x)}`).join(', ')}.` : ''}</p>
 <p class="st-note">Счёт примерный. Один человек с телефона и с компьютера считается дважды, а каждый новый день считается заново. Это устройство в счёт не идёт. Чтобы увидеть, сколько людей привёл анонс, добавь к ссылке метку: squadphuket.com/?from=chat</p></section>`;
 }

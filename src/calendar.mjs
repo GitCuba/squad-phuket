@@ -1,8 +1,8 @@
 // Кнопки «Позвать друзей» и «В календарь» на странице события.
 import { addDays, daysBetween, longDate, range } from './lib.mjs';
-import { lang, tr, orig } from './i18n.mjs';
+import { prefix, tr, orig } from './i18n.mjs';
 
-const link = e => `https://squadphuket.com${lang === 'en' ? '/en' : ''}/events/${e.id}`, last = e => e.endDate || e.date;
+const link = e => `https://squadphuket.com${prefix()}/events/${e.id}`, last = e => e.endDate || e.date;
 const stamp = (day, min) => new Date(Date.parse(day + 'T00:00:00+07:00') + min * 6e4).toISOString().replace(/[-:]|\.\d+/g, '');
 // Когда поставить событие в календарь: { from, to } в UTC или { day, till } на весь день, till не входит.
 export function slot(ev) {
@@ -34,4 +34,4 @@ export function ics(e) {
     `SUMMARY:${safe(a.title)}`, `LOCATION:${safe(a.place)}`, `DESCRIPTION:${safe(a.text)}`, `URL:${link(e)}`,
     'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:${safe(a.title)}`, `TRIGGER:${s.from ? '-PT3H' : '-PT6H'}`, 'END:VALARM', 'END:VEVENT', 'END:VCALENDAR', ''].map(fold).join('\r\n');
 }
-export const inviteUrl = e => 'https://t.me/share/url?' + new URLSearchParams({ url: link(e), text: `${tr('Иду сюда, кто со мной?')}\n${e.title}\n${daysBetween(e.date, last(e)) > 1 ? range(e) : longDate(e.date)}, ${e.venue.split(',')[0]}` }).toString().replaceAll('+', '%20');
+export const inviteUrl = e => 'https://t.me/share/url?' + new URLSearchParams({ url: link(e), text: `${tr('Иду сюда, кто со мной?')}\n${e.title}\n${daysBetween(e.date, last(e)) > 1 ? range(e) : longDate(e.date)}, ${e.venue.split(/[,，]/)[0]}` }).toString().replaceAll('+', '%20');

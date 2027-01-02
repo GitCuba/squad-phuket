@@ -1,6 +1,6 @@
 import { select, firstDay, groups, dateStrip, plural, todayPhuket, minutesPhuket, longDate, initialState, feed, lane, CATEGORIES, SLUG, QUICK } from './lib.mjs';
 import { normArea, mapHtml } from './map.mjs';
-import { tr, inLang } from './i18n.mjs';
+import { lang, tr, inLang } from './i18n.mjs';
 
 for (const el of document.querySelectorAll('[data-until]')) if (Date.now() > Date.parse(el.dataset.until)) el.remove();
 const dateEl = document.querySelector('[data-today]');
@@ -45,6 +45,9 @@ if (cal) {
 }
 
 // Переключатель языка открывает ту же страницу с теми же фильтрами.
+const menu = document.querySelector('details.lang');
+document.addEventListener('click', e => { if (menu?.open && !menu.contains(e.target)) menu.open = false; });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu?.open) { menu.open = false; menu.firstElementChild.focus(); } });
 document.addEventListener('click', e => { const a = e.target.closest('a[data-lang]'); if (a) a.href = a.pathname + location.search + location.hash; });
 
 let redraw = () => {};
@@ -67,7 +70,7 @@ if (root) init();
 async function init() {
   const base = root.dataset.base, page = root.dataset.period, today = todayPhuket();
   let events;
-  try { events = (await (await fetch(base + '/api/events.json')).json()).events.map(inLang); } catch { return; }
+  try { events = (await (await fetch(`${base}/api/events${['ru', 'en'].includes(lang) ? '' : '-' + lang}.json`)).json()).events.map(inLang); } catch { return; }
   const $ = q => root.querySelector(q), all = q => root.querySelectorAll(q);
   const [query, area, sort] = [$('input'), $('.search-row select'), $('[data-sort]')];
   const o = { base, site: root.dataset.site, today, now: minutesPhuket(), favs, hot: [...all('[data-hot]')].map(x => x.dataset.hot), top: root.dataset.top.split(' ') };

@@ -1,5 +1,5 @@
 // Общий код сборки и браузера: даты, отбор событий, карточки и ленты.
-import { lang, tr, word, money, locale, orig } from './i18n.mjs';
+import { lang, tr, t, word, week, money, locale, orig } from './i18n.mjs';
 
 // Категории и районы в данных всегда по-русски, на экран их выводит tr().
 export const CATEGORIES = ['Фестивали', 'Вечеринки', 'Live music', 'Кино и культура', 'Еда и отдых', 'Спорт и встречи'];
@@ -21,8 +21,9 @@ const fmt = (d, o) => new Intl.DateTimeFormat(locale(), { ...o, timeZone: 'UTC' 
 export const longDate = d => fmt(d, { day: 'numeric', month: 'long', weekday: 'short' });
 export const month = d => fmt(d, { month: 'short' });
 export const weekday = d => fmt(d, { weekday: 'short' });
-const dm = d => `${+d.slice(-2)} ${month(d).replace('.', '')}`;
-export const range = e => e.endDate && e.endDate !== e.date ? longDate(e.date) + (lang === 'en' ? ' – ' : ' — ') + longDate(e.endDate) : longDate(e.date);
+const dm = d => lang === 'zh' ? fmt(d, { day: 'numeric', month: 'short' }) : `${+d.slice(-2)} ${month(d).replace('.', '')}`;
+export const range = e => e.endDate && e.endDate !== e.date ? longDate(e.date) + (lang === 'ru' ? ' — ' : ' – ') + longDate(e.endDate) : longDate(e.date);
+export const toGo = n => ({ ru: `Осталось ${n} ${pluralDays(n)}`, en: `${n} ${pluralDays(n)} to go`, de: `Noch ${n} ${pluralDays(n)}`, zh: `还有 ${n} 天` })[lang];
 const last = e => e.endDate || e.date;
 const overlaps = (e, a, b) => e.date <= b && last(e) >= a;
 
@@ -34,19 +35,15 @@ export function meet(e, a, b = '9999') {
     if (e.days.includes(noon(d).getUTCDay()) && !e.skip?.includes(d)) return d === e.date ? e : { ...e, date: d };
   return null;
 }
-const RU_ONE = ['каждое воскресенье', 'каждый понедельник', 'каждый вторник', 'каждую среду', 'каждый четверг', 'каждую пятницу', 'каждую субботу'];
-const RU_MANY = ['воскресеньям', 'понедельникам', 'вторникам', 'средам', 'четвергам', 'пятницам', 'субботам'], RU_NOT = ['воскресенья', 'понедельника', 'вторника', 'среды', 'четверга', 'пятницы', 'субботы'];
-const EN_DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 export const weekOrder = days => [...days].sort((a, b) => (a + 6) % 7 - (b + 6) % 7);
 // «каждое воскресенье», «по средам и субботам», «каждый день, кроме вторника».
 export function every(e) {
-  const d = weekOrder(e.days), en = lang === 'en', and = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + (en ? ' and ' : ' и ') + l.at(-1);
-  if (d.length === 7) return en ? 'every day' : 'каждый день';
-  if (d.length === 6) { const x = [0, 1, 2, 3, 4, 5, 6].find(i => !d.includes(i)); return en ? 'every day except ' + EN_DAY[x] : 'каждый день, кроме ' + RU_NOT[x]; }
-  if (d.join() === '1,2,3,4,5') return en ? 'on weekdays' : 'по будням';
-  if (d.join() === '6,0') return en ? 'every weekend' : 'по выходным';
-  if (d.length === 1) return en ? 'every ' + EN_DAY[d[0]] : RU_ONE[d[0]];
-  return en ? 'every ' + and(d.map(x => EN_DAY[x])) : 'по ' + and(d.map(x => RU_MANY[x]));
+  const d = weekOrder(e.days), w = week();
+  if (d.length === 7) return w.all;
+  if (d.length === 6) return w.but([0, 1, 2, 3, 4, 5, 6].find(i => !d.includes(i)));
+  if (d.join() === '1,2,3,4,5') return w.work;
+  if (d.join() === '6,0') return w.end;
+  return d.length === 1 ? w.one(d[0]) : w.many(d);
 }
 // Дата словами: у регулярных дни недели, у разовых число.
 export const span = e => e.days ? every(e).replace(/^./, c => c.toUpperCase()) : range(e);
@@ -78,13 +75,14 @@ export function priceShort(p) {
   if (n === null) return '';
   if (!n) return tr('Бесплатно');
   const all = prices(p), low = all[0].from || all.every(x => x.n >= n) && all.some(x => x.n > n);
-  return (low ? tr('от') + ' ' : '') + money(n);
+  return !low ? money(n) : lang === 'zh' ? money(n) + ' 起' : tr('от') + ' ' + money(n);
 }
-const startTime = e => (e.time.match(/\d{1,2}:\d{2}/) || [''])[0];
+// «Вечером, до 04:00»: это конец, начала в тексте нет.
+export const startTime = e => { const m = /(до\s+)?(\d{1,2}:\d{2})/i.exec(orig(e).time); return m && !m[1] ? m[2] : ''; };
 const mins = t => { const [h, m] = t.split(':').map(Number); return h * 60 + m; };
 // Идёт ли событие сейчас: только если в расписании есть и начало, и конец.
 export function phase(e, today, now) {
-  const m = e.time.match(/^(\d{1,2}:\d{2})\s?[–-]\s?(\d{1,2}:\d{2})/);
+  const m = orig(e).time.match(/^(\d{1,2}:\d{2})\s?[–-]\s?(\d{1,2}:\d{2})/);
   if (now == null || !m || !overlaps(e, today, today)) return '';
   const a = mins(m[1]); let b = mins(m[2]); if (b <= a) b += 1440;
   return now >= a && now < b ? 'live' : now >= b ? 'over' : '';
@@ -108,7 +106,7 @@ export function select(events, s, today, favs = []) {
   const out = events.map(e => meet(e, from, to)).filter(e => {
     if (!e) return false;
     const quick = s.quick === 'free' ? isFree(orig(e).price)
-      : s.quick === 'evening' ? /^(1[89]|2[0-3]):/.test(e.time)
+      : s.quick === 'evening' ? /^(1[89]|2[0-3]):/.test(orig(e).time)
       : s.quick ? !!e.tags?.includes(s.quick) : true;
     return quick && (!s.favOnly || favs.includes(e.id)) && (s.category === 'Все' || e.category === s.category)
       && (s.area === 'Все районы' || e.area === s.area)
@@ -132,7 +130,7 @@ export const blur = e => e.blur ? ` style="background-image:url(data:image/webp;
 // Постер подходящих пропорций заполняет рамку, остальные видны целиком: на них важный текст.
 export const picture = (e, base, wide) => e.imageUrl
   ? `<img${(wide ? e.ratio >= 1.25 && e.ratio < 2 : e.ratio >= .66 && e.ratio < .95) ? ' class="fill"' : ''} src="${base}${esc(e.thumb || e.imageUrl)}" alt="" loading="lazy" decoding="async">`
-  : `<span class="cover" aria-hidden="true"><b>${esc(e.title.split(' — ')[0])}</b><i>${MINI[e.category]}</i></span>`;
+  : `<span class="cover" aria-hidden="true"><b>${esc(e.title.split(/ [—–] |——|：/)[0])}</b><i>${MINI[e.category]}</i></span>`;
 export const favButton = (e, o) => { const on = o.favs?.includes(e.id); return `<button class="fav" data-fav="${esc(e.id)}" aria-label="${tr(on ? 'Убрать из избранного' : 'В избранное')}: ${esc(e.title)}" aria-pressed="${!!on}">${heart}</button>`; };
 function badge(e, o) {
   if (phase(e, o.today, o.now) === 'live') return `<span class="badge live">${tr('Идёт сейчас')}</span>`;
@@ -174,7 +172,7 @@ export function feed(events, o, slots = {}) {
     L('today', tr('Сегодня'), 'p=today', { period: 'today' }),
     L('weekend', tr('На выходных'), 'p=weekend', { period: 'weekend' }, { from: weekend(o.today)[0] }),
     slots.top || '',
-    left <= 21 ? L('nye', tr('Новый год на Пхукете'), 'd=' + nye, { date: nye }, { from: nye, page: nye === NYE ? '/new-year' : '', note: left ? lang === 'en' ? `${left} ${pluralDays(left)} to go` : `Осталось ${left} ${pluralDays(left)}` : tr('Сегодня ночью') }) : '',
+    left <= 21 ? L('nye', tr('Новый год на Пхукете'), 'd=' + nye, { date: nye }, { from: nye, page: nye === NYE ? '/new-year' : '', note: left ? toGo(left) : tr('Сегодня ночью') }) : '',
     cat('night', tr('Вечеринки'), 'Вечеринки'),
     cat('music', tr('Концерты'), 'Live music'),
     L('ru', tr('На русском'), 'q=ru', { quick: 'ru' }),

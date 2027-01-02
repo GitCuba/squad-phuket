@@ -1,9 +1,9 @@
 // Карточки «Найди компанию»: события, люди, совпадения. Сервер лежит в server/, его адрес в data/friends.json.
 import { esc, todayPhuket } from './lib.mjs';
-import { lang, tr, locale, word } from './i18n.mjs';
+import { lang, prefix, tr, locale, word } from './i18n.mjs';
 
 const main = document.querySelector('.fr'), view = main.querySelector('[data-view]'), tabs = main.querySelector('[data-tabs]'), dialog = document.querySelector('[data-dialog]'), toastEl = document.querySelector('[data-toast]');
-const API = main.dataset.api, TG = main.dataset.tg, root = lang === 'en' ? '/en' : '', calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const API = main.dataset.api, TG = main.dataset.tg, root = prefix(), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const today = todayPhuket(), all = await (await fetch(main.dataset.events)).json(), byId = new Map(all.map(e => [e.id, e]));
 const fresh = e => e && e.day >= today;
 
@@ -39,7 +39,7 @@ const random = () => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint
 async function login() {
   const v = random(), h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(v));
   sessionStorage.setItem('squad-login', v);
-  location.href = `${API}/auth/start?` + new URLSearchParams({ c: btoa(String.fromCharCode(...new Uint8Array(h))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, ''), lang });
+  location.href = `${API}/auth/start?` + new URLSearchParams({ c: btoa(String.fromCharCode(...new Uint8Array(h))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=/g, ''), lang: lang === 'ru' ? 'ru' : 'en' });
 }
 async function savePlans() {
   const now = mem.yes.join();
@@ -174,7 +174,7 @@ function profile() {
   let pic; const isNew = me.state === 'new';
   view.innerHTML = `<form class="fr-form" novalidate><h2>${tr(isNew ? 'Расскажи о себе' : 'Моя анкета')}</h2>${me.nick ? '' : `<p class="fr-warn">${tr(TEXT.nick)}</p>`}<label class="fr-photo"><span data-face>${me.photo ? `<img src="${esc(me.photo)}" alt="">` : tr('Добавить фото')}</span><input type="file" accept="image/*"></label><button type="button" class="fr-text" data-nophoto${me.photo ? '' : ' hidden'}>${tr('Убрать фото')}</button>
 <label><span>${tr('Имя')}</span><input name="name" maxlength="30" autocomplete="given-name" value="${esc(me.name || '')}"></label><label><span>${tr('Возраст')}</span><input name="age" type="number" inputmode="numeric" min="18" max="99" value="${me.age || ''}"></label>
-<fieldset><legend>${tr('На каких языках общаешься')}</legend>${Object.entries(LANG).map(([k, t]) => `<label class="chip"><input type="checkbox" name="langs" value="${k}"${(me.langs.length ? me.langs : [lang]).includes(k) ? ' checked' : ''}>${t}</label>`).join('')}</fieldset>
+<fieldset><legend>${tr('На каких языках общаешься')}</legend>${Object.entries(LANG).map(([k, t]) => `<label class="chip"><input type="checkbox" name="langs" value="${k}"${(me.langs.length ? me.langs : [LANG[lang] ? lang : 'en']).includes(k) ? ' checked' : ''}>${t}</label>`).join('')}</fieldset>
 <label><span>${tr('О себе')}</span><textarea name="about" maxlength="200" rows="3" placeholder="${esc(tr('Что слушаешь, с кем обычно ходишь, кого ищешь'))}">${esc(me.about)}</textarea></label>
 <label class="fr-agree"><input type="checkbox" name="agree"${isNew ? '' : ' checked'}><span>${tr('Мне есть 18 лет, и я согласен показывать анкету и планы другим участникам.')}</span></label>
 <button class="button orange">${tr(isNew ? 'Показать людей' : 'Сохранить')}</button>

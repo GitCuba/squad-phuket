@@ -1,21 +1,41 @@
 // Страницы под вопросы из поиска: афиша на месяц (/january-2027), концерты, вечеринки, бесплатное, с детьми, на русском, сообщество.
-// Собираются сами из data/events.json. Тексты на двух языках лежат здесь же: t('по-русски', 'in English').
+// Собираются сами из data/events.json. Тексты на русском и английском лежат здесь же: t('по-русски', 'in English'), немецкий и китайский в словарях по английской строке.
 import { CATEGORIES, CAT_LABEL, meet, every, dayNames, weekOrder, esc, addDays, daysBetween, longDate, select, initialState, priceShort, priceValue, plural, lane } from './lib.mjs';
-import { lang, tr, orig, locale, word } from './i18n.mjs';
+import { lang, tr, t, orig, locale } from './i18n.mjs';
 
-const t = (ru, en) => lang === 'en' ? en : ru, last = e => e.endDate || e.date, ext = 'target="_blank" rel="noreferrer"';
+const dot = () => lang === 'zh' ? '。' : '.', comma = () => lang === 'zh' ? '、' : ', ';
+const last = e => e.endDate || e.date, ext = 'target="_blank" rel="noreferrer"';
 const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 const IN = ['январе', 'феврале', 'марте', 'апреле', 'мае', 'июне', 'июле', 'августе', 'сентябре', 'октябре', 'ноябре', 'декабре'];
 const FIRST = '2027-01', MIN = 3; // С этого месяца есть страницы афиши. Меньше трёх событий: страница остаётся, но из поиска и ссылок уходит.
 const fmt = (d, o) => new Intl.DateTimeFormat(locale(), { ...o, timeZone: 'UTC' }).format(new Date(d + 'T12:00:00Z'));
 const dayMonth = d => fmt(d, { day: 'numeric', month: 'long' });
 const next = m => addDays(m + '-28', 7).slice(0, 7);
-const nameOf = m => t(fmt(m + '-01', { month: 'long' }).replace(/^./, c => c.toLowerCase()), fmt(m + '-01', { month: 'long' })) + ' ' + m.slice(0, 4);
+const nameOf = m => lang === 'zh' ? `${m.slice(0, 4)}年${+m.slice(5)}月` : fmt(m + '-01', { month: 'long' }).replace(/^./, c => lang === 'ru' ? c.toLowerCase() : c) + ' ' + m.slice(0, 4);
 const pathOf = m => `/${MONTHS[+m.slice(5) - 1]}-${m.slice(0, 4)}`;
 const start = e => (/^(?:с\s+)?(\d{1,2}:\d{2})/i.exec(orig(e).time) || [])[1] || '';
 // Короткое место: название зала вместе с клубом («Pyramid Stage, Café del Mar Phuket»), но без улиц и номеров домов.
 const place = e => { const [a, b] = e.venue.split(',').map(x => x.trim()); return b && !/\d|road|soi|улиц|этаж|отправлен|посадка|у моря|departing|boarding|floor|moo/i.test(b) && (a + b).length < 58 ? `${a}, ${b}` : a; };
 const show = e => /концерт|шоу|фест|трибьют/i.test(orig(e).title);
+
+// Тексты страниц «афиша на месяц». k: [концертов, вечеринок, фестивалей], n: всего словами, span: с какого по какое число.
+const some = (k, names) => k.map((n, i) => n ? n + ' ' + names[i](n) : '').filter(Boolean).join(', ');
+const one = (a, b) => n => n === 1 ? a : b;
+const ruForm = (a, b, c) => n => n % 100 >= 11 && n % 100 <= 14 ? c : n % 10 === 1 ? a : n % 10 >= 2 && n % 10 <= 4 ? b : c;
+const MONTH_TEXT = {
+  ru: { title: m => `Афиша Пхукета на ${m}: концерты, вечеринки, рынки`, h1: m => `Афиша Пхукета<br>на ${m}`, span: (a, b) => `с ${a} по ${b}`,
+    desc: (m, i, y) => `Что будет на Пхукете в ${IN[i]} ${y}: концерты, вечеринки, фестивали, рынки и события для детей по дням. Время, места и цены.`,
+    lead: (span, n, k, free) => `${span[0].toUpperCase() + span.slice(1)} на Пхукете ${n}: ${some(k, [ruForm('концерт или вечер живой музыки', 'концерта и вечера живой музыки', 'концертов и вечеров живой музыки'), ruForm('вечеринка', 'вечеринки', 'вечеринок'), ruForm('фестиваль или ярмарка', 'фестиваля и ярмарки', 'фестивалей и ярмарок')])} и другое.${free > 4 ? ` На ${free} из них вход бесплатный.` : ''}` },
+  en: { title: m => `Phuket events in ${m}: concerts, parties, markets`, h1: m => `Phuket events<br>in ${m}`, span: (a, b) => `from ${a} to ${b}`,
+    desc: m => `What’s on in Phuket in ${m}: concerts, parties, festivals, markets and family events day by day. Times, places and prices.`,
+    lead: (span, n, k, free) => `${n} in Phuket ${span}: ${some(k, [one('concert', 'concerts and live music nights'), one('party', 'parties'), one('festival', 'festivals and fairs')])} and more.${free > 4 ? ` ${free} of them have free entry.` : ''}` },
+  de: { title: m => `Phuket Veranstaltungen im ${m}: Konzerte, Partys, Märkte`, h1: m => `Phuket Events<br>im ${m}`, span: (a, b) => `vom ${a}. bis ${b}`,
+    desc: m => `Was ist los auf Phuket im ${m}: Konzerte, Partys, Festivals, Märkte und Events für Familien, Tag für Tag. Mit Uhrzeit, Ort und Preis.`,
+    lead: (span, n, k, free) => `${n} auf Phuket ${span}: ${some(k, [one('Konzert', 'Konzerte und Abende mit Livemusik'), one('Party', 'Partys'), one('Festival', 'Festivals und Jahrmärkte')])} und mehr.${free > 4 ? ` Bei ${free} davon ist der Eintritt frei.` : ''}` },
+  zh: { title: m => `${m}普吉岛活动：演唱会、派对、夜市`, h1: m => `${m}<br>普吉岛活动`, span: (a, b) => `${a}日至${b}`,
+    desc: m => `${m}普吉岛有什么活动：演唱会、派对、节日、夜市和亲子活动，按日期排列，附时间、地点和价格。`,
+    lead: (span, n, k, free) => `${span}，普吉岛共有 ${n}：${some(k, [() => '场演出和现场音乐', () => '场派对', () => '个节日和集市'])}等。${free > 4 ? `其中 ${free} 场免费入场。` : ''}` },
+};
 
 const LISTS = [
   { path: '/concerts', nav: () => t('Концерты', 'Concerts'), pick: e => e.category === 'Live music',
@@ -48,15 +68,15 @@ const LISTS = [
 
 function byCategory(l, names = {}) { return CATEGORIES.map(c => [names[c] || tr(CAT_LABEL[c]), l.filter(e => e.category === c)]).sort((a, b) => b[1].length - a[1].length); }
 function venues(l) {
-  const n = new Map(); for (const e of l) { const k = /Café del Mar/.test(e.venue) ? 'Café del Mar Phuket' : e.venue.split(/[,(]/)[0].trim(), v = n.get(k) || { n: 0, area: e.area }; v.n++; n.set(k, v); }
+  const n = new Map(); for (const e of l) { const k = /Café del Mar/.test(e.venue) ? 'Café del Mar Phuket' : e.venue.split(/[,(，（]/)[0].trim(), v = n.get(k) || { n: 0, area: e.area }; v.n++; n.set(k, v); }
   const top = [...n].sort((a, b) => b[1].n - a[1].n).filter(x => x[1].n > 1).slice(0, 4);
-  return top.length ? t('Чаще всего: ', 'Most often: ') + top.map(([k, v]) => `${esc(k)} (${esc(tr(v.area))}, ${v.n})`).join(', ') + '.' : '';
+  return top.length ? t('Чаще всего: ', 'Most often: ') + top.map(([k, v]) => `${esc(k)} (${esc(tr(v.area))}, ${v.n})`).join(comma()) + dot() : '';
 }
 
 // Строка события. Повторы с тем же названием и местом идут одной строкой, остальные даты рядом.
 function row(list, today, dated) {
   const e = list[0], week = !!e.days, more = week ? [] : list.slice(1, 9), p = priceShort(orig(e).price), long = daysBetween(e.date, last(e)) > 1, d = e.date < today ? last(e) : e.date;
-  const date = !dated ? '' : week ? `<span class="cl-week">${dayNames(e) || t('Каждый<br>день', 'Every<br>day')}</span>` : `<time datetime="${d}">${e.date < today ? `<i>${t('до', 'until')}</i>` : ''}<b>${+d.slice(-2)}</b><span>${fmt(d, { day: 'numeric', month: 'short' }).replace(/[\d\s.]/g, '')}${e.date < today ? '' : `<br>${fmt(d, { weekday: 'short' })}`}</span></time>`;
+  const date = !dated ? '' : week ? `<span class="cl-week">${dayNames(e) || t('Каждый<br>день', 'Every<br>day')}</span>` : `<time datetime="${d}">${e.date < today ? `<i>${t('до', 'until')}</i>` : ''}<b>${+d.slice(-2)}</b><span>${lang === 'zh' ? +d.slice(5, 7) + '月' : fmt(d, { day: 'numeric', month: 'short' }).replace(/[\d\s.]/g, '')}${e.date < today ? '' : `<br>${fmt(d, { weekday: 'short' })}`}</span></time>`;
   const info = [esc(place(e)), esc(tr(e.area)), week ? every(e) : '', long && e.date >= today ? `${t('до', 'until')} ${dayMonth(last(e))}` : ''].filter(Boolean).join(' · ');
   return `<li${dated ? ' class="dated"' : ''}>${date}<div><a href="/events/${esc(e.id)}">${esc(e.title)}</a><p>${info}</p>${more.length ? `<p class="cl-also">${t('Ещё', 'Also')}: ${more.map(x => `<a href="/events/${esc(x.id)}">${fmt(x.date, { day: 'numeric', month: 'short' }).replace('.', '')}</a>`).join(', ')}</p>` : ''}</div><span>${start(e)}</span><span${p === tr('Бесплатно') ? ' class="free"' : ''}>${p}</span></li>`;
 }
@@ -95,26 +115,22 @@ export const navFor = (cols, e, today) => { const fit = cols.filter(c => !c.thin
 
 export function collectionPage(c, { cols, today, top, o, tg, plane, checked }) {
   const l = c.list, picks = top.filter(x => l.includes(x)), from = c.month && c.month + '-01' > today ? c.month + '-01' : today, n = x => l.filter(x).length;
-  const names = picks.slice(0, 6).sort((a, b) => a.date.localeCompare(b.date)).map(e => `<a href="/events/${esc(e.id)}">${esc(e.title.split(' — ')[0])}</a> ${dayMonth(e.date < from ? from : e.date)}`).join(', ');
-  let title = c.title?.(), desc = c.desc?.(), h1 = c.h1?.(), body, lead = `${esc(desc || '')} ${t('Сейчас в списке', 'Currently listed:')} ${l.length} ${plural(l.length)}.`;
+  const names = picks.slice(0, 6).sort((a, b) => a.date.localeCompare(b.date)).map(e => `<a href="/events/${esc(e.id)}">${esc(e.title.split(/ [—–] |——|：/)[0])}</a> ${dayMonth(e.date < from ? from : e.date)}`).join(comma());
+  let title = c.title?.(), desc = c.desc?.(), h1 = c.h1?.(), body, lead = `${esc(desc || '')} ${t('Сейчас в списке', 'Currently listed:')} ${l.length} ${plural(l.length)}${dot()}`;
   if (c.month) {
-    const i = +c.month.slice(5) - 1, y = c.month.slice(0, 4), end = addDays(next(c.month) + '-01', -1), name = nameOf(c.month);
-    title = t(`Афиша Пхукета на ${name}: концерты, вечеринки, рынки`, `Phuket events in ${name}: concerts, parties, markets`);
-    desc = t(`Что будет на Пхукете в ${IN[i]} ${y}: концерты, вечеринки, фестивали, рынки и события для детей по дням. Время, места и цены.`, `What’s on in Phuket in ${name}: concerts, parties, festivals, markets and family events day by day. Times, places and prices.`);
-    h1 = t(`Афиша Пхукета<br>на ${name}`, `Phuket events<br>in ${name}`);
-    const span = from === end ? dayMonth(end) : t(`с ${+from.slice(-2)} по ${dayMonth(end)}`, `from ${+from.slice(-2)} to ${dayMonth(end)}`);
-    const parts = [[n(e => e.category === 'Live music'), 'концерт или вечер живой музыки', 'концерта и вечера живой музыки', 'концертов и вечеров живой музыки', 'concert'], [n(e => e.category === 'Вечеринки'), 'вечеринка', 'вечеринки', 'вечеринок', 'DJ set or party'], [n(e => e.category === 'Фестивали'), 'фестиваль или ярмарка', 'фестиваля и ярмарки', 'фестивалей и ярмарок', 'festival or fair']].filter(x => x[0]);
-    const free = n(e => priceValue(orig(e).price) === 0);
-    const list = parts.map(([k, a, b, d, en]) => lang === 'en' ? `${k} ${{ concert: k === 1 ? 'concert' : 'concerts and live music nights', 'DJ set or party': k === 1 ? 'party' : 'parties', 'festival or fair': k === 1 ? 'festival' : 'festivals and fairs' }[en]}` : `${k} ${word(k, a, b, d, en)}`).join(', ');
-    lead = t(`${span[0].toUpperCase() + span.slice(1)} на Пхукете ${l.length} ${plural(l.length)}: ${list} и другое.${free > 4 ? ` На ${free} из них вход бесплатный.` : ''}`, `${l.length} ${plural(l.length)} in Phuket ${span}: ${list} and more.${free > 4 ? ` ${free} of them have free entry.` : ''}`);
+    const i = +c.month.slice(5) - 1, y = c.month.slice(0, 4), end = addDays(next(c.month) + '-01', -1), name = nameOf(c.month), text = MONTH_TEXT[lang];
+    title = text.title(name);
+    desc = text.desc(name, i, y); h1 = text.h1(name);
+    const span = from === end ? dayMonth(end) : text.span(lang === 'zh' ? dayMonth(from).replace('日', '') : +from.slice(-2), dayMonth(end)), cats = ['Live music', 'Вечеринки', 'Фестивали'].map(c => n(e => e.category === c));
+    lead = text.lead(span, `${l.length} ${plural(l.length)}`, cats, n(e => priceValue(orig(e).price) === 0));
     const days = new Map(), going = l.filter(e => !e.days && e.date < from); for (const e of l) if (!e.days && e.date >= from) days.set(e.date, [...days.get(e.date) || [], e]);
     body = (going.length ? `<section class="cl-day"><h2>${t('Уже идёт', 'Already running')}</h2>${rows(going.sort((a, b) => last(a).localeCompare(last(b))), from, true)}</section>` : '') + [...days].map(([d, x]) => `<section class="cl-day" id="d${+d.slice(-2)}"><h2>${longDate(d)}</h2>${rows(x, from, false)}</section>`).join('') + regular(l, from);
   } else if (c.week) body = regular(l, today, true) + (l.some(e => !e.days) ? `<section class="cl-day"><h2>${t('Разовые ярмарки', 'One-off fairs')}</h2>${rows(l.filter(e => !e.days), today, true)}</section>` : '');
   else body = (one => c.parts ? c.parts(one) : [['', one]])(l.filter(e => !e.days)).filter(x => x[1].length).map(([h, x]) => `<section class="cl-day">${h ? `<h2>${esc(h)}</h2>` : ''}${rows(x, today, true)}</section>`).join('') + regular(l, today);
   const ask = (c.ask?.(l) || []).filter(x => x[1]);
-  return { title, desc, image: picks.find(e => e.imageUrl)?.imageUrl, body: `<main class="wrap subpage cl"><p class="overline">${t('Афиша Squad Phuket', 'Squad Phuket events')}</p><h1>${h1}<span>.</span></h1><p class="lead">${lead}</p>${names ? `<p class="cl-picks">${t('Главное', 'Highlights')}: ${names}.</p>` : ''}${nav(cols, c.path)}
+  return { title, desc, image: picks.find(e => e.imageUrl)?.imageUrl, body: `<main class="wrap subpage cl"><p class="overline">${t('Афиша Squad Phuket', 'Squad Phuket events')}</p><h1>${h1}<span>.</span></h1><p class="lead">${lead}</p>${names ? `<p class="cl-picks">${t('Главное', 'Highlights')}${lang === 'zh' ? '：' : ':'} ${names}${dot()}</p>` : ''}${nav(cols, c.path)}
 ${picks.length > 3 ? `<div class="cl-lane">${lane({ key: 'picks', title: t('Выбор Squad', 'Squad’s picks'), items: picks.slice(0, 10) }, o)}</div>` : ''}${l.length ? body : `<p class="lead">${t('Сейчас таких событий нет, загляни на главную.', 'Nothing here right now, see the full guide.')}</p>`}
-${ask.length ? `<dl class="cl-ask">${ask.map(([q, a]) => `<div><dt>${q}</dt><dd>${a}</dd></div>`).join('')}</dl>` : ''}<p class="top-note">${t(`Афиша проверена ${checked}. Цены и расписание меняются, перед выходом проверь страницу события.`, `Listings checked ${checked}. Prices and times change, so check the event page before you go.`)}</p><div class="actions"><a class="button orange" href="${tg}" ${ext}>${plane} ${tr('Найти компанию в чате')}</a><a class="button secondary" href="/">${tr('Вся афиша')}</a></div></main>` };
+${ask.length ? `<dl class="cl-ask">${ask.map(([q, a]) => `<div><dt>${q}</dt><dd>${a}</dd></div>`).join('')}</dl>` : ''}<p class="top-note">${t('Афиша проверена {date}. Цены и расписание меняются, перед выходом проверь страницу события.', 'Listings checked {date}. Prices and times change, so check the event page before you go.').replace('{date}', checked)}</p><div class="actions"><a class="button orange" href="${tg}" ${ext}>${plane} ${tr('Найти компанию в чате')}</a><a class="button secondary" href="/">${tr('Вся афиша')}</a></div></main>` };
 }
 
 // Сообщество: ответ на «где найти компанию на Пхукете» и «русскоязычный чат Пхукета».

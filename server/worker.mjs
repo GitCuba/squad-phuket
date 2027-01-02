@@ -199,7 +199,7 @@ async function hit(req, body, env) {
   const v = await env.DB.prepare('INSERT INTO visitors (day, id, n) VALUES (?, ?, 1) ON CONFLICT (day, id) DO UPDATE SET n = n + 1 WHERE n < ? RETURNING n').bind(day, id, HITS_A_DAY).first();
   if (!v) return done;
   const add = (kind, key) => env.DB.prepare('INSERT INTO visits (day, kind, key, n) VALUES (?, ?, ?, 1) ON CONFLICT (day, kind, key) DO UPDATE SET n = n + 1').bind(day, kind, key);
-  await env.DB.batch([add('page', body.p), ...(v.n === 1 ? [add('people', body.l === 'en' ? 'en' : 'ru'), add('from', source(body, ua))] : [])]);
+  await env.DB.batch([add('page', body.p), ...(v.n === 1 ? [add('people', ['en', 'de', 'zh'].includes(body.l) ? body.l : 'ru'), add('from', source(body, ua))] : [])]);
   return done;
 }
 async function stats(env) {

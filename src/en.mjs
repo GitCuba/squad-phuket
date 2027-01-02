@@ -184,7 +184,7 @@ export default {
   'Столик в YUUHI Beach Club на Пхукете: запись | Squad Phuket': 'A table at YUUHI Beach Club, Phuket: sign up | Squad Phuket',
   'Собираем компанию за столик в YUUHI Beach Club на пляже Банг Тао. Вход с 21:00, запись до 19:00 через Telegram-бота. Можно прийти в одиночку.': 'Join a shared table at YUUHI Beach Club on Bang Tao beach. Entry from 21:00, sign up by 19:00 through our Telegram bot. Coming alone is fine.',
   // Мерч и регулярные события
-  'Мерч': 'Merch', 'Мерч Squad': 'Squad merch', 'Два принта. Одно комьюнити.': 'Two prints. One community.', 'Сделано для острова. Сделано для Squad.': 'Made for the island. Made for the Squad.', 'Смотреть футболку': 'See the T-shirt', 'Выбрать размер': 'Choose your size',
+  'Язык': 'Language', 'Мерч': 'Merch', 'Мерч Squad': 'Squad merch', 'Два принта. Одно комьюнити.': 'Two prints. One community.', 'Сделано для острова. Сделано для Squad.': 'Made for the island. Made for the Squad.', 'Смотреть футболку': 'See the T-shirt', 'Выбрать размер': 'Choose your size',
   'Белая футболка Squad Phuket: спереди карусель, на спине филворд': 'White Squad Phuket T-shirt: a carousel on the front, a word search on the back',
   'Футболка Squad': 'Squad T-shirt', 'Футболка Squad Phuket': 'Squad Phuket T-shirt', 'Спереди': 'Front', 'На спине': 'Back', 'карусель с танцующими силуэтами': 'carousel with dancing silhouettes', 'филворд': 'word search',
   'Спереди карусель с танцующими силуэтами, на спине филворд. Найди в нём сквад, Пхукет, СНГ и коммьюнити.': 'A carousel with dancing silhouettes on the front, a Russian word search on the back. Find the words squad, Phuket, CIS and community.',
